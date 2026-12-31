@@ -28,50 +28,76 @@
   <url><loc>https://buildsoftwarestack.com/vendors/kickserv.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vendors/buildbook.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vendors/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vendors/roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vendors/index.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-procore.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/procore-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-procore.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/coconstruct-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-coconstruct.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildxact-vs-coconstruct.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-fieldwire.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-simpro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-procore.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/procore-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-procore.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-buildertrend.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/coconstruct-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/coconstruct-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-coconstruct.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-projul.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-knowify.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-simpro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-raken.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-simpro.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vs/knowify-vs-simpro.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vs/esub-vs-simpro.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/knowify-vs-service-fusion.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-service-fusion.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildops-vs-service-fusion.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-jobnimbus.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/jobnimbus-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/jobnimbus-vs-procore.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/acculynx-vs-jobnimbus.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildxact-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildertrend-vs-buildxact.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildxact-vs-jobnimbus.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-stack.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/raken-vs-stack.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/procore-vs-stack.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/fieldwire-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/fieldwire-vs-simpro.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-esub.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/esub-vs-knowify.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-raken.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-fieldwire.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/kickserv-vs-knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/esub-vs-service-fusion.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/vs/kickserv-vs-service-fusion.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-kickserv.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-buildertrend.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-buildxact.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-service-fusion.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobnimbus-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobnimbus-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-jobnimbus.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/acculynx-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/acculynx-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/acculynx-vs-roofr.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildxact-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildxact-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-buildxact.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-stack.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-stack.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-stack.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-raken.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/fieldwire-vs-raken.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-raken.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/fieldwire-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/contractor-foreman-vs-fieldwire.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/esub-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/esub-vs-raken.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/esub-vs-fieldwire.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/autodesk-build-vs-buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/kickserv-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/kickserv-vs-knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildbook-vs-coconstruct.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/knowify-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/houzz-pro-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/houzz-pro-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/coconstruct-vs-houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/buildern-vs-projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/proline-vs-roofr.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobtread-vs-roofr.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/projul-vs-roofr.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/vs/jobnimbus-vs-roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/calculator.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/about.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/disclosure.html</loc></url>
@@ -99,6 +125,12 @@
   <url><loc>https://buildsoftwarestack.com/alternatives/kickserv.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/alternatives/buildbook.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/alternatives/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/alternatives/roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/procore.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/buildertrend.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/coconstruct.html</loc></url>
@@ -117,25 +149,42 @@
   <url><loc>https://buildsoftwarestack.com/pricing/kickserv.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/buildbook.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/knowify.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/residential-builder/procore.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/pricing/roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/buildertrend.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/coconstruct.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/residential-builder/contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/residential-builder/jobnimbus.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/buildxact.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/stack.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/raken.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/residential-builder/buildbook.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/residential-builder/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/residential-builder/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/residential-builder/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/residential-builder/projul.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/procore.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/buildertrend.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/coconstruct.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/contractor-foreman.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/buildops.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/jobnimbus.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/buildxact.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/stack.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/raken.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/fieldwire.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/commercial-gc/autodesk-build.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/commercial-gc/projul.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/procore.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/buildertrend.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/contractor-foreman.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/buildops.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/simpro.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/jobnimbus.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/buildxact.html</loc></url>
@@ -145,13 +194,29 @@
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/esub.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/autodesk-build.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/specialty-contractor/roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/remodeling/buildertrend.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/remodeling/coconstruct.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/remodeling/contractor-foreman.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/remodeling/buildxact.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/remodeling/buildbook.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/remodeling/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/remodeling/houzz-pro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/remodeling/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/remodeling/buildern.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/remodeling/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/contractor-foreman.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/roofing/jobnimbus.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/roofing/acculynx.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/knowify.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/jobtread.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/projul.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/proline.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/roofing/roofr.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/electrical/contractor-foreman.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/electrical/buildops.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/electrical/simpro.html</loc></url>
@@ -161,24 +226,20 @@
   <url><loc>https://buildsoftwarestack.com/for/electrical/esub.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/electrical/kickserv.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/electrical/knowify.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/plumbing/contractor-foreman.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/electrical/projul.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/buildops.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/simpro.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/service-fusion.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/esub.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/kickserv.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/plumbing/knowify.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/mechanical/contractor-foreman.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/mechanical/buildops.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/mechanical/simpro.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/for/plumbing/projul.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/mechanical/service-fusion.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/mechanical/raken.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/mechanical/fieldwire.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/mechanical/esub.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/mechanical/knowify.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/service-contractors/service-fusion.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/for/service-contractors/kickserv.html</loc></url>
-  <url><loc>https://buildsoftwarestack.com/for/service-contractors/knowify.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/procore-quickbooks.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/buildertrend-quickbooks.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/coconstruct-quickbooks.html</loc></url>
@@ -197,6 +258,12 @@
   <url><loc>https://buildsoftwarestack.com/integrations/kickserv-quickbooks.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/buildbook-quickbooks.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/knowify-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/houzz-pro-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/jobtread-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/buildern-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/projul-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/proline-quickbooks.html</loc></url>
+  <url><loc>https://buildsoftwarestack.com/integrations/roofr-quickbooks.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/alternatives/index.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/pricing/index.html</loc></url>
   <url><loc>https://buildsoftwarestack.com/integrations/index.html</loc></url>

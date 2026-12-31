@@ -1,710 +1,1618 @@
 {
-    "_meta": {
-        "site": "BuildSoftwareStack",
-        "domain": "buildsoftwarestack.com",
-        "updated": "2026-12-31",
-        "note": "Construction PM software comparison data. 18 vendors: the 16 core construction PM platforms plus BuildBook and Knowify. Pricing verified against vendor pricing pages December 2026; quote-based vendors marked pricing_model: \"quote\". Affiliate programs verified against public program pages; null = none found. PlanGrid folded into Autodesk Build; ServiceTitan, Houzz Pro, and Sage Intacct Construction dropped as trades-era carryovers."
+  "_meta": {
+    "site": "BuildSoftwareStack",
+    "domain": "buildsoftwarestack.com",
+    "updated": "2026-12-31",
+    "note": "Construction PM software comparison data. 24 vendors: the 16 core construction PM platforms plus BuildBook and Knowify. Pricing verified against vendor pricing pages December 2026; quote-based vendors marked pricing_model: \"quote\". Affiliate programs verified against public program pages; null = none found. PlanGrid folded into Autodesk Build; ServiceTitan, Houzz Pro, and Sage Intacct Construction dropped as trades-era carryovers."
+  },
+  "vendors": [
+    {
+      "slug": "procore",
+      "name": "Procore",
+      "tagline": "The enterprise construction management platform that owners and GCs demand ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â priced on your annual construction volume, not your headcount.",
+      "description": "Procore is the most widely used construction management platform in the industry, covering bidding, project management, financials, resource management, and quality/safety on a single cloud. It's built for general contractors and construction managers running commercial work, and it shows up on enough bid lists that knowing it is table stakes. The trade-off is price and implementation effort — this is a platform you deploy, not a tool you subscribe to.",
+      "rating": 4.6,
+      "reviewCount": 4700,
+      "founded": 2002,
+      "hq": "Santa Barbara, CA",
+      "trades": [
+        "commercial-gc",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "No published pricing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â quote-only via sales, based on Annual Construction Volume (ACV) plus which products you buy. Unlimited users on every plan; annual contracts with a 1-year minimum. Reviewer-reported ranges (2026): small GCs ($10MÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$50M ACV) ~$15,000ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$30,000/yr; mid-size ($50MÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$200M ACV) ~$30,000ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$80,000/yr; enterprise custom. Vendr reports a median contract of $2,500/yr but from only 19 samples (skews to small deals). Hidden costs to budget: financial management modules from ~$6,000/yr, implementation $5,000ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$15,000 (one estimate puts first-year implementation at $50,000ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$150,000+ for larger rollouts), and annual price increases over 5% are standard (negotiate a 2% cap). Field Productivity is priced separately per FTE. No free plan or free trial; subs can use the GC's license free. Quotes are negotiable ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â reviewers report 50%+ discounts off list."
+      },
+      "features": [
+        "Document control ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â specs, drawings, RFIs, and submittals with version history and audit trails",
+        "Financial management ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â budgets, change orders, commitments, and vendor invoices (add-on module)",
+        "Field Productivity ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â timecards, daily logs, and labor tracking (priced per FTE, not included in base)",
+        "Quality & safety tools ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â inspections, punch lists, incident tracking",
+        "Resource & workforce management ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â scheduling, timesheets, and equipment tracking",
+        "Revenue management ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â billing, pay apps, and retention tracking",
+        "App Marketplace + open API ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 500+ integrations (QuickBooks, Sage, Autodesk, Excel, etc.)",
+        "Procore Network ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â directory connecting owners, GCs, and subs on one platform"
+      ],
+      "pros": [
+        "Unlimited users on every plan ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â subs, owners, and architects get in free, which changes how the whole project team collaborates",
+        "Best-in-class document control: RFIs, submittals, and drawings are the gold standard other tools get compared against",
+        "Owners and commercial GCs increasingly require Procore on jobs ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â it's the de facto standard for getting paid and closing out projects",
+        "Deep integration ecosystem (App Marketplace + API) connects to accounting, ERP, and design tools without custom work",
+        "24/7 support, free training, and Procore University certification ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â real hand-holding during implementation"
+      ],
+      "cons": [
+        "ACV-based pricing is a tax on growth ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â your software bill rises as your revenue rises, and you can't see the number without talking to sales",
+        "Steep floor for small GCs: reviewers report $15kÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$30k/yr minimums, no free trial, and a 1-year contract with no mid-term downgrades",
+        "Add-on economics sting ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â financial management starts around $6k/yr extra, and annual price increases over 5% are standard unless you negotiate a cap",
+        "Implementation is a real project: $5kÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$15k+ for smaller shops, far more for enterprise rollouts, and teams routinely underestimates the training burden",
+        "Estimating and trade-specific depth are built for general construction ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â specialty trades and remodelers often find it heavier than they need"
+      ],
+      "bestFor": "Mid-size to enterprise commercial GCs and construction managers doing $10M+ in annual volume, especially when owners or clients start requiring Procore on the job.",
+      "verdict": "Procore is the platform the commercial construction industry runs on ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â unmatched document control, unlimited users, and the integrations to match ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â but you pay for that status through ACV-based pricing, add-on modules, and a sales-led buying process with no published numbers. If you're a commercial GC doing $20M+ a year, it's usually worth it and often mandatory; below that, price it hard against Buildertrend or even Contractor Foreman before signing.",
+      "quickbooks": false,
+      "rivals": [
+        "buildertrend",
+        "autodesk-build",
+        "coconstruct"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "commercial-gc": "Procore's home turf. Commercial owners, developers, and architects expect it, and the financial management + closeout tooling is built for large multi-sub projects. This is where the ACV pricing hurts least because the contract value justifies it. The sweet spot starts around $10MÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$20M in annual volume. Below that, the $15kÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$30k/yr floor and implementation costs are hard to justify versus lighter tools; above it, unlimited users and owner demand make it the default.",
+        "specialty-contractor": "Most specialty subs don't buy Procore ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â they get it free through the GC's license and use it to submit RFIs, submittals, and pay apps. Buying it standalone only makes sense for large specialty contractors who need their own financial management."
+      },
+      "website": "https://www.procore.com"
     },
-    "vendors": [
-        {
-            "slug": "procore",
-            "name": "Procore",
-            "tagline": "The enterprise standard for construction management",
-            "description": "Procore is the most widely used construction management platform in the industry, covering bidding, project management, financials, resource management, and quality/safety on a single cloud. It's built for general contractors and construction managers running commercial work, and it shows up on enough bid lists that knowing it is table stakes. The trade-off is price and implementation effort — this is a platform you deploy, not a tool you subscribe to.",
-            "rating": 4.5,
-            "reviewCount": 4700,
-            "founded": 2002,
-            "hq": "Carpinteria, CA",
-            "trades": ["commercial-gc", "specialty-contractor", "residential-builder"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, annual contract scaled to company revenue",
-                "note": "No public pricing. Contracts are annual and scaled to your company's construction volume; smaller GCs commonly report five figures per year. Free Procore Explorer tier exists for learning.",
-                "plans": []
-            },
-            "features": ["Project management", "Financial management", "Buildings & assets", "Quality & safety", "Resource management", "Integrations marketplace", "Mobile app", "Analytics"],
-            "pros": ["Industry standard — owners, GCs, and subs all expect it", "Deepest feature set: financials, quality/safety, and PM in one", "Huge integration marketplace (600+ apps)"],
-            "cons": ["Quote-only pricing, scaled to revenue — expensive for small GCs", "Implementation and admin overhead is real", "Overkill for residential or sub-10-employee shops"],
-            "bestFor": "Commercial general contractors and construction managers",
-            "verdict": "Procore is the default answer for commercial GCs, and the ecosystem gravity is real: owners and architects ask for it by name. If you run commercial work at scale, it's the platform everyone else integrates with. Below roughly $10M volume, the price-to-value math gets harder.",
-            "quickbooks": false,
-            "rivals": ["buildertrend", "autodesk-build", "coconstruct"],
-            "affiliate": null,
-            "tradeNotes": {
-                "commercial-gc": "The category-defining product; expect it on every mid-market and ENR bid list.",
-                "specialty-contractor": "Subs use it when the GC mandates it; Procore for Subs is the entry point.",
-                "residential-builder": "Available but heavy — most residential builders land on Buildertrend instead."
-            },
-            "website": "https://www.procore.com"
-        },
-        {
-            "slug": "buildertrend",
-            "name": "Buildertrend",
-            "tagline": "The all-in-one platform for custom home builders and remodelers",
-            "description": "Buildertrend is the dominant construction management platform for custom home builders, remodelers, and specialty contractors, combining client communication, scheduling, selection management, and financials in one system. Its client portal — selections, approvals, photo updates — is the feature that sells it to homeowners. Pricing is quote-based and scales with company size, and the 2024 CoConstruct acquisition makes it the clear consolidator of the residential space.",
-            "rating": 4.5,
-            "reviewCount": 2400,
-            "founded": 2006,
-            "hq": "Omaha, NE",
-            "trades": ["residential-builder", "remodeling", "specialty-contractor", "commercial-gc"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, unlimited users on all plans",
-                "note": "No public pricing; quotes scale with company size/revenue. Unlimited users regardless of tier. Free trial available.",
-                "plans": []
-            },
-            "features": ["Client portal & selections", "Scheduling", "Daily logs & photos", "Estimating & invoicing", "Change orders", "QuickBooks sync", "Mobile app", "Task management"],
-            "pros": ["Best client-facing portal in residential construction", "Unlimited users — pricing doesn't punish growth", "Deep feature set: selections, scheduling, financials, marketing"],
-            "cons": ["Quote-only pricing with no public numbers", "Feature depth means a real onboarding curve", "Support response times vary by season"],
-            "bestFor": "Custom home builders and remodelers",
-            "verdict": "Buildertrend is the residential construction default: the client portal wins homeowner hearts, and the feature depth covers scheduling through financials. With CoConstruct folded in, it's the consolidating platform of the custom home space.",
-            "quickbooks": true,
-            "rivals": ["coconstruct", "jobnimbus", "buildxact"],
-            "affiliate": null,
-            "tradeNotes": {
-                "residential-builder": "The category leader for custom home builders.",
-                "remodeling": "Selections + change orders + client portal is the remodeler workflow.",
-                "specialty-contractor": "Strong for larger specialty firms wanting client communication.",
-                "commercial-gc": "Available, but commercial GCs usually outgrow it for Procore."
-            },
-            "website": "https://www.buildertrend.com"
-        },
-        {
-            "slug": "coconstruct",
-            "name": "CoConstruct",
-            "tagline": "Custom home builder PM — now merging into Buildertrend",
-            "description": "CoConstruct was the other major platform for custom home builders and remodelers, known for its selections management and homeowner communication. Buildertrend acquired it in 2024, and the two products are merging: the CoConstruct site now redirects prospects to Buildertrend, and existing accounts are migrating over. It still matters as a comparison point — existing CoConstruct users evaluating stay-vs-switch, and buyers who want to know what they're inheriting.",
-            "rating": 4.4,
-            "reviewCount": 900,
-            "founded": 2008,
-            "hq": "Austin, TX",
-            "trades": ["residential-builder", "remodeling"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based (migrating to Buildertrend pricing)",
-                "note": "No public pricing; new customers are being directed to Buildertrend. Existing CoConstruct pricing continues during migration.",
-                "plans": []
-            },
-            "features": ["Selections management", "Homeowner portal", "Scheduling", "Change orders", "Daily logs", "QuickBooks sync", "Mobile app", "Financials"],
-            "pros": ["Strong selections and homeowner communication tooling", "Loyal user base — builders have run projects on it for years", "Now backed by Buildertrend's resources"],
-            "cons": ["Product future is tied to the Buildertrend migration", "Quote-based pricing", "Fewer integrations than Buildertrend post-merger"],
-            "bestFor": "Custom home builders already in the CoConstruct ecosystem",
-            "verdict": "CoConstruct's story is now a migration story. Existing users get continuity and Buildertrend's balance sheet behind them; new buyers should evaluate Buildertrend directly, since that's where the product roadmap is heading.",
-            "quickbooks": true,
-            "rivals": ["buildertrend", "jobnimbus"],
-            "affiliate": null,
-            "tradeNotes": {
-                "residential-builder": "Legacy install base; new buyers should look at Buildertrend.",
-                "remodeling": "Selections-heavy remodelers are the core legacy segment."
-            },
-            "website": "https://www.coconstruct.com"
-        },
-        {
-            "slug": "contractor-foreman",
-            "name": "Contractor Foreman",
-            "tagline": "Budget-friendly construction management for small contractors",
-            "description": "Contractor Foreman is the value pick of construction management: a full-featured platform — estimating, scheduling, daily logs, invoicing, QuickBooks sync — at prices that start under $50/month. It's aimed at small to mid-size contractors who find Procore and Buildertrend priced for bigger shops. The interface is functional rather than polished, but the feature-per-dollar ratio is the best on this list.",
-            "rating": 4.6,
-            "reviewCount": 1600,
-            "founded": 2014,
-            "hq": "Beverly Hills, CA",
-            "trades": ["specialty-contractor", "commercial-gc", "residential-builder", "remodeling", "electrical", "plumbing", "mechanical"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 49,
-                "range": "$49–$332/mo (annual billing)",
-                "note": "Annual billing: Basic $49/mo, Standard $105/mo, Plus $166/mo, Pro $221/mo, Unlimited $332/mo. Monthly billing runs $139–$399/mo. 30-day free trial and 100-day money-back guarantee.",
-                "plans": [
-                    {"name": "Basic", "price": "$49/mo annual", "users": "1", "note": "Estimating, invoicing, basic PM"},
-                    {"name": "Standard", "price": "$105/mo annual", "users": "5", "note": "Adds scheduling, daily logs"},
-                    {"name": "Plus", "price": "$166/mo annual", "users": "10", "note": "Adds QuickBooks sync, photo management"},
-                    {"name": "Pro", "price": "$221/mo annual", "users": "20", "note": "Adds advanced reporting, API"},
-                    {"name": "Unlimited", "price": "$332/mo annual", "users": "Unlimited", "note": "Full feature set"}
-                ]
-            },
-            "features": ["Estimating", "Scheduling", "Daily logs", "Invoicing", "QuickBooks sync", "Time tracking", "Document management", "Mobile app"],
-            "pros": ["Best price-to-feature ratio in construction PM", "Transparent published pricing with a money-back guarantee", "QuickBooks sync on paid plans"],
-            "cons": ["Interface feels dated next to newer tools", "Client-facing portal is weaker than Buildertrend's", "Support quality is inconsistent"],
-            "bestFor": "Small to mid-size contractors who want Procore-like features on a small-contractor budget",
-            "verdict": "Contractor Foreman is the honest budget answer: real estimating, scheduling, and QuickBooks sync for $49–$332/mo with published pricing and a 100-day guarantee. You trade polish for value, and for a small contractor that's an easy trade.",
-            "quickbooks": true,
-            "rivals": ["buildxact", "stack", "kickserv"],
-            "affiliate": {
-                "program": "PartnerStack",
-                "commission": "$150 per qualified demo + up to 20% recurring commission (tiered)",
-                "cookie": "90 days",
-                "url": "https://contractorforeman.com/affiliates/"
-            },
-            "tradeNotes": {
-                "specialty-contractor": "The default budget PM for specialty trades.",
-                "commercial-gc": "Small commercial subs use it as a Procore-lite.",
-                "residential-builder": "Works for builders who don't need a client portal.",
-                "remodeling": "Estimating + invoicing covers the remodeler basics.",
-                "electrical": "Popular with electrical contractors on a budget.",
-                "plumbing": "QuickBooks sync makes it a plumbing-shop favorite.",
-                "mechanical": "Scheduling + daily logs fit mechanical crews."
-            },
-            "website": "https://contractorforeman.com"
-        },
-        {
-            "slug": "buildops",
-            "name": "BuildOps",
-            "tagline": "Construction management for commercial MEP contractors",
-            "description": "BuildOps is a construction management platform built specifically for commercial mechanical, electrical, and plumbing contractors — service work, project work, and dispatch in one system. It's the modern challenger to Simpro and ServiceTrade in the MEP space, with a cleaner interface and strong QuickBooks/ERP integrations. Pricing is quote-based and per-user.",
-            "rating": 4.6,
-            "reviewCount": 500,
-            "founded": 2018,
-            "hq": "Los Angeles, CA",
-            "trades": ["mechanical", "electrical", "plumbing"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, per-user pricing",
-                "note": "No public pricing; per-user subscriptions scaled to modules. Most MEP contractors report per-user pricing in the low-to-mid hundreds per month.",
-                "plans": []
-            },
-            "features": ["Service & project management", "Dispatch board", "QuickBooks/ERP sync", "Time & materials", "Proposals", "Mobile app", "Reporting", "Integrations (Vista, Spectrum, NetSuite)"],
-            "pros": ["MEP-specific: service + projects + dispatch in one", "Modern interface with strong mobile app", "Deep accounting integrations beyond QuickBooks"],
-            "cons": ["Quote-only pricing", "MEP focus means less fit for other trades", "Smaller ecosystem than Simpro"],
-            "bestFor": "Commercial MEP contractors running service and project work",
-            "verdict": "BuildOps is the MEP specialist's pick when the job is running both service calls and construction projects off the same crew. The dispatch board plus QuickBooks/Vista/NetSuite sync is the pitch that wins over Simpro holdouts.",
-            "quickbooks": true,
-            "rivals": ["simpro", "service-fusion", "contractor-foreman"],
-            "affiliate": null,
-            "tradeNotes": {
-                "mechanical": "Built for mechanical contractors — the core segment.",
-                "electrical": "Service + project dispatch fits electrical MEP firms.",
-                "plumbing": "Strong fit for commercial plumbing operations."
-            },
-            "website": "https://www.buildops.com"
-        },
-        {
-            "slug": "simpro",
-            "name": "Simpro",
-            "tagline": "Full operations platform for mechanical, electrical, and plumbing contractors",
-            "description": "Simpro is an Australian-born operations platform for trade contractors, covering quoting, job management, scheduling, purchasing, and accounting in one system. It's the strongest fit for mechanical, electrical, and plumbing companies that have outgrown spreadsheets but don't need Procore's general-contractor toolset. Pricing is quote-based and per-user, and implementation takes more effort than a typical SMB tool.",
-            "rating": 4.4,
-            "reviewCount": 900,
-            "founded": 2009,
-            "hq": "Sydney, Australia (US office: Chicago)",
-            "trades": ["electrical", "plumbing", "mechanical", "specialty-contractor"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, per-user pricing",
-                "note": "Pricing scales with user count and modules; most SMB trade contractors land in the low hundreds per user per month. A free Simpro Basic tier exists for very small teams.",
-                "plans": []
-            },
-            "features": ["Quoting & invoicing", "Job costing", "Scheduling & dispatch", "Purchasing & receiving", "Service management", "QuickBooks/Xero sync", "Mobile app", "Custom workflows"],
-            "pros": ["Deepest job-costing and purchasing stack in the trade-contractor niche", "Scales from a 5-person shop to multi-branch operations", "Strong QuickBooks/Xero integration for an operations platform"],
-            "cons": ["Quote-only pricing — no public numbers", "Implementation takes weeks, not an afternoon", "Interface feels dense compared to newer tools"],
-            "bestFor": "Mechanical, electrical, and plumbing contractors with 10–200 employees",
-            "verdict": "Simpro is the operations backbone for mid-size trade contractors: quoting, jobs, purchasing, and accounting in one system. It's a bigger commitment than Service Fusion or Contractor Foreman, but the job-costing depth pays off once purchasing and multi-branch complexity arrive.",
-            "quickbooks": true,
-            "rivals": ["service-fusion", "contractor-foreman", "buildops"],
-            "affiliate": null,
-            "tradeNotes": {
-                "electrical": "Job costing, service boards, and purchasing built for electrical contractors.",
-                "plumbing": "Strong fit for plumbing service and install operations.",
-                "mechanical": "The deepest mechanical/HVAC fit on this list alongside BuildOps.",
-                "specialty-contractor": "Scales with add-on modules as the trade grows."
-            },
-            "website": "https://www.simpro.com"
-        },
-        {
-            "slug": "service-fusion",
-            "name": "Service Fusion",
-            "tagline": "Field service management with unlimited users on every plan",
-            "description": "Service Fusion bundles dispatch, invoicing, inventory, and VOIP calling into a field service platform with unlimited users on every plan — a rare pricing model in this category. It's a strong value pick for plumbing, HVAC, and electrical service companies that want QuickBooks sync without per-seat math. The trade-offs are a dated interface and a support reputation that's mixed.",
-            "rating": 4.3,
-            "reviewCount": 1100,
-            "founded": 2011,
-            "hq": "Concord, CA",
-            "trades": ["plumbing", "electrical", "mechanical", "service-contractors"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 220,
-                "range": "$220–$552/mo (annual) — unlimited users on all plans",
-                "note": "Starter $220/mo, Plus $339/mo, Pro $552/mo billed annually; Starter is $259/mo month-to-month. Unlimited users on every plan.",
-                "plans": [
-                    {"name": "Starter", "price": "$220/mo annual ($259 monthly)", "users": "Unlimited", "note": "Dispatch, invoicing, CRM, QuickBooks sync"},
-                    {"name": "Plus", "price": "$339/mo annual", "users": "Unlimited", "note": "Adds scheduling, VOIP calling, inventory"},
-                    {"name": "Pro", "price": "$552/mo annual", "users": "Unlimited", "note": "Adds advanced reporting, API, custom fields"}
-                ]
-            },
-            "features": ["Dispatch board", "Invoicing & payments", "Inventory management", "VOIP calling", "QuickBooks sync", "Customer CRM", "Mobile app", "Route planning"],
-            "pros": ["Unlimited users on every plan — cheap as the team grows", "Built-in VOIP calling and dispatch in one tool", "Native QuickBooks sync on all plans"],
-            "cons": ["Interface feels dated next to newer field service tools", "Support quality is a recurring complaint in reviews", "No free tier — $220/mo minimum"],
-            "bestFor": "Plumbing, HVAC, and electrical service companies with growing crews",
-            "verdict": "Service Fusion's unlimited-user pricing is the headline: a 30-tech shop pays the same as a 5-tech shop. If dispatch, calling, and QuickBooks matter more than polish, it's one of the best values in field service.",
-            "quickbooks": true,
-            "rivals": ["kickserv", "simpro", "contractor-foreman"],
-            "affiliate": {
-                "program": "Refer-a-Friend (in-house)",
-                "commission": "Referral rewards per signed referral",
-                "cookie": null,
-                "url": "https://referrals.servicefusion.com/v2/2/register"
-            },
-            "tradeNotes": {
-                "plumbing": "Dispatch + invoicing + QB sync covers most plumbing service operations.",
-                "electrical": "Unlimited users make it affordable for larger electrical service teams.",
-                "mechanical": "VOIP + dispatch + inventory fits mechanical service shops.",
-                "service-contractors": "The unlimited-user model is the differentiator for growing service firms."
-            },
-            "website": "https://www.servicefusion.com"
-        },
-        {
-            "slug": "jobnimbus",
-            "name": "JobNimbus",
-            "tagline": "CRM-first project management for roofers and exterior contractors",
-            "description": "JobNimbus started as a CRM for roofers and grew into a full project management platform for exterior trades — roofing, siding, gutters, windows — with pipeline management, job costing, and a mobile app crews actually use. It's consistently rated the #1 roofing software on G2, and the App Store ratings (4.8) back up the field-credibility. Non-roofing exterior contractors get the same workflow with less roofing-specific tooling.",
-            "rating": 4.6,
-            "reviewCount": 1800,
-            "founded": 2011,
-            "hq": "Kaysville, UT",
-            "trades": ["roofing", "specialty-contractor", "residential-builder"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, 4 tiers by user count",
-                "note": "Essentials (up to 3 users), Pro (up to 10), Premium (up to 19), Enterprise (20+). No public pricing; quotes scale with users and tier. Free trial available.",
-                "plans": []
-            },
-            "features": ["CRM & pipeline", "Job costing", "Mobile app", "Proposals & e-sign", "QuickBooks sync", "Task automation", "Photo management", "Reporting"],
-            "pros": ["Best-rated roofing software on G2", "Mobile app is genuinely field-friendly", "Automation (tasks, follow-ups) saves office hours"],
-            "cons": ["Quote-based pricing with no public numbers", "Roofing DNA means less fit for interior/GC work", "QuickBooks sync is one-way on some tiers"],
-            "bestFor": "Roofers and exterior contractors",
-            "verdict": "JobNimbus owns the exterior trades: the CRM pipeline plus job costing plus a mobile app crews tolerate is the right combination for roofing and siding. If you're not an exterior contractor, you're paying for tooling you won't use.",
-            "quickbooks": true,
-            "rivals": ["acculynx", "buildertrend", "contractor-foreman"],
-            "affiliate": {
-                "program": "PartnerStack",
-                "commission": "Recurring commission on subscription referrals (published via PartnerStack)",
-                "cookie": null,
-                "url": "https://dash.partnerstack.com/application?company=jobnimbus&group=referralpartner"
-            },
-            "tradeNotes": {
-                "roofing": "The #1 rated roofing platform on G2 — the core segment.",
-                "specialty-contractor": "Siding, gutter, and window contractors get the same workflow.",
-                "residential-builder": "Works for builders with heavy exterior/client communication."
-            },
-            "website": "https://www.jobnimbus.com"
-        },
-        {
-            "slug": "acculynx",
-            "name": "AccuLynx",
-            "tagline": "Roofing-specific CRM, project management, and materials ordering",
-            "description": "AccuLynx is a roofing-only platform: CRM, job management, production tracking, and — its standout feature — direct integration with ABC Supply and other roofing material suppliers for ordering. Roofers choose it over JobNimbus when supplier-integrated materials ordering becomes the bottleneck. Pricing is quote-based and scales with company size.",
-            "rating": 4.5,
-            "reviewCount": 700,
-            "founded": 2012,
-            "hq": "Rock Hill, SC",
-            "trades": ["roofing"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, scales with company size",
-                "note": "No public pricing; most reviews put small-roofer setups in the low hundreds per month. Free trial available.",
-                "plans": []
-            },
-            "features": ["Roofing CRM", "Job & production management", "Materials ordering (ABC Supply)", "Measurements & job sites", "Customer portal", "QuickBooks integration", "Mobile app", "Reporting"],
-            "pros": ["Materials ordering built into the job record — rare and valuable", "Roofing-only focus shows in every workflow", "Strong review scores (4.5+ across G2/Capterra)"],
-            "cons": ["Roofing only — nothing for other trades", "Quote-based pricing", "Best value tied to supplier integrations"],
-            "bestFor": "Roofing contractors who want CRM, production, and materials ordering in one system",
-            "verdict": "AccuLynx is the roofing platform that treats materials ordering as a first-class feature. If your crew fights supplier paperwork more than sales pipeline, it beats a generic roofing CRM.",
-            "quickbooks": true,
-            "rivals": ["jobnimbus", "buildertrend"],
-            "affiliate": null,
-            "tradeNotes": {
-                "roofing": "The only roofing-specific platform on this list with integrated materials ordering."
-            },
-            "website": "https://www.acculynx.com"
-        },
-        {
-            "slug": "buildxact",
-            "name": "Buildxact",
-            "tagline": "Residential building takeoff and estimating that grows into PM",
-            "description": "Buildxact is an Australian-born residential construction platform built around takeoff and estimating first, with project management, invoicing, and supplier catalog pricing layered on. It's the estimating engine for custom home builders and remodelers who want takeoffs tied to real supplier prices. The free Go tier makes it the easiest serious tool to trial on this list.",
-            "rating": 4.5,
-            "reviewCount": 800,
-            "founded": 2013,
-            "hq": "Melbourne, Australia (US office: Denver)",
-            "trades": ["residential-builder", "remodeling", "specialty-contractor"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 199,
-                "range": "$199–$599/mo (Go plan free)",
-                "note": "Go is free (1 user, 1 active project). Foundation $199/mo, Pro $399/mo, Master $599/mo; annual billing drops these to $169/$339/$509.",
-                "plans": [
-                    {"name": "Go", "price": "Free", "users": "1", "note": "1 active project, basic takeoff & estimating"},
-                    {"name": "Foundation", "price": "$199/mo ($169 annual)", "users": "3", "note": "Takeoffs, estimating, invoicing"},
-                    {"name": "Pro", "price": "$399/mo ($339 annual)", "users": "10", "note": "Adds project management, client portal"},
-                    {"name": "Master", "price": "$599/mo ($509 annual)", "users": "Unlimited", "note": "Full PM + integrations"}
-                ]
-            },
-            "features": ["Takeoff & estimating", "Supplier catalog pricing", "Project management", "Invoicing", "Client portal", "QuickBooks sync", "Mobile app", "Job costing"],
-            "pros": ["Takeoffs tied to real supplier catalog prices", "Free Go tier to trial seriously", "Clean, modern interface"],
-            "cons": ["US supplier catalogs are thinner than Australia's", "PM features are younger than estimating", "Quote-to-PM transition can feel like a step down"],
-            "bestFor": "Custom home builders and remodelers who estimate first",
-            "verdict": "Buildxact earns its place on the estimate: takeoffs priced against real supplier catalogs, then a PM layer that keeps the budget honest. Builders who live in the numbers will love it; those who just need a client portal may not.",
-            "quickbooks": true,
-            "rivals": ["contractor-foreman", "stack", "buildertrend"],
-            "affiliate": null,
-            "tradeNotes": {
-                "residential-builder": "Estimating-first platform for custom builders.",
-                "remodeling": "Takeoffs + supplier pricing fit remodel estimates.",
-                "specialty-contractor": "Strong for trades that bid from takeoffs."
-            },
-            "website": "https://www.buildxact.com"
-        },
-        {
-            "slug": "stack",
-            "name": "STACK",
-            "tagline": "Online takeoff and estimating for construction",
-            "description": "STACK (by ConstructionWatch) is a cloud takeoff and estimating platform: digitize plans in the browser, measure, and build estimates without installing desktop software. It's the modern alternative to desktop takeoff tools for estimators who want collaboration and a lower price point. A free Takeoff & Estimate tier exists; the full platform is priced per user.",
-            "rating": 4.4,
-            "reviewCount": 600,
-            "founded": 2010,
-            "hq": "Austin, TX",
-            "trades": ["commercial-gc", "specialty-contractor", "residential-builder"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 348,
-                "range": "$348/user/mo (full platform); free Takeoff & Estimate tier",
-                "note": "Full platform is $348/user/mo. A free Takeoff & Estimate tier covers basic browser takeoffs. Annual discounts available.",
-                "plans": []
-            },
-            "features": ["Browser-based takeoff", "Estimating & assemblies", "Plan holder & markup", "Bid comparison", "Takeoff collaboration", "QuickBooks integration", "Mobile app", "Reporting"],
-            "pros": ["No install — takeoffs run in the browser", "Assemblies and bid comparison speed up repeat work", "Free tier to evaluate"],
-            "cons": ["$348/user/mo is steep for solo estimators", "Less depth than desktop tools on complex commercial", "Takeoff-only unless you add the full platform"],
-            "bestFor": "Estimators and GCs who want browser-based takeoff without desktop software",
-            "verdict": "STACK is the browser takeoff standard: digitize, measure, and compare bids without installing anything. The free tier makes it the easiest serious entry point; the $348/user/mo full platform is where the collaboration tools live.",
-            "quickbooks": true,
-            "rivals": ["buildxact", "contractor-foreman", "fieldwire"],
-            "affiliate": null,
-            "tradeNotes": {
-                "commercial-gc": "Bid comparison and assemblies fit commercial estimating.",
-                "specialty-contractor": "Subs use it to bid from plan sets quickly.",
-                "residential-builder": "Takeoffs work for residential too, if catalogs fit."
-            },
-            "website": "https://www.stackconstruct.com"
-        },
-        {
-            "slug": "raken",
-            "name": "Raken",
-            "tagline": "Daily reports and field documentation for construction crews",
-            "description": "Raken is a daily reports and field documentation app: crews fill out daily logs, attach photos, track manpower and weather, and office staff get a clean record without chasing texts. It's the simplest tool on this list to adopt — the pitch is 'your foremen will actually use it.' It's documentation-first, not a full PM platform, which is both its strength and its limit.",
-            "rating": 4.6,
-            "reviewCount": 1200,
-            "founded": 2014,
-            "hq": "Irvine, CA",
-            "trades": ["commercial-gc", "specialty-contractor", "residential-builder", "mechanical", "electrical"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 23,
-                "range": "$23–$59/user/mo (annual, min 3 users)",
-                "note": "Basic $23/user/mo, Performance $59/user/mo, billed annually with a 3-user minimum. 5 users = $69 (Basic) to $177 (Performance) per month total.",
-                "plans": [
-                    {"name": "Basic", "price": "$23/user/mo annual", "users": "3 min", "note": "Daily reports, photos, weather"},
-                    {"name": "Performance", "price": "$59/user/mo annual", "users": "3 min", "note": "Adds time tracking, workforce management, custom fields"}
-                ]
-            },
-            "features": ["Daily reports", "Photo & video logs", "Manpower tracking", "Weather tracking", "Time tracking", "Offline mode", "QuickBooks time export", "Custom templates"],
-            "pros": ["Foremen actually fill it out — lowest adoption friction", "Clean daily log records with photos", "Cheap per user with a 3-user minimum"],
-            "cons": ["Documentation only — no estimating or full PM", "Performance tier is where the useful features live", "No client-facing portal"],
-            "bestFor": "GCs and subs who need daily logs without adopting a full PM platform",
-            "verdict": "Raken solves one problem completely: the daily report. If your field crew's logs live in text messages, Raken is the cheapest fix, and the photo documentation pays for itself on the first dispute.",
-            "quickbooks": false,
-            "rivals": ["fieldwire", "contractor-foreman", "buildertrend"],
-            "affiliate": null,
-            "tradeNotes": {
-                "commercial-gc": "Daily logs across multiple commercial jobs.",
-                "specialty-contractor": "Subs document manpower and progress cleanly.",
-                "residential-builder": "Daily logs for build sites.",
-                "mechanical": "Manpower tracking fits mechanical crews.",
-                "electrical": "Daily reports for electrical subs."
-            },
-            "website": "https://www.rakenapp.com"
-        },
-        {
-            "slug": "fieldwire",
-            "name": "Fieldwire",
-            "tagline": "Field plan management and task coordination (Hilti-owned)",
-            "description": "Fieldwire is a field-first construction coordination app: plans in the cloud, tasks assigned to crews, RFIs and markups synced between office and field. Hilti acquired it in 2019, and it's become the default field layer for subs and mid-size GCs who find Procore heavy. The free tier is genuinely usable; the paid tiers unlock the coordination features.",
-            "rating": 4.6,
-            "reviewCount": 1400,
-            "founded": 2014,
-            "hq": "San Francisco, CA",
-            "trades": ["commercial-gc", "specialty-contractor", "mechanical", "electrical"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 0,
-                "range": "Free / $39 / $64 / $89 per user/mo (annual)",
-                "note": "Free tier (basic plans & tasks), then Basic $39, Pro $64, Business Plus $89 per user/mo annual. RFIs, submittals, change orders, and budget features are gated to Business Plus.",
-                "plans": [
-                    {"name": "Free", "price": "$0", "users": "Unlimited", "note": "Basic plans, tasks, checklists"},
-                    {"name": "Basic", "price": "$39/user/mo annual", "users": "Unlimited", "note": "Adds task management, forms"},
-                    {"name": "Pro", "price": "$64/user/mo annual", "users": "Unlimited", "note": "Adds plan management, markups"},
-                    {"name": "Business Plus", "price": "$89/user/mo annual", "users": "Unlimited", "note": "Adds RFIs, submittals, change orders, budget"}
-                ]
-            },
-            "features": ["Cloud plans & markups", "Task management", "RFIs & submittals", "Photo documentation", "Offline mode", "Checklists & inspections", "Hilti integration", "Reporting"],
-            "pros": ["Fastest field adoption of any PM tool — crews learn it in a day", "Free tier is genuinely useful", "Hilti backing means continued investment"],
-            "cons": ["RFIs/submittals/change orders gated to the $89 tier", "Field-first: weak on estimating and financials", "Hilti integration pushes toward Hilti tools"],
-            "bestFor": "Field crews and subs who need plans, tasks, and markups without Procore overhead",
-            "verdict": "Fieldwire is the field layer: plans, tasks, and markups that foremen actually open. It's the best-value coordination tool on this list, as long as you don't need the Business Plus tier's RFI/submittal machinery.",
-            "quickbooks": false,
-            "rivals": ["raken", "procore", "autodesk-build"],
-            "affiliate": null,
-            "tradeNotes": {
-                "commercial-gc": "Field coordination across commercial jobs.",
-                "specialty-contractor": "Subs run plans and tasks without Procore.",
-                "mechanical": "Layout and coordination fit mechanical work.",
-                "electrical": "Field tasks and markups for electrical subs."
-            },
-            "website": "https://www.fieldwire.com"
-        },
-        {
-            "slug": "esub",
-            "name": "eSUB",
-            "tagline": "Construction management for commercial subcontractors",
-            "description": "eSUB is a construction management platform built specifically for commercial subcontractors — electrical, mechanical, plumbing, and fire — covering bidding, submittals, change orders, daily logs, and AP/AR. It's the sub-focused alternative to Procore: same workflow depth, priced and scoped for subs rather than GCs. QuickBooks integration is native and deep.",
-            "rating": 4.3,
-            "reviewCount": 400,
-            "founded": 2009,
-            "hq": "San Clemente, CA",
-            "trades": ["electrical", "mechanical", "plumbing", "specialty-contractor"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based, per-user pricing",
-                "note": "No public pricing; per-user subscriptions scaled to modules. Most sub contractors report per-user pricing in the low hundreds per month.",
-                "plans": []
-            },
-            "features": ["Bidding", "Submittals", "Change orders", "Daily logs", "AP/AR management", "QuickBooks integration", "Mobile app", "Document management"],
-            "pros": ["Sub-specific: bidding through AP/AR in one flow", "Deep native QuickBooks integration", "Change order management built for subs"],
-            "cons": ["Quote-only pricing", "Sub focus means less GC tooling", "Interface is functional, not modern"],
-            "bestFor": "Commercial subcontractors (electrical, mechanical, plumbing, fire)",
-            "verdict": "eSUB is the sub's construction management platform: bid, submit, change-order, and bill without Procore's GC baggage. The native QuickBooks integration is the feature that keeps accounting happy.",
-            "quickbooks": true,
-            "rivals": ["procore", "fieldwire", "contractor-foreman"],
-            "affiliate": null,
-            "tradeNotes": {
-                "electrical": "Core segment — electrical subs run bid-to-AR on it.",
-                "mechanical": "Submittals and change orders fit mechanical subs.",
-                "plumbing": "Commercial plumbing subs are a target segment.",
-                "specialty-contractor": "Any commercial sub tired of spreadsheets."
-            },
-            "website": "https://www.esub.com"
-        },
-        {
-            "slug": "autodesk-build",
-            "name": "Autodesk Build",
-            "tagline": "Construction management inside the Autodesk ecosystem (PlanGrid + Build merged)",
-            "description": "Autodesk Build is the construction management layer of Autodesk Construction Cloud, formed by folding PlanGrid and Autodesk Build together. Its pull is ecosystem gravity: if your GCs and architects live in Revit, AutoCAD, and Navisworks, Build gives you shared documents, issues, and field data on the same models. Standalone it's a weaker Procore competitor — it's strongest when the design-to-construction chain is already Autodesk.",
-            "rating": 4.3,
-            "reviewCount": 1500,
-            "founded": 2016,
-            "hq": "San Rafael, CA",
-            "trades": ["commercial-gc", "specialty-contractor"],
-            "pricing": {
-                "model": "quote",
-                "starting": null,
-                "range": "Quote-based (per-user subscription)",
-                "note": "Sold through Autodesk sales and resellers; no public pricing page. Autodesk Construction Cloud Collections bundles multiple products. Legacy PlanGrid/Build pricing ran roughly $375/user/year.",
-                "plans": []
-            },
-            "features": ["Document management", "Field issues & markup", "Model coordination (Revit/Navisworks)", "Forms & checklists", "Scheduling (Revit-linked)", "Budget & cost", "PlanGrid heritage drawings", "Autodesk Construction Cloud integration"],
-            "pros": ["Unmatched when design files are already in Revit/AutoCAD", "PlanGrid's drawing markup heritage built in", "Scales from specialty sub to enterprise GC"],
-            "cons": ["Weak alone — needs the Autodesk design ecosystem to shine", "Quote-based pricing with no public numbers", "Steeper learning curve for field crews"],
-            "bestFor": "Commercial GCs and specialty contractors already deep in Autodesk design tools",
-            "verdict": "Autodesk Build earns its place when the model chain matters: shared Revit/Navisworks data, PlanGrid-grade markups, and one cloud for design and field. Outside the Autodesk ecosystem, Procore or Fieldwire is the easier sell.",
-            "quickbooks": false,
-            "rivals": ["procore", "fieldwire", "buildertrend"],
-            "affiliate": {
-                "program": "CJ Affiliate (in-house program on CJ)",
-                "commission": "7%+ per sale, $850 average order value",
-                "cookie": "60 days",
-                "url": "https://signup.cj.com/member/signup/publisher/?cid=860966#/branded"
-            },
-            "tradeNotes": {
-                "commercial-gc": "Strongest when the GC/design chain is Autodesk-native.",
-                "specialty-contractor": "Useful for subs coordinating against Revit models."
-            },
-            "website": "https://www.autodesk.com/products/autodesk-build/overview"
-        },
-        {
-            "slug": "kickserv",
-            "name": "Kickserv",
-            "tagline": "Simple CRM and scheduling for small service and construction companies",
-            "description": "Kickserv is a lightweight field service and construction CRM: leads, estimates, scheduling, invoicing, and QuickBooks sync at a price small shops can absorb. It's owned by EverCommerce and targets 1–20 person service businesses — plumbers, electricians, landscapers, and small GCs. It's not a project management tool; it's the affordable way to stop running the office on spreadsheets and text messages.",
-            "rating": 4.2,
-            "reviewCount": 400,
-            "founded": 2010,
-            "hq": "Norman, OK",
-            "trades": ["plumbing", "electrical", "service-contractors"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 60,
-                "range": "$60–$199/mo",
-                "note": "Pricing is by user count: 5 users $60/mo, 10 users $119/mo, 20 users $199/mo. 14-day free trial.",
-                "plans": [
-                    {"name": "5 users", "price": "$60/mo", "users": "5", "note": "CRM, estimates, invoicing, scheduling"},
-                    {"name": "10 users", "price": "$119/mo", "users": "10", "note": "Adds QuickBooks Online sync"},
-                    {"name": "20 users", "price": "$199/mo", "users": "20", "note": "Full feature set"}
-                ]
-            },
-            "features": ["CRM & lead tracking", "Estimates & proposals", "Scheduling & dispatch", "Invoicing & payments", "QuickBooks sync", "Mobile app", "Time tracking", "Email marketing"],
-            "pros": ["Cheapest credible option on this list", "QuickBooks Desktop and Online integrations", "Genuinely easy to learn for field crews"],
-            "cons": ["Shallow on construction-specific features (no takeoffs, no job-costing depth)", "20-user cap — outgrows it eventually", "Small review footprint compared to bigger rivals"],
-            "bestFor": "1–20 person service contractors and small GCs",
-            "verdict": "Kickserv is the budget on-ramp: CRM, estimates, scheduling, and QuickBooks for $60–$199/mo. Small GCs and service shops that don't need Procore-class depth will find it covers 80% of the need at a fraction of the cost.",
-            "quickbooks": true,
-            "rivals": ["service-fusion", "contractor-foreman", "knowify"],
-            "affiliate": null,
-            "tradeNotes": {
-                "plumbing": "Popular with small plumbing service shops.",
-                "electrical": "Simple enough for small electrical contractors.",
-                "service-contractors": "Budget pick for 1–20 person service firms."
-            },
-            "website": "https://www.kickserv.com"
-        },
-        {
-            "slug": "buildbook",
-            "name": "BuildBook",
-            "tagline": "Project management and client communication for remodelers and builders",
-            "description": "BuildBook is a project management platform for remodelers and custom builders, centered on a client portal where homeowners see selections, photos, schedules, and messages in one place. It's lighter than Buildertrend — fewer moving parts, faster setup — which is the point for remodelers who don't need enterprise depth. QuickBooks integration and a mobile app round out the package.",
-            "rating": 4.5,
-            "reviewCount": 400,
-            "founded": 2017,
-            "hq": "Atlanta, GA",
-            "trades": ["remodeling", "residential-builder"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 149,
-                "range": "$149–$399/mo",
-                "note": "Starter $149/mo, Pro $249/mo, Business $399/mo (approximate published tiers; annual discounts available).",
-                "plans": [
-                    {"name": "Starter", "price": "$149/mo", "users": "Unlimited", "note": "Client portal, scheduling, photos"},
-                    {"name": "Pro", "price": "$249/mo", "users": "Unlimited", "note": "Adds estimates, invoicing, QuickBooks"},
-                    {"name": "Business", "price": "$399/mo", "users": "Unlimited", "note": "Adds reporting, API, advanced features"}
-                ]
-            },
-            "features": ["Client portal", "Selections", "Scheduling", "Photo management", "Estimates & invoicing", "QuickBooks sync", "Mobile app", "Task management"],
-            "pros": ["Clean client portal at a lower price than Buildertrend", "Fast setup — remodelers are live in days", "Unlimited users on all plans"],
-            "cons": ["Lighter feature set than Buildertrend", "Smaller integration ecosystem", "Less suited to large custom builders"],
-            "bestFor": "Remodelers and small custom builders who want a client portal without the weight",
-            "verdict": "BuildBook is the right-sized Buildertrend alternative for remodelers: client portal, selections, and scheduling without the enterprise footprint. If Buildertrend feels like an aircraft carrier, this is the speedboat.",
-            "quickbooks": true,
-            "rivals": ["buildertrend", "coconstruct", "contractor-foreman"],
-            "affiliate": null,
-            "tradeNotes": {
-                "remodeling": "The remodeler-focused client portal pick.",
-                "residential-builder": "Lighter alternative for small custom builders."
-            },
-            "website": "https://www.buildbook.com"
-        },
-        {
-            "slug": "knowify",
-            "name": "Knowify",
-            "tagline": "Job costing and QuickBooks-native PM for specialty contractors",
-            "description": "Knowify is a project management platform for specialty contractors — HVAC, plumbing, electrical, painting — built around job costing and a native QuickBooks integration that's deeper than a sync: Knowify writes into QuickBooks rather than just mirroring it. It's the pick for subs who want real job costing without leaving the QuickBooks ecosystem. Client portal and scheduling are included but secondary to the financials.",
-            "rating": 4.4,
-            "reviewCount": 500,
-            "founded": 2013,
-            "hq": "New York, NY",
-            "trades": ["plumbing", "electrical", "mechanical", "service-contractors", "specialty-contractor"],
-            "pricing": {
-                "model": "tiered",
-                "starting": 149,
-                "range": "$149–$449/mo (by user count)",
-                "note": "Pricing scales with user count; roughly $149/mo (5 users) to $449/mo (25+ users). QuickBooks Desktop and Online supported.",
-                "plans": []
-            },
-            "features": ["Job costing", "QuickBooks integration (native)", "Estimating", "Scheduling", "Client portal", "Time & materials", "Purchase orders", "Mobile app"],
-            "pros": ["Deepest QuickBooks integration on this list — writes into it, not just syncs", "Job costing built for subs", "Straightforward pricing by user count"],
-            "cons": ["QuickBooks-centric — less useful for non-QB shops", "Client portal is basic", "Smaller review footprint"],
-            "bestFor": "QuickBooks-native specialty contractors who need real job costing",
-            "verdict": "Knowify is the QuickBooks contractor's PM: job costing that writes into QuickBooks instead of fighting it. If your accounting lives in QuickBooks and your jobs need real cost tracking, it's the most natural fit on this list.",
-            "quickbooks": true,
-            "rivals": ["contractor-foreman", "service-fusion", "kickserv"],
-            "affiliate": null,
-            "tradeNotes": {
-                "plumbing": "Job costing + QB fits plumbing subs.",
-                "electrical": "Native QB integration is the electrical-sub pitch.",
-                "mechanical": "Time & materials + job costing fit mechanical work.",
-                "service-contractors": "QB-native shops get the most value.",
-                "specialty-contractor": "Any sub living in QuickBooks."
-            },
-            "website": "https://www.knowify.com"
-        }
-    ],
-    "trades": [
-        {
-            "slug": "residential-builder",
-            "name": "Residential Builders",
-            "description": "Custom home builders and production builders managing builds, selections, and homeowner communication.",
-            "best": ["buildertrend", "coconstruct", "jobnimbus"],
-            "note": "Buildertrend dominates; CoConstruct is migrating into it. JobNimbus covers exterior-heavy builders."
-        },
-        {
-            "slug": "commercial-gc",
-            "name": "Commercial General Contractors",
-            "description": "Commercial GCs and construction managers running multi-trade projects from bid to closeout.",
-            "best": ["procore", "buildertrend", "contractor-foreman"],
-            "note": "Procore is the enterprise standard; Autodesk Build wins in Revit-native ecosystems; Contractor Foreman is the budget option."
-        },
-        {
-            "slug": "specialty-contractor",
-            "name": "Specialty Contractors",
-            "description": "Subcontractors and specialty trades managing bids, submittals, change orders, and job costing.",
-            "best": ["buildxact", "stack", "contractor-foreman"],
-            "note": "eSUB and Fieldwire serve commercial subs; Buildxact and STACK handle estimating-first workflows."
-        },
-        {
-            "slug": "remodeling",
-            "name": "Remodelers",
-            "description": "Remodeling companies managing renovations, selections, and homeowner communication.",
-            "best": ["buildertrend", "coconstruct", "buildbook"],
-            "note": "BuildBook is the right-sized option for remodelers who don't need Buildertrend's weight."
-        },
-        {
-            "slug": "roofing",
-            "name": "Roofing Contractors",
-            "description": "Roofing contractors managing sales pipeline, measurements, materials ordering, and production.",
-            "best": ["jobnimbus", "acculynx", "buildertrend"],
-            "note": "JobNimbus is the #1 rated roofing platform on G2; AccuLynx adds integrated materials ordering."
-        },
-        {
-            "slug": "electrical",
-            "name": "Electrical Contractors",
-            "description": "Electrical contractors running service and project work with job costing and dispatch.",
-            "best": ["esub", "buildertrend", "contractor-foreman"],
-            "note": "eSUB is the commercial-sub standard; Simpro and BuildOps serve larger MEP operations."
-        },
-        {
-            "slug": "plumbing",
-            "name": "Plumbing Contractors",
-            "description": "Plumbing contractors balancing service calls, installs, and job costing.",
-            "best": ["buildertrend", "contractor-foreman", "knowify"],
-            "note": "Knowify's native QuickBooks integration is the plumbing-sub favorite; Service Fusion covers service-heavy shops."
-        },
-        {
-            "slug": "mechanical",
-            "name": "Mechanical Contractors",
-            "description": "Mechanical/HVAC contractors running service and construction projects with dispatch and job costing.",
-            "best": ["buildops", "contractor-foreman", "buildertrend"],
-            "note": "BuildOps is the MEP specialist; Simpro is the deeper operations platform for larger shops."
-        },
-        {
-            "slug": "service-contractors",
-            "name": "Service Contractors",
-            "description": "Service-focused contractors — HVAC, plumbing, electrical — running dispatch, invoicing, and recurring maintenance.",
-            "best": ["knowify", "buildertrend", "contractor-foreman"],
-            "note": "Service Fusion's unlimited-user pricing and Kickserv's budget pricing serve the smaller end."
-        }
-    ]
+    {
+      "slug": "buildertrend",
+      "name": "Buildertrend",
+      "tagline": "Construction management built for custom home builders and remodelers, with a client portal homeowners actually use.",
+      "description": "Buildertrend is the dominant construction management platform for custom home builders, remodelers, and specialty contractors, combining client communication, scheduling, selection management, and financials in one system. Its client portal — selections, approvals, photo updates — is the feature that sells it to homeowners. Pricing is quote-based and scales with company size, and the 2024 CoConstruct acquisition makes it the clear consolidator of the residential space.",
+      "rating": 4.3,
+      "reviewCount": 2400,
+      "founded": 2006,
+      "hq": "Omaha, Nebraska",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "specialty-contractor",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "Vendor pricing page (buildertrend.com/pricing) publishes no dollar figures: custom quote via sales call, unlimited users included, all features included from day one, no per-user or per-project fees, and a promo for ~10% off when paying annually. G2's pricing page (June 2025 snapshot) confirms 'Buildertrend has not provided pricing information,' rates perceived cost $$$$$ (5/5), and reports user-reviewed averages: 3 months to implement, 14-16 months to ROI, 9% average discount negotiated. No verified monthly dollar figure exists in any source checked ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â any specific number circulating (e.g. ~$400-500/mo) is unverified."
+      },
+      "features": [
+        "Client portal with selections, approvals, and project updates homeowners can actually follow",
+        "CRM and lead pipeline with proposals and e-signing",
+        "Bids, estimates, and change orders with client approval tracking",
+        "Scheduling and daily logs for job-site coordination",
+        "Job costing and budget tracking tied to real expenses",
+        "Subcontractor portal for subs to submit bids, invoices, and docs",
+        "Buildertrend AI for drafting updates, summaries, and document capture",
+        "Buildertrend Wallet for payments and construction spending, plus an integrations marketplace (QuickBooks, etc.)"
+      ],
+      "pros": [
+        "Unlimited users on every plan ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â PMs, office staff, and subs all get in without per-seat math",
+        "The client-facing portal is the best in the segment; homeowners get selections, approvals, and updates in one place, which cuts 'what's the status?' texts",
+        "All features included from day one ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no tier gating, so you don't outgrow your plan",
+        "20 years of category focus (founded 2006, CODiE 2025 winner) with an active product cadence and deep QuickBooks/integration support",
+        "Strong mobile app that field crews and owners actually use"
+      ],
+      "cons": [
+        "Quote-only pricing with no published numbers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you have to sit through a sales call to learn what you'd pay, and G2 users rate perceived cost $$$$$",
+        "Implementation is heavy: G2 reviewers average 3 months to get live, and small shops report feeling overwhelmed by the feature set",
+        "Built for home builders and remodelers first ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â commercial GCs and single-trade contractors will find it less fit than Procore or trade-specific tools",
+        "Review scores are solid but not stellar (4.3 on G2, ~3% one-star), with recurring gripes about support responsiveness and update cadence on older features"
+      ],
+      "bestFor": "Custom home builders and remodelers running multiple concurrent projects who want unlimited users and a client portal that keeps homeowners happy.",
+      "verdict": "Buildertrend is the safe, proven pick for custom home builders and remodelers: unlimited users, an all-inclusive feature set, and a homeowner portal that genuinely reduces client friction. The trade-offs are opaque, sales-led pricing and a 3-month implementation ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â if you're a small single-trade shop or a commercial GC, price out Procore and trade-specific tools before you sign.",
+      "quickbooks": true,
+      "rivals": [
+        "coconstruct",
+        "jobnimbus",
+        "buildxact"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "residential-builder": "Core market and where Buildertrend shines ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â selections, change orders, client portal, and schedule map one-to-one onto the custom build process, and unlimited users means the whole office plus subs stay in the loop.",
+        "remodeling": "Dedicated solution page and a natural fit: remodel jobs live and die on selections and change orders, and the client portal keeps homeowners approving without site visits.",
+        "specialty-contractor": "Vendor markets a specialty-contractors solution page, but single-trade shops often find the home-builder-centric workflow heavier than they need ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â evaluate against trade-specific tools.",
+        "commercial-gc": "There's a commercial solution page, but commercial GCs comparing Buildertrend usually end up cross-shopping Procore, which has the deeper commercial document/RFI tooling."
+      },
+      "website": "https://www.buildertrend.com"
+    },
+    {
+      "slug": "coconstruct",
+      "name": "CoConstruct",
+      "tagline": "Selections-and-financials-first project management for custom home builders and remodelers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â now being folded into Buildertrend.",
+      "description": "CoConstruct was the other major platform for custom home builders and remodelers, known for its selections management and homeowner communication. Buildertrend acquired it in 2024, and the two products are merging: the CoConstruct site now redirects prospects to Buildertrend, and existing accounts are migrating over. It still matters as a comparison point — existing CoConstruct users evaluating stay-vs-switch, and buyers who want to know what they're inheriting.",
+      "rating": 4.7,
+      "reviewCount": 900,
+      "founded": 2005,
+      "hq": "Charlottesville, VA",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "CoConstruct publishes no pricing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â coconstruct.com/pricing redirects to a Buildertrend migration page. Known data points: (1) ContractorsAndBuilders.com (verified 2026-03-13): two flat-monthly plans ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Active $199/mo (estimating, specs, selections, scheduling, to-dos) and Plus $399/mo (adds budgeting, change orders, time clock); free trial offered. (2) G2 pricing page: '2 pricing editions, starting from $99 to $399'. (3) TrustRadius: '4 pricing plans, ranges from $49 to $499'. (4) ProjectManager (Jun 2026): entry plan advertised at $99/mo on product pages, otherwise custom quote. (5) Projul (Oct 2025): entry plan reported at $4,788/yr (~$399/mo), unconfirmed by CoConstruct. (6) Post-migration context: Buildertrend starts at $499/mo, priced by annual construction volume plus onboarding package. The user lead of 'from ~$199/mo' is verified by the ContractorsAndBuilders plan table."
+      },
+      "features": [
+        "Selections and allowances management (client picks, upgrades, vendor lead times)",
+        "Estimating and budgeting with job costing and financial dashboards",
+        "Client portal with selections, approvals, and project updates",
+        "Scheduling and to-do lists tied to project phases",
+        "Change orders with client approval workflow",
+        "Subcontractor messaging and coordination",
+        "QuickBooks Online integration for financials",
+        "Mobile app for field access to plans, selections, and daily updates"
+      ],
+      "pros": [
+        "Best-in-class selections/allowances workflow ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â clients pick finishes inside the tool, which is why custom builders stay",
+        "Strong client communication: portal, updates, and approvals keep homeowners out of your inbox",
+        "Deep financial/budget tools (job costing, AR) that most builder-focused PM tools lack ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Buildertrend's own acquisition post called the estimating/financial module industry-leading",
+        "High review ratings: 4.7/5 on Capterra across 270 reviews",
+        "Sub messaging and coordination built into the project, not bolted on"
+      ],
+      "cons": [
+        "Steep learning curve and tedious implementation ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â practitioners repeatedly cite onboarding pain",
+        "Pricing opacity and lock-in complaints: no public pricing, historical price hikes, and weak data portability if you leave",
+        "Invoicing and estimating feel clunky next to the rest of the product",
+        "Mobile app reliability complaints (freezes, slow photo uploads)",
+        "Platform uncertainty: being migrated into Buildertrend with no public sunset date ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â new buyers are effectively buying a transition"
+      ],
+      "bestFor": "Custom home builders and remodelers who want client-facing selections and real job-costing financials in one tool.",
+      "verdict": "CoConstruct was the residential builder's financial heavyweight ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â selections, allowances, and job costing in a package clients actually use ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â and it earned a 4.7/5 Capterra rating on the strength of it. The catch in late 2026: Buildertrend acquired it in 2021 and the migration is \"entering its final phase,\" so custom builders should evaluate CoConstruct and Buildertrend together and price the transition, not just the subscription.",
+      "quickbooks": true,
+      "rivals": [
+        "buildertrend",
+        "jobnimbus"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "residential-builder": "Core market. Selections, allowances, and client-approval workflows were purpose-built for custom builds, and Buildertrend's acquisition post singled out CoConstruct's financial/estimating module as the complement custom builders needed.",
+        "commercial-gc": "Works for residential GCs, but the product is residential-focused; commercial GCs will hit the edges (no deep commercial tooling), which is why Buildertrend steers commercial toward its own platform.",
+        "remodeling": "Strong fit ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the Plus tier (budgeting, change orders, time clock) targets remodelers running kitchens, baths, and whole-home renovations where change orders and client selections drive margin."
+      },
+      "website": "https://www.coconstruct.com"
+    },
+    {
+      "slug": "contractor-foreman",
+      "name": "Contractor Foreman",
+      "tagline": "Procore-style construction management at a price small contractors can actually afford.",
+      "description": "Contractor Foreman is the value pick of construction management: a full-featured platform — estimating, scheduling, daily logs, invoicing, QuickBooks sync — at prices that start under $50/month. It's aimed at small to mid-size contractors who find Procore and Buildertrend priced for bigger shops. The interface is functional rather than polished, but the feature-per-dollar ratio is the best on this list.",
+      "rating": 4.5,
+      "reviewCount": 1600,
+      "founded": 2017,
+      "hq": "Forest City, North Carolina",
+      "trades": [
+        "commercial-gc",
+        "remodeling",
+        "roofing",
+        "electrical",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 49,
+        "range": "$49ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$399/mo",
+        "note": "Annual billing: Basic $49/mo (1 user, $588/yr), Standard $105/mo (up to 3 users), Plus $166/mo (up to 8 users, most popular), Pro $221/mo (up to 15 users), Unlimited $332/mo (unlimited users, free setup). Monthly billing (Standard and up only): $139/$199/$279/$399. 30-day free trial and 100-day money-back guarantee. Verified on vendor pricing page 2026-12-31."
+      },
+      "features": [
+        "AI Estimator with takeoffs and a real-time cost database",
+        "Estimates, invoices, change orders, and online payments via Stripe (2.9% + $0.30)",
+        "Sub-contracts and bid management for comparing subs side-by-side",
+        "Gantt scheduling, daily logs, and GPS-enabled time cards",
+        "Client portal plus built-in CRM/leads (Angi Leads integration)",
+        "Document management: submittals, drawing/PDF markup, forms and checklists",
+        "QuickBooks integration (two-way) with Gusto payroll sync; Xero coming Dec 2026",
+        "Safety toolkit: incidents, safety meetings, permits, and inspections"
+      ],
+      "pros": [
+        "Best price-to-feature ratio in the category ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â estimating, job costing, scheduling, and client portals at a fraction of Procore or Buildertrend",
+        "Unlimited users on the top tier, so big crews don't multiply the bill the way per-seat tools do",
+        "Genuinely easy to learn; consistently rated for quick adoption, and support answers the phone",
+        "30-day free trial plus a 100-day money-back guarantee makes the switch nearly risk-free",
+        "Ships monthly updates and listens to customers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â feature requests actually make it in"
+      ],
+      "cons": [
+        "User caps on the lower tiers sting: $49/mo is a single user and $105/mo caps at 3, so a growing team jumps tiers fast",
+        "Accounting is QuickBooks-centric ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Xero users have to wait until December 2026",
+        "Scheduling and job costing are solid but shallower than Procore or MS Project for large commercial work",
+        "No monthly billing option below Standard, and monthly plans cost roughly 2.7x the annual rate"
+      ],
+      "bestFor": "Small-to-mid residential GCs, remodelers, and trade contractors who want most of Procore's toolkit without enterprise pricing or an implementation project.",
+      "verdict": "Contractor Foreman is the all-around value pick in construction PM: you get 80% of what Procore does for roughly 20% of the cost, with a 4.5-star consensus rating to back it up. If your team is under ~15 people and you live in QuickBooks, it's the easiest recommendation on the board ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â just budget for the tier jump as headcount grows.",
+      "quickbooks": true,
+      "rivals": [
+        "buildxact",
+        "stack",
+        "kickserv"
+      ],
+      "affiliate": {
+        "program": "Contractor Foreman Affiliate Program (PartnerStack)",
+        "commission": "Tier 1: $150 per qualified demo + 20% commission; Tier 2: $150 per demo + 15%; Tier 3 (review/comparison/coupon sites): 10%. Annual plans pay once on first payment; monthly plans pay per payment up to 12 months; no commission on renewals",
+        "cookie": "90 days from last click (restarted by each new click)",
+        "url": "https://contractorforeman.partnerstack.com/"
+      },
+      "tradeNotes": {
+        "commercial-gc": "The core target ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the site's Who We Serve pages lead with GCs, and the tier structure (1 user up to unlimited) is built for small GC teams growing from one person to fifteen. Marketed as 'Procore-style' for small commercial teams, but job costing and scheduling are shallower than Procore ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â best for small commercial GCs under ~15 people.",
+        "remodeling": "Estimating, change orders, and a client portal cover the remodel workflow, and the QuickBooks-centric accounting fits most remodelers' books.",
+        "roofing": "Roofing is a served segment, but JobNimbus and Roofr are more roofing-specific; CF covers the basics (estimates, invoices, photos) without roofing workflows like material orders or production tracking.",
+        "electrical": "Dedicated electrical contractor page; time cards and sub-contract management fit electrical subs running crews and subcontractors.",
+        "specialty-contractor": "Sub-contracts and side-by-side bid management are the pitch for trade contractors comparing subs and tracking their own work."
+      },
+      "website": "https://contractorforeman.com"
+    },
+    {
+      "slug": "buildops",
+      "name": "BuildOps",
+      "tagline": "Field service and project management platform built specifically for commercial MEP contractors.",
+      "description": "BuildOps is a construction management platform built specifically for commercial mechanical, electrical, and plumbing contractors — service work, project work, and dispatch in one system. It's the modern challenger to Simpro and ServiceTrade in the MEP space, with a cleaner interface and strong QuickBooks/ERP integrations. Pricing is quote-based and per-user.",
+      "rating": 4.1,
+      "reviewCount": 500,
+      "founded": 2018,
+      "hq": "Los Angeles, CA",
+      "trades": [
+        "commercial-gc",
+        "electrical",
+        "plumbing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "No published pricing. Per-user pricing covering field and office users; subcontractor accounts are free. Two plan flavors: Service-only (dispatch/work orders) and full projects (PM, budgets, billing). Implementation is included in the quote rather than a separate fee. Integrations with Viewpoint Vista/Spectrum, Sage Intacct, NetSuite, and QuickBooks. All details from vendor site and review coverage; actual numbers only come from a sales quote."
+      },
+      "features": [
+        "Service dispatch and work order management built for commercial MEP",
+        "Project management with budgets, change orders, and progress billing",
+        "Mobile app for field techs ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â time tracking, photos, signatures, daily logs",
+        "Deep accounting integrations: QuickBooks, Sage Intacct, NetSuite, Viewpoint Vista/Spectrum",
+        "Inventory and purchasing management with supplier tracking",
+        "Equipment/asset records with full service history per unit",
+        "Subcontractor management with free subcontractor user accounts",
+        "Dashboards and reporting for office and field"
+      ],
+      "pros": [
+        "Purpose-built for commercial MEP ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â not a residential service tool with commercial features bolted on",
+        "Accounting integrations are the deepest in the category (Vista, Spectrum, Sage, NetSuite, QuickBooks)",
+        "Implementation is included in the quote, not a surprise add-on",
+        "Subcontractor users are free, which matters on job sites that lean heavily on subs",
+        "Real momentum: 1,500+ commercial contractors, $127M Series C, Deloitte Fast 500 #73 in 2026"
+      ],
+      "cons": [
+        "No published pricing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you can't budget without talking to sales",
+        "Overkill and overpriced for small residential service shops",
+        "4.1 on G2 is good but split: a meaningful tail of 1-3ÃƒÂ¢Ã‹Å“Ã¢â‚¬Â¦ reviews cites onboarding and support responsiveness",
+        "Feature-heavy; onboarding takes real time and commitment before it pays off"
+      ],
+      "bestFor": "Commercial mechanical, electrical, and plumbing contractors who want service dispatch and project management in one system.",
+      "verdict": "The strongest purpose-built platform for commercial MEP field service ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â if you're tired of duct-taping QuickBooks to a PM tool, it's worth a demo. Get the quote in writing and budget time for onboarding.",
+      "quickbooks": true,
+      "rivals": [
+        "simpro",
+        "service-fusion",
+        "contractor-foreman"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "commercial-gc": "Core audience: commercial contractors running MEP service and projects, from regional subs to national firms.",
+        "electrical": "Electrical contractors are a primary vertical ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â dispatch, work orders, and equipment history map directly to commercial electrical service work.",
+        "plumbing": "Same as electrical: commercial plumbing service operations (dispatch, billing, asset records) are first-class features.",
+        "specialty-contractor": "Fits HVAC/mechanical, fire/life safety, and refrigeration contractors who need commercial-grade service + project workflows."
+      },
+      "website": "https://www.buildops.com"
+    },
+    {
+      "slug": "simpro",
+      "name": "Simpro",
+      "tagline": "Quote-to-cash operations software for job shops and mid-market mechanical, electrical, and plumbing contractors.",
+      "description": "Simpro is an Australian-born operations platform for trade contractors, covering quoting, job management, scheduling, purchasing, and accounting in one system. It's the strongest fit for mechanical, electrical, and plumbing companies that have outgrown spreadsheets but don't need Procore's general-contractor toolset. Pricing is quote-based and per-user, and implementation takes more effort than a typical SMB tool.",
+      "rating": 4.1,
+      "reviewCount": 900,
+      "founded": 2002,
+      "hq": "Brisbane, Queensland, Australia",
+      "trades": [
+        "electrical",
+        "plumbing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "Per-user subscription quoted via sales; the pricing page (Wayback 2026 snapshot) shows only 'Request Pricing' with no dollar figures. G2 data points: average implementation ~3 months, 45 integrations. Third-party roundups estimate roughly $100-200/user/mo depending on modules and user count ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â unverified, treat as ballpark only."
+      },
+      "features": [
+        "Quoting and estimating with versioned quotes and approvals",
+        "Job scheduling and dispatch for crews",
+        "Job costing and work-in-progress tracking",
+        "CRM ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â leads, opportunities, and quote pipeline",
+        "Purchasing, inventory, and supplier management",
+        "45+ integrations (accounting, payroll, GPS, suppliers)",
+        "Mobile app for field crews",
+        "Service/maintenance job management alongside project work"
+      ],
+      "pros": [
+        "Quoting is the strongest workflow in the product ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â built for shops that live on quotes, not just project tracking",
+        "Scales credibly from a small job shop to a mid-market contractor without switching tools",
+        "BigChange acquisition (Oct 2024) added funding and a roadmap without killing the product",
+        "Deep inventory/purchasing controls that most construction PM tools lack"
+      ],
+      "cons": [
+        "No public pricing at all ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you have to sit through a sales process to get a number",
+        "~3-month average implementation is real, not marketing; plan for it",
+        "Per-user pricing gets expensive as office + field headcount grows",
+        "Feature depth means setup and admin overhead; small shops can feel buried"
+      ],
+      "bestFor": "Quote-driven job shops and mid-market MEP contractors who need estimating, inventory, and job costing in one system and have budget for a real implementation.",
+      "verdict": "Simpro is the serious operations pick for job shops that outgrow spreadsheets but don't need Procore. The catch: no public pricing and a multi-month implementation, so go in prepared for both.",
+      "quickbooks": true,
+      "rivals": [
+        "service-fusion",
+        "contractor-foreman",
+        "buildops"
+      ],
+      "affiliate": {
+        "program": "Simpro Partner Program (referral)",
+        "commission": "10% referral commission, 20% at the top tier",
+        "cookie": "none published (referral-based, tracked via Allbound partner portal)",
+        "url": "https://www.simprogroup.com/partners"
+      },
+      "tradeNotes": {
+        "electrical": "Core Simpro market ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â electrical contractors get quoting, job costing, and inventory in one flow; BigChange/US expansion targets this vertical.",
+        "plumbing": "Plumbing job shops are a headline vertical; quote-to-cash plus service work fits maintenance-and-install plumbing businesses.",
+        "specialty-contractor": "Positioned for mechanical/HVAC and other specialty trades doing quote-based work with inventory-heavy operations."
+      },
+      "website": "https://www.simpro.com"
+    },
+    {
+      "slug": "service-fusion",
+      "name": "Service Fusion",
+      "tagline": "Field service management with unlimited users on every plan",
+      "description": "Service Fusion bundles dispatch, invoicing, inventory, and VOIP calling into a field service platform with unlimited users on every plan — a rare pricing model in this category. It's a strong value pick for plumbing, HVAC, and electrical service companies that want QuickBooks sync without per-seat math. The trade-offs are a dated interface and a support reputation that's mixed.",
+      "rating": 4.3,
+      "reviewCount": 1100,
+      "founded": 2011,
+      "hq": "Concord, CA",
+      "trades": [
+        "plumbing",
+        "electrical",
+        "mechanical",
+        "service-contractors"
+      ],
+      "pricing": {
+        "model": "tiered",
+        "starting": 220,
+        "range": "$220–$552/mo (annual) — unlimited users on all plans",
+        "note": "Starter $220/mo, Plus $339/mo, Pro $552/mo billed annually; Starter is $259/mo month-to-month. Unlimited users on every plan.",
+        "plans": [
+          {
+            "name": "Starter",
+            "price": "$220/mo annual ($259 monthly)",
+            "users": "Unlimited",
+            "note": "Dispatch, invoicing, CRM, QuickBooks sync"
+          },
+          {
+            "name": "Plus",
+            "price": "$339/mo annual",
+            "users": "Unlimited",
+            "note": "Adds scheduling, VOIP calling, inventory"
+          },
+          {
+            "name": "Pro",
+            "price": "$552/mo annual",
+            "users": "Unlimited",
+            "note": "Adds advanced reporting, API, custom fields"
+          }
+        ]
+      },
+      "features": [
+        "Dispatch board",
+        "Invoicing & payments",
+        "Inventory management",
+        "VOIP calling",
+        "QuickBooks sync",
+        "Customer CRM",
+        "Mobile app",
+        "Route planning"
+      ],
+      "pros": [
+        "Unlimited users on every plan — cheap as the team grows",
+        "Built-in VOIP calling and dispatch in one tool",
+        "Native QuickBooks sync on all plans"
+      ],
+      "cons": [
+        "Interface feels dated next to newer field service tools",
+        "Support quality is a recurring complaint in reviews",
+        "No free tier — $220/mo minimum"
+      ],
+      "bestFor": "Plumbing, HVAC, and electrical service companies with growing crews",
+      "verdict": "Service Fusion's unlimited-user pricing is the headline: a 30-tech shop pays the same as a 5-tech shop. If dispatch, calling, and QuickBooks matter more than polish, it's one of the best values in field service.",
+      "quickbooks": true,
+      "rivals": [
+        "kickserv",
+        "simpro",
+        "contractor-foreman"
+      ],
+      "affiliate": {
+        "program": "Refer-a-Friend (in-house)",
+        "commission": "Referral rewards per signed referral",
+        "cookie": null,
+        "url": "https://referrals.servicefusion.com/v2/2/register"
+      },
+      "tradeNotes": {
+        "plumbing": "Dispatch + invoicing + QB sync covers most plumbing service operations.",
+        "electrical": "Unlimited users make it affordable for larger electrical service teams.",
+        "mechanical": "VOIP + dispatch + inventory fits mechanical service shops.",
+        "service-contractors": "The unlimited-user model is the differentiator for growing service firms."
+      },
+      "website": "https://www.servicefusion.com"
+    },
+    {
+      "slug": "jobnimbus",
+      "name": "JobNimbus",
+      "tagline": "CRM-first job management built for roofers and exterior contractors, with estimates, payments, and automations bolted on.",
+      "description": "JobNimbus started as a CRM for roofers and grew into a full project management platform for exterior trades — roofing, siding, gutters, windows — with pipeline management, job costing, and a mobile app crews actually use. It's consistently rated the #1 roofing software on G2, and the App Store ratings (4.8) back up the field-credibility. Non-roofing exterior contractors get the same workflow with less roofing-specific tooling.",
+      "rating": 4.6,
+      "reviewCount": 1800,
+      "founded": 2013,
+      "hq": "Lehi, Utah",
+      "trades": [
+        "roofing",
+        "specialty-contractor",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "quote-based",
+        "starting": null,
+        "range": "Custom quote",
+        "note": "No prices published on jobnimbus.com/pricing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â plans are tiered by user count and quoted via sales. Tiers: Essentials (up to 3 users, 3 boards, 10 automations, 2 integrations, no multi-location), Pro (up to 10 users, 5 boards, 30 automations, 5+ integrations, up to 2 locations), Premium (up to 19 users, unlimited boards, 100 automations, unlimited integrations, up to 5 locations, premium support with SLAs), Enterprise (20+ users, unlimited everything). All tiers include unlimited contacts, estimates, documents, eSign, reports, invoices, financing, supplier integrations, QuickBooks sync, and JobNimbus Payments. Monthly and annual agreements available; 14-day free trial, no credit card. Optional paid add-ons: Engage (texting/communication), Analytics AI, Analytics Enterprise; Pro Services (guided setup/onboarding) is a paid add-on. No required setup fees. No independent third-party pricing figures could be verified ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â G2/Capterra/TrustRadius pricing pages were blocked and search results were vendor-dominated."
+      },
+      "features": [
+        "Boards-based CRM pipeline (lead ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ estimate ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ production ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ paid) with unlimited contacts on every plan",
+        "Estimates and proposals, including SumoQuote branded proposals with eSign (acquired 2023)",
+        "EagleView / measurement integrations to measure a roof before quoting",
+        "Workflow automations for follow-ups and job-stage moves (10-100+ depending on tier)",
+        "Material ordering from suppliers inside the app, with supplier integrations",
+        "Invoicing, JobNimbus Payments, and customer financing (all plans)",
+        "Engage two-way texting and customer communication (paid add-on)",
+        "Mobile app for field crews, plus QuickBooks Online/Desktop sync"
+      ],
+      "pros": [
+        "Genuinely roofing/exterior-native: dedicated industry pages, EagleView measurement support, and G2 #1 in roofing software ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the workflow matches how roofers actually sell and build",
+        "Easy to adopt; consistently praised as one of the easiest construction CRMs to admin, which matters when crews hate software",
+        "CRM through payment in one system: estimates, eSign, invoicing, payments, and financing all included on every tier, no per-feature upsell to get paid",
+        "QuickBooks sync is solid and included on all plans, so bookkeeping doesn't become a second data-entry job",
+        "Automation engine is strong for follow-up-heavy sales (storm/insurance roofing runs on follow-up volume)"
+      ],
+      "cons": [
+        "Pricing is quote-only with user-count caps per tier ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you can't budget without talking to sales, and adding users can push you into a higher tier",
+        "CRM-first, not a full production/scheduling platform: no drag-and-drop job scheduling or dispatch the way Jobber, ServiceTitan, or Service Fusion offer, so bigger GCs may need a second tool",
+        "Best features are gated: Engage texting and Analytics are paid add-ons, and premium support/SLAs require Premium or Enterprise",
+        "User limits (3/10/19) are tight for growing crews ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a 12-person shop is stuck between Pro and Premium",
+        "Setup depth: teams commonly lean on the paid Pro Services onboarding to get boards, automations, and supplier integrations configured right"
+      ],
+      "bestFor": "Roofing and exterior contractors (roofing, siding, gutters, fencing) who want a CRM that wins and tracks jobs through to payment without enterprise-grade complexity.",
+      "verdict": "JobNimbus is the safe pick for roofers and exterior contractors who live in the sales pipeline and want estimating, payments, and QuickBooks in one easy-to-run system ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â it's less compelling for full-service GCs who need real production scheduling. Start the 14-day trial, but get the quote in writing before committing, since pricing is sales-gated and tier jumps are user-count driven.",
+      "quickbooks": true,
+      "rivals": [
+        "acculynx",
+        "buildertrend",
+        "contractor-foreman"
+      ],
+      "affiliate": {
+        "program": "PartnerStack ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â customer referral program plus a dedicated Affiliate & Referral Partners track under the Partners program",
+        "commission": "$300 flat per qualified referral (not a percentage); referred customer gets $100 off their first month; payouts 45 days after the referral signs up and meets requirements; unlimited referrals",
+        "cookie": "Not published on the referral or partners pages",
+        "url": "https://dash.partnerstack.com/application?company=jobnimbus&group=referralpartner"
+      },
+      "tradeNotes": {
+        "roofing": "Core market ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â JobNimbus started in roofing and still markets hardest here: dedicated roofing industry page, EagleView measurement integration, storm/insurance follow-up automations, and G2 #1 ranking in roofing software. Roofer Marketers acquisition (2022) shows how deep the roofing focus runs.",
+        "specialty-contractor": "Dedicated industry pages for fencing, siding, and gutters alongside roofing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the same quote-heavy, measurement-driven, follow-up-heavy sales motion, so the fit is nearly identical to roofing.",
+        "commercial-gc": "Workable but not the sweet spot: JobNimbus publishes comparison pages against Jobber, Service Fusion, ProLine, and Projul, and its boards/production tools suit remodel-oriented GCs, but it lacks the scheduling/dispatch depth of those tools, so full-service GCs often outgrow it."
+      },
+      "website": "https://www.jobnimbus.com"
+    },
+    {
+      "slug": "acculynx",
+      "name": "AccuLynx",
+      "tagline": "Roofing-specific CRM, project management, and materials ordering",
+      "description": "AccuLynx is a roofing-only platform: CRM, job management, production tracking, and — its standout feature — direct integration with ABC Supply and other roofing material suppliers for ordering. Roofers choose it over JobNimbus when supplier-integrated materials ordering becomes the bottleneck. Pricing is quote-based and scales with company size.",
+      "rating": 4.5,
+      "reviewCount": 700,
+      "founded": 2012,
+      "hq": "Rock Hill, SC",
+      "trades": [
+        "roofing"
+      ],
+      "pricing": {
+        "model": "quote",
+        "starting": null,
+        "range": "Quote-based, scales with company size",
+        "note": "No public pricing; most reviews put small-roofer setups in the low hundreds per month. Free trial available.",
+        "plans": []
+      },
+      "features": [
+        "Roofing CRM",
+        "Job & production management",
+        "Materials ordering (ABC Supply)",
+        "Measurements & job sites",
+        "Customer portal",
+        "QuickBooks integration",
+        "Mobile app",
+        "Reporting"
+      ],
+      "pros": [
+        "Materials ordering built into the job record — rare and valuable",
+        "Roofing-only focus shows in every workflow",
+        "Strong review scores (4.5+ across G2/Capterra)"
+      ],
+      "cons": [
+        "Roofing only — nothing for other trades",
+        "Quote-based pricing",
+        "Best value tied to supplier integrations"
+      ],
+      "bestFor": "Roofing contractors who want CRM, production, and materials ordering in one system",
+      "verdict": "AccuLynx is the roofing platform that treats materials ordering as a first-class feature. If your crew fights supplier paperwork more than sales pipeline, it beats a generic roofing CRM.",
+      "quickbooks": true,
+      "rivals": [
+        "jobnimbus",
+        "buildertrend"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "roofing": "The only roofing-specific platform on this list with integrated materials ordering."
+      },
+      "website": "https://www.acculynx.com"
+    },
+    {
+      "slug": "buildxact",
+      "name": "Buildxact",
+      "tagline": "Estimating-first construction management from Australia, with dealer-integrated pricing and unlimited users on every paid plan.",
+      "description": "Buildxact is an Australian-born residential construction platform built around takeoff and estimating first, with project management, invoicing, and supplier catalog pricing layered on. It's the estimating engine for custom home builders and remodelers who want takeoffs tied to real supplier prices. The free Go tier makes it the easiest serious tool to trial on this list.",
+      "rating": 4.4,
+      "reviewCount": 800,
+      "founded": 2011,
+      "hq": "Melbourne, VIC, Australia (global HQ); US office: Austin, TX",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "commercial-gc",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 169,
+        "range": "$169-$509/mo annual ($199-$599/mo monthly)",
+        "note": "Four tiers: Go (free, 5 AI credits); Foundation $199/mo ($169/mo annual, $2,030/yr); Pro $399/mo ($339/mo annual, $4,070/yr); Master $599/mo ($509/mo annual, $6,110/yr). Unlimited users on all paid plans. Add-ons: Blu Estimate Generator +$99/mo, Blu Takeoff Assistant +$99/mo, Blu Estimate Reviewer +$149/mo. 15% discount with annual billing (12-month commitment). 14-day free trial. Prices exclude GST where applicable. Verified via Jina reader proxy (pricing page blocks bots)."
+      },
+      "features": [
+        "Digital takeoff and estimating with reusable templates",
+        "Dealer/material catalog integration (Home Depot + dealer connections) for live pricing",
+        "Job costing and cost tracking with budget vs. actuals",
+        "Scheduling and site management (Onsite mobile app)",
+        "Lead management and customer communication",
+        "Invoicing and QuickBooks accounting integration",
+        "Blu AI assistant ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Estimate Generator, Takeoff Assistant, Estimate Reviewer (add-ons)",
+        "Professional proposals with digital signatures"
+      ],
+      "pros": [
+        "Dealer-integrated pricing means estimates use real catalog costs, not guesses",
+        "Unlimited users on every paid plan ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no per-seat math",
+        "Free Go tier with 5 AI credits to test before committing",
+        "US-based support with a Texas phone number and Central-Time hours",
+        "Blu AI add-ons (estimate generation, takeoff, review) are genuinely useful, not gimmicks"
+      ],
+      "cons": [
+        "Top tier is the most expensive in this batch ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Master runs $599/mo monthly",
+        "AI features are add-ons ($99-$149/mo each) on Foundation/Pro",
+        "US product is younger than the Australian original (US launch 2020)",
+        "G2 review base is modest (41) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â smaller community than JobTread",
+        "Annual plans require a 12-month commitment"
+      ],
+      "bestFor": "Residential builders and remodelers who want dealer-integrated estimating and job costing in one subscription.",
+      "verdict": "Buildxact is the most complete estimate-to-job-cost package in this batch, and unlimited users on every paid plan is genuinely fair. If you want the deepest dealer pricing integration and can commit to annual billing, it's the safest pick ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â JobTread undercuts on price and has the bigger community.",
+      "quickbooks": true,
+      "rivals": [
+        "contractor-foreman",
+        "stack",
+        "buildertrend"
+      ],
+      "affiliate": {
+        "program": "Partner program (in-house, launched 2018)",
+        "commission": "none published",
+        "cookie": "none published",
+        "url": "buildxact.com ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â partner program signup form (no public /partners page as of 2026-12-31)"
+      },
+      "tradeNotes": {
+        "residential-builder": "Builders & Remodelers is the flagship served segment; estimating, job costing, and dealer pricing are built around custom residential work.",
+        "remodeling": "Markets to remodelers alongside builders, with a dedicated Kitchen & Bath remodeling segment.",
+        "commercial-gc": "Used by GCs for takeoff, estimating, and cost tracking; the US site serves Builders & Remodelers and Trades as core audiences.",
+        "specialty-contractor": "Trades & Specialist Contractors is an explicit served segment; dealer-integrated pricing helps trade contractors estimate accurately."
+      },
+      "website": "https://www.buildxact.com"
+    },
+    {
+      "slug": "stack",
+      "name": "STACK",
+      "tagline": "Online takeoff and estimating for construction",
+      "description": "STACK (by ConstructionWatch) is a cloud takeoff and estimating platform: digitize plans in the browser, measure, and build estimates without installing desktop software. It's the modern alternative to desktop takeoff tools for estimators who want collaboration and a lower price point. A free Takeoff & Estimate tier exists; the full platform is priced per user.",
+      "rating": 4.4,
+      "reviewCount": 600,
+      "founded": 2010,
+      "hq": "Austin, TX",
+      "trades": [
+        "commercial-gc",
+        "specialty-contractor",
+        "residential-builder"
+      ],
+      "pricing": {
+        "model": "tiered",
+        "starting": 348,
+        "range": "$348/user/mo (full platform); free Takeoff & Estimate tier",
+        "note": "Full platform is $348/user/mo. A free Takeoff & Estimate tier covers basic browser takeoffs. Annual discounts available.",
+        "plans": []
+      },
+      "features": [
+        "Browser-based takeoff",
+        "Estimating & assemblies",
+        "Plan holder & markup",
+        "Bid comparison",
+        "Takeoff collaboration",
+        "QuickBooks integration",
+        "Mobile app",
+        "Reporting"
+      ],
+      "pros": [
+        "No install — takeoffs run in the browser",
+        "Assemblies and bid comparison speed up repeat work",
+        "Free tier to evaluate"
+      ],
+      "cons": [
+        "$348/user/mo is steep for solo estimators",
+        "Less depth than desktop tools on complex commercial",
+        "Takeoff-only unless you add the full platform"
+      ],
+      "bestFor": "Estimators and GCs who want browser-based takeoff without desktop software",
+      "verdict": "STACK is the browser takeoff standard: digitize, measure, and compare bids without installing anything. The free tier makes it the easiest serious entry point; the $348/user/mo full platform is where the collaboration tools live.",
+      "quickbooks": true,
+      "rivals": [
+        "buildxact",
+        "contractor-foreman",
+        "fieldwire"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "commercial-gc": "Bid comparison and assemblies fit commercial estimating.",
+        "specialty-contractor": "Subs use it to bid from plan sets quickly.",
+        "residential-builder": "Takeoffs work for residential too, if catalogs fit."
+      },
+      "website": "https://www.stackconstruct.com"
+    },
+    {
+      "slug": "raken",
+      "name": "Raken",
+      "tagline": "Daily reports and field documentation for construction crews",
+      "description": "Raken is a daily reports and field documentation app: crews fill out daily logs, attach photos, track manpower and weather, and office staff get a clean record without chasing texts. It's the simplest tool on this list to adopt — the pitch is 'your foremen will actually use it.' It's documentation-first, not a full PM platform, which is both its strength and its limit.",
+      "rating": 4.6,
+      "reviewCount": 1200,
+      "founded": 2014,
+      "hq": "Irvine, CA",
+      "trades": [
+        "commercial-gc",
+        "specialty-contractor",
+        "residential-builder",
+        "mechanical",
+        "electrical"
+      ],
+      "pricing": {
+        "model": "tiered",
+        "starting": 23,
+        "range": "$23–$59/user/mo (annual, min 3 users)",
+        "note": "Basic $23/user/mo, Performance $59/user/mo, billed annually with a 3-user minimum. 5 users = $69 (Basic) to $177 (Performance) per month total.",
+        "plans": [
+          {
+            "name": "Basic",
+            "price": "$23/user/mo annual",
+            "users": "3 min",
+            "note": "Daily reports, photos, weather"
+          },
+          {
+            "name": "Performance",
+            "price": "$59/user/mo annual",
+            "users": "3 min",
+            "note": "Adds time tracking, workforce management, custom fields"
+          }
+        ]
+      },
+      "features": [
+        "Daily reports",
+        "Photo & video logs",
+        "Manpower tracking",
+        "Weather tracking",
+        "Time tracking",
+        "Offline mode",
+        "QuickBooks time export",
+        "Custom templates"
+      ],
+      "pros": [
+        "Foremen actually fill it out — lowest adoption friction",
+        "Clean daily log records with photos",
+        "Cheap per user with a 3-user minimum"
+      ],
+      "cons": [
+        "Documentation only — no estimating or full PM",
+        "Performance tier is where the useful features live",
+        "No client-facing portal"
+      ],
+      "bestFor": "GCs and subs who need daily logs without adopting a full PM platform",
+      "verdict": "Raken solves one problem completely: the daily report. If your field crew's logs live in text messages, Raken is the cheapest fix, and the photo documentation pays for itself on the first dispute.",
+      "quickbooks": false,
+      "rivals": [
+        "fieldwire",
+        "contractor-foreman",
+        "buildertrend"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "commercial-gc": "Daily logs across multiple commercial jobs.",
+        "specialty-contractor": "Subs document manpower and progress cleanly.",
+        "residential-builder": "Daily logs for build sites.",
+        "mechanical": "Manpower tracking fits mechanical crews.",
+        "electrical": "Daily reports for electrical subs."
+      },
+      "website": "https://www.rakenapp.com"
+    },
+    {
+      "slug": "fieldwire",
+      "name": "Fieldwire",
+      "tagline": "Field plan management and task coordination (Hilti-owned)",
+      "description": "Fieldwire is a field-first construction coordination app: plans in the cloud, tasks assigned to crews, RFIs and markups synced between office and field. Hilti acquired it in 2019, and it's become the default field layer for subs and mid-size GCs who find Procore heavy. The free tier is genuinely usable; the paid tiers unlock the coordination features.",
+      "rating": 4.6,
+      "reviewCount": 1400,
+      "founded": 2014,
+      "hq": "San Francisco, CA",
+      "trades": [
+        "commercial-gc",
+        "specialty-contractor",
+        "mechanical",
+        "electrical"
+      ],
+      "pricing": {
+        "model": "tiered",
+        "starting": 0,
+        "range": "Free / $39 / $64 / $89 per user/mo (annual)",
+        "note": "Free tier (basic plans & tasks), then Basic $39, Pro $64, Business Plus $89 per user/mo annual. RFIs, submittals, change orders, and budget features are gated to Business Plus.",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "users": "Unlimited",
+            "note": "Basic plans, tasks, checklists"
+          },
+          {
+            "name": "Basic",
+            "price": "$39/user/mo annual",
+            "users": "Unlimited",
+            "note": "Adds task management, forms"
+          },
+          {
+            "name": "Pro",
+            "price": "$64/user/mo annual",
+            "users": "Unlimited",
+            "note": "Adds plan management, markups"
+          },
+          {
+            "name": "Business Plus",
+            "price": "$89/user/mo annual",
+            "users": "Unlimited",
+            "note": "Adds RFIs, submittals, change orders, budget"
+          }
+        ]
+      },
+      "features": [
+        "Cloud plans & markups",
+        "Task management",
+        "RFIs & submittals",
+        "Photo documentation",
+        "Offline mode",
+        "Checklists & inspections",
+        "Hilti integration",
+        "Reporting"
+      ],
+      "pros": [
+        "Fastest field adoption of any PM tool — crews learn it in a day",
+        "Free tier is genuinely useful",
+        "Hilti backing means continued investment"
+      ],
+      "cons": [
+        "RFIs/submittals/change orders gated to the $89 tier",
+        "Field-first: weak on estimating and financials",
+        "Hilti integration pushes toward Hilti tools"
+      ],
+      "bestFor": "Field crews and subs who need plans, tasks, and markups without Procore overhead",
+      "verdict": "Fieldwire is the field layer: plans, tasks, and markups that foremen actually open. It's the best-value coordination tool on this list, as long as you don't need the Business Plus tier's RFI/submittal machinery.",
+      "quickbooks": false,
+      "rivals": [
+        "raken",
+        "procore",
+        "autodesk-build"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "commercial-gc": "Field coordination across commercial jobs.",
+        "specialty-contractor": "Subs run plans and tasks without Procore.",
+        "mechanical": "Layout and coordination fit mechanical work.",
+        "electrical": "Field tasks and markups for electrical subs."
+      },
+      "website": "https://www.fieldwire.com"
+    },
+    {
+      "slug": "esub",
+      "name": "eSUB",
+      "tagline": "Construction management for commercial subcontractors",
+      "description": "eSUB is a construction management platform built specifically for commercial subcontractors — electrical, mechanical, plumbing, and fire — covering bidding, submittals, change orders, daily logs, and AP/AR. It's the sub-focused alternative to Procore: same workflow depth, priced and scoped for subs rather than GCs. QuickBooks integration is native and deep.",
+      "rating": 4.3,
+      "reviewCount": 400,
+      "founded": 2009,
+      "hq": "San Clemente, CA",
+      "trades": [
+        "electrical",
+        "mechanical",
+        "plumbing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "quote",
+        "starting": null,
+        "range": "Quote-based, per-user pricing",
+        "note": "No public pricing; per-user subscriptions scaled to modules. Most sub contractors report per-user pricing in the low hundreds per month.",
+        "plans": []
+      },
+      "features": [
+        "Bidding",
+        "Submittals",
+        "Change orders",
+        "Daily logs",
+        "AP/AR management",
+        "QuickBooks integration",
+        "Mobile app",
+        "Document management"
+      ],
+      "pros": [
+        "Sub-specific: bidding through AP/AR in one flow",
+        "Deep native QuickBooks integration",
+        "Change order management built for subs"
+      ],
+      "cons": [
+        "Quote-only pricing",
+        "Sub focus means less GC tooling",
+        "Interface is functional, not modern"
+      ],
+      "bestFor": "Commercial subcontractors (electrical, mechanical, plumbing, fire)",
+      "verdict": "eSUB is the sub's construction management platform: bid, submit, change-order, and bill without Procore's GC baggage. The native QuickBooks integration is the feature that keeps accounting happy.",
+      "quickbooks": true,
+      "rivals": [
+        "procore",
+        "fieldwire",
+        "contractor-foreman"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "electrical": "Core segment — electrical subs run bid-to-AR on it.",
+        "mechanical": "Submittals and change orders fit mechanical subs.",
+        "plumbing": "Commercial plumbing subs are a target segment.",
+        "specialty-contractor": "Any commercial sub tired of spreadsheets."
+      },
+      "website": "https://www.esub.com"
+    },
+    {
+      "slug": "autodesk-build",
+      "name": "Autodesk Build",
+      "tagline": "Construction management inside the Autodesk ecosystem (PlanGrid + Build merged)",
+      "description": "Autodesk Build is the construction management layer of Autodesk Construction Cloud, formed by folding PlanGrid and Autodesk Build together. Its pull is ecosystem gravity: if your GCs and architects live in Revit, AutoCAD, and Navisworks, Build gives you shared documents, issues, and field data on the same models. Standalone it's a weaker Procore competitor — it's strongest when the design-to-construction chain is already Autodesk.",
+      "rating": 4.3,
+      "reviewCount": 1500,
+      "founded": 2016,
+      "hq": "San Rafael, CA",
+      "trades": [
+        "commercial-gc",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "quote",
+        "starting": null,
+        "range": "Quote-based (per-user subscription)",
+        "note": "Sold through Autodesk sales and resellers; no public pricing page. Autodesk Construction Cloud Collections bundles multiple products. Legacy PlanGrid/Build pricing ran roughly $375/user/year.",
+        "plans": []
+      },
+      "features": [
+        "Document management",
+        "Field issues & markup",
+        "Model coordination (Revit/Navisworks)",
+        "Forms & checklists",
+        "Scheduling (Revit-linked)",
+        "Budget & cost",
+        "PlanGrid heritage drawings",
+        "Autodesk Construction Cloud integration"
+      ],
+      "pros": [
+        "Unmatched when design files are already in Revit/AutoCAD",
+        "PlanGrid's drawing markup heritage built in",
+        "Scales from specialty sub to enterprise GC"
+      ],
+      "cons": [
+        "Weak alone — needs the Autodesk design ecosystem to shine",
+        "Quote-based pricing with no public numbers",
+        "Steeper learning curve for field crews"
+      ],
+      "bestFor": "Commercial GCs and specialty contractors already deep in Autodesk design tools",
+      "verdict": "Autodesk Build earns its place when the model chain matters: shared Revit/Navisworks data, PlanGrid-grade markups, and one cloud for design and field. Outside the Autodesk ecosystem, Procore or Fieldwire is the easier sell.",
+      "quickbooks": false,
+      "rivals": [
+        "procore",
+        "fieldwire",
+        "buildertrend"
+      ],
+      "affiliate": {
+        "program": "CJ Affiliate (in-house program on CJ)",
+        "commission": "7%+ per sale, $850 average order value",
+        "cookie": "60 days",
+        "url": "https://signup.cj.com/member/signup/publisher/?cid=860966#/branded"
+      },
+      "tradeNotes": {
+        "commercial-gc": "Strongest when the GC/design chain is Autodesk-native.",
+        "specialty-contractor": "Useful for subs coordinating against Revit models."
+      },
+      "website": "https://www.autodesk.com/products/autodesk-build/overview"
+    },
+    {
+      "slug": "kickserv",
+      "name": "Kickserv",
+      "tagline": "Simple CRM and scheduling for small service and construction companies",
+      "description": "Kickserv is a lightweight field service and construction CRM: leads, estimates, scheduling, invoicing, and QuickBooks sync at a price small shops can absorb. It's owned by EverCommerce and targets 1–20 person service businesses — plumbers, electricians, landscapers, and small GCs. It's not a project management tool; it's the affordable way to stop running the office on spreadsheets and text messages.",
+      "rating": 4.2,
+      "reviewCount": 400,
+      "founded": 2010,
+      "hq": "Norman, OK",
+      "trades": [
+        "plumbing",
+        "electrical",
+        "service-contractors"
+      ],
+      "pricing": {
+        "model": "tiered",
+        "starting": 60,
+        "range": "$60–$199/mo",
+        "note": "Pricing is by user count: 5 users $60/mo, 10 users $119/mo, 20 users $199/mo. 14-day free trial.",
+        "plans": [
+          {
+            "name": "5 users",
+            "price": "$60/mo",
+            "users": "5",
+            "note": "CRM, estimates, invoicing, scheduling"
+          },
+          {
+            "name": "10 users",
+            "price": "$119/mo",
+            "users": "10",
+            "note": "Adds QuickBooks Online sync"
+          },
+          {
+            "name": "20 users",
+            "price": "$199/mo",
+            "users": "20",
+            "note": "Full feature set"
+          }
+        ]
+      },
+      "features": [
+        "CRM & lead tracking",
+        "Estimates & proposals",
+        "Scheduling & dispatch",
+        "Invoicing & payments",
+        "QuickBooks sync",
+        "Mobile app",
+        "Time tracking",
+        "Email marketing"
+      ],
+      "pros": [
+        "Cheapest credible option on this list",
+        "QuickBooks Desktop and Online integrations",
+        "Genuinely easy to learn for field crews"
+      ],
+      "cons": [
+        "Shallow on construction-specific features (no takeoffs, no job-costing depth)",
+        "20-user cap — outgrows it eventually",
+        "Small review footprint compared to bigger rivals"
+      ],
+      "bestFor": "1–20 person service contractors and small GCs",
+      "verdict": "Kickserv is the budget on-ramp: CRM, estimates, scheduling, and QuickBooks for $60–$199/mo. Small GCs and service shops that don't need Procore-class depth will find it covers 80% of the need at a fraction of the cost.",
+      "quickbooks": true,
+      "rivals": [
+        "service-fusion",
+        "contractor-foreman",
+        "knowify"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "plumbing": "Popular with small plumbing service shops.",
+        "electrical": "Simple enough for small electrical contractors.",
+        "service-contractors": "Budget pick for 1–20 person service firms."
+      },
+      "website": "https://www.kickserv.com"
+    },
+    {
+      "slug": "buildbook",
+      "name": "BuildBook",
+      "tagline": "The client-facing construction platform custom builders and remodelers use to look organized ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â and actually stay organized.",
+      "description": "BuildBook is a project management platform for remodelers and custom builders, centered on a client portal where homeowners see selections, photos, schedules, and messages in one place. It's lighter than Buildertrend — fewer moving parts, faster setup — which is the point for remodelers who don't need enterprise depth. QuickBooks integration and a mobile app round out the package.",
+      "rating": 4.5,
+      "reviewCount": 400,
+      "founded": 2018,
+      "hq": "New York, NY",
+      "trades": [
+        "residential-builder",
+        "remodeling"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 79,
+        "range": "$79-$279+/mo annual ($99-$349/mo monthly)",
+        "note": "Solo $79/mo annual ($99/mo monthly, 1 user); Team $149/mo annual ($179-$186/mo monthly, 2-9 users); Business from $249-$279/mo annual ($299-$349/mo monthly, 6-10+ users). $20/mo per user for 8+ users. Site shows two slightly different Business-tier tables. 10-day free trial, no credit card required."
+      },
+      "features": [
+        "CRM and sales pipeline",
+        "Estimating and proposals",
+        "Job costing and budgets",
+        "Client selections and allowances tracking",
+        "Scheduling and task manager",
+        "Client dashboard with team/client chat",
+        "Daily logs",
+        "QuickBooks integration and mobile apps"
+      ],
+      "pros": [
+        "Best-looking UI in the batch ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â fastest to learn",
+        "Selections and allowances tracking is genuinely good for custom work",
+        "Cheapest entry point ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Solo at $79/mo annual",
+        "10-day free trial, no credit card",
+        "Backed by Housecall Pro (Codefied Inc.)"
+      ],
+      "cons": [
+        "G2 listing has 0 reviews ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â thin third-party validation",
+        "Business-tier pricing is inconsistent across the site ($249 vs $279 starting)",
+        "Small team (~5 LinkedIn employees) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â roadmap risk",
+        "QuickBooks-only sync, no Xero",
+        "Residential-only focus"
+      ],
+      "bestFor": "Custom home builders and remodelers who want a client-facing tool their customers will actually use.",
+      "verdict": "BuildBook is the pick for builders who sell on experience ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the client portal and selections tracking are the best in the batch. The trade-off is validation: zero G2 reviews and a small team mean you're betting on the product and the Housecall Pro backing.",
+      "quickbooks": true,
+      "rivals": [
+        "buildertrend",
+        "coconstruct",
+        "contractor-foreman"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "residential-builder": "Built specifically for custom home builders ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â selections, allowances, and the client dashboard handle the high-touch custom process.",
+        "remodeling": "Remodelers are the co-primary segment; the site markets to both custom builders and remodelers."
+      },
+      "website": "https://www.buildbook.com"
+    },
+    {
+      "slug": "knowify",
+      "name": "Knowify",
+      "tagline": "Project management and job costing for trade contractors, built to sit on top of QuickBooks Online.",
+      "description": "Knowify is a project management platform for specialty contractors — HVAC, plumbing, electrical, painting — built around job costing and a native QuickBooks integration that's deeper than a sync: Knowify writes into QuickBooks rather than just mirroring it. It's the pick for subs who want real job costing without leaving the QuickBooks ecosystem. Client portal and scheduling are included but secondary to the financials.",
+      "rating": 4.5,
+      "reviewCount": 500,
+      "founded": 2012,
+      "hq": "New York, NY",
+      "trades": [
+        "electrical",
+        "plumbing",
+        "specialty-contractor",
+        "remodeling",
+        "roofing",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "published flat-rate tiers",
+        "starting": 99,
+        "range": "$99-$329/mo",
+        "note": "Annual billing basis. Core: $99/mo annual ($149/mo monthly), includes 1 user, extra users $29/mo each. Advanced: $329/mo annual ($399/mo monthly), includes 10 users. Enterprise: custom quote (unlimited users, inventory, RFIs/submittals, QuickBooks Desktop, Intuit Enterprise Suite, prevailing wage/Davis Bacon). Add-ons: Service Pro $99/mo ($199 monthly), live equipment tracking from $25/vehicle/mo, equipment tracking $19/unit/mo, tool tracking $99/mo. Hardware at cost on annual plans, free on 2-3 year terms."
+      },
+      "features": [
+        "Two-way QuickBooks Online sync (customers, invoices, bills, payments flow both ways)",
+        "AIA billing with G702/G703 pay applications and WIP reporting",
+        "Job costing, budgets, and profitability tracking per job",
+        "Change orders with client approval workflow",
+        "Scheduling, daily logs, and time tracking",
+        "Service Pro add-on for field service work (dispatch, invoicing) alongside contract jobs",
+        "Fleet and equipment tracking add-ons",
+        "AI Connector / MCP server for Claude and ChatGPT"
+      ],
+      "pros": [
+        "The QuickBooks integration is the real deal ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â two-way sync means the books stay in QB and Knowify handles the jobs, which is exactly what subs want",
+        "Published pricing with a $99 entry point is rare in this category; you can budget before talking to sales",
+        "AIA billing, WIP reporting, and prevailing wage support make it credible for commercial subs, not just residential trades",
+        "Simple, learnable UI ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â G2 reviewers consistently say it's easier to adopt than Procore or Buildertrend"
+      ],
+      "cons": [
+        "Core includes only 1 user; $29/mo per extra user adds up faster than flat-rate competitors",
+        "QuickBooks Online is effectively required ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Desktop support is Enterprise-only",
+        "Estimating/takeoff is lighter than dedicated estimating tools; big commercial shops may pair it with something else",
+        "Smaller ecosystem (~45 integrations) than the Procore/Buildertrend crowd"
+      ],
+      "bestFor": "Trade contractors and commercial subs who live in QuickBooks and need job costing plus AIA billing without Procore-level money.",
+      "verdict": "The best QuickBooks-native option for trade contractors: transparent pricing, real commercial features like AIA billing and prevailing wage, and a UI that office staff actually adopt. If you're not on QuickBooks Online, look elsewhere.",
+      "quickbooks": true,
+      "rivals": [
+        "contractor-foreman",
+        "service-fusion",
+        "kickserv"
+      ],
+      "affiliate": null,
+      "tradeNotes": {
+        "electrical": "Dedicated electrical contractor page; job costing and QuickBooks sync fit typical electrical sub workflows.",
+        "plumbing": "Dedicated plumbing page; same QuickBooks-centric job costing pitch for plumbing subs.",
+        "specialty-contractor": "Dedicated painting contractor page; service work possible via the Service Pro add-on. HVAC, concrete, and excavation pages round out the trade coverage; Service Pro add-on handles the service/maintenance side.",
+        "remodeling": "Dedicated remodeler page; change orders and client portal suit remodel-heavy workflows.",
+        "roofing": "Commercial roofing page; AIA billing and WIP reporting target commercial roofers rather than residential re-roof.",
+        "commercial-gc": "AIA pay apps (G702/G703), WIP reporting, and prevailing wage/Davis Bacon support (Enterprise) are aimed squarely at commercial subs and GCs."
+      },
+      "website": "https://www.knowify.com"
+    },
+    {
+      "slug": "houzz-pro",
+      "name": "Houzz Pro",
+      "tagline": "Design-forward project management from the home-improvement marketplace giant ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â best known for 3D floor plans and client-facing presentation, now with AI takeoffs, scheduling, and notetaking.",
+      "description": "Houzz Pro is the strongest pick for remodelers and design-build firms that sell through presentation, because the 3D floor plans and client-facing tools are genuinely best-in-class and the Houzz profile doubles as a lead source. Trade-focused contractors who only need takeoffs and job costing should price the $399 Teams tier against construction-specific PM tools before committing to an annual contract.",
+      "rating": 4.3,
+      "founded": 2009,
+      "hq": "Palo Alto, California",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 249,
+        "range": "$249-$399/mo",
+        "note": "Vendor pricing page (Dec 2026): Pro $249/mo for 1 user (estimates, invoices/payments, 3D floor plans, CRM, AI notetaking); Teams $399/mo for 5 users (adds takeoffs, budget/bid management, premium profile, email marketing, custom website) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â confirmed via the page's own JSON-LD (minPrice 399, USD/month); Enterprise is a custom quote (unlimited users, VIP support, QuickBooks support, migration team). Free plan exists. Advertising package add-on starts at $499/mo. 30-day free trial. Practitioner reviews indicate annual contracts billed up front rather than month-to-month. Historical context: G2's June 2025 snapshot showed the older Starter $59 / Essential $99 / Ultimate $179+ structure, since repackaged into Pro/Teams/Enterprise."
+      },
+      "features": [
+        "3D floor plans with multi-floor support and AI-powered renders",
+        "Automated takeoffs and estimating",
+        "Invoicing and online payments",
+        "CRM with client messaging, approvals, and project communication",
+        "AI scheduling and Gantt-chart project management",
+        "AI meeting notetaking",
+        "Email marketing and custom website builder (Teams plan)",
+        "QuickBooks Online support and dedicated migration team (Enterprise)"
+      ],
+      "pros": [
+        "Best-in-class client-facing presentation ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 3D floor plans, AI renders, and branded proposals that genuinely help close design-heavy remodel jobs",
+        "Built-in lead generation: the Houzz Pro profile and marketplace exposure feed leads, not just software",
+        "True all-in-one ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â CRM, project management, takeoffs, invoicing, and payments in one subscription instead of five tools",
+        "AI features are practical rather than gimmicky (takeoffs, scheduling, notetaking all do real work)",
+        "Strong mobile app ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 4.65/5 across 5,100+ App Store ratings"
+      ],
+      "cons": [
+        "Takeoffs, budget management, and bid management are locked behind the $399/mo Teams tier ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a 60% jump from Pro that solo operators feel immediately",
+        "Annual contracts billed up front; consumer-side reviews (SmartCustomer 2.3/5) document billing/refund friction, pushy sales reps, and surprise add-on charges",
+        "Thin G2 review base (15 reviews) versus Capterra's 1,000+ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the headline rating picture leans on one platform",
+        "3D model conversions capped at 415/month under fair use ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â heavy designers will brush the ceiling",
+        "Per-team pricing with paid add-ons for extra users; scaling a crew costs more than headcount math suggests"
+      ],
+      "bestFor": "Remodelers and design-build firms that win high-ticket renovation work by selling clients on presentation ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 3D visuals, branded proposals, and a polished client experience.",
+      "verdict": "Houzz Pro is the strongest pick for remodelers and design-build firms that sell through presentation, because the 3D floor plans and client-facing tools are genuinely best-in-class and the Houzz profile doubles as a lead source. Trade-focused contractors who only need takeoffs and job costing should price the $399 Teams tier against construction-specific PM tools before committing to an annual contract.",
+      "affiliate": null,
+      "tradeNotes": {
+        "remodeling": "Houzz Pro's home turf ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the platform grew out of Houzz's remodeling and design audience. 3D floor plans, AI renders, and client-facing presentation help remodelers sell high-ticket renovation projects, and the Houzz Pro profile doubles as a lead source.",
+        "residential-builder": "Explicitly targeted in the product's own positioning ('perfect for Custom & Commercial Builders'); multi-floor 3D floor plans and assembly details suit high-end custom work, but takeoffs and budget management require the $399/mo Teams tier.",
+        "commercial-gc": "Design-build GCs get CRM, Gantt scheduling, invoicing, and payments in one place, but contractors who don't sell on client-facing 3D visuals may find better value in construction-specific PM tools at the same price point."
+      },
+      "website": "https://pro.houzz.com"
+    },
+    {
+      "slug": "jobtread",
+      "name": "JobTread",
+      "tagline": "All-in-one platform for custom builders and remodelers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â CRM, estimating, job costing, selections, and client portal at a flat base price.",
+      "description": "JobTread is the strongest all-rounder here: best rating, most transparent pricing, free onboarding, and a CoConstruct migration path that gives it momentum. The per-user fee is the trade-off, but for a 5-10 person builder it still lands under Buildxact Master.",
+      "rating": 5,
+      "founded": 2019,
+      "hq": "Dallas, TX",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "roofing",
+        "specialty-contractor",
+        "commercial-gc"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 199,
+        "range": "$199/mo + $20/mo per internal user",
+        "note": "Flat $199/mo base + $20/mo per internal user. No contract or setup fees. Free implementation, training, and support. 20% discount with annual billing. 30-day money-back guarantee. Tiered breaks after 10 users. Priced in USD."
+      },
+      "features": [
+        "CRM and sales pipeline with lead tracking",
+        "Estimating and takeoff",
+        "Job costing with budget vs. actuals and change orders",
+        "Selections and allowances tracking for clients",
+        "Client portal with approvals, payments, and communication",
+        "Scheduling, daily logs, and to-dos",
+        "QuickBooks two-way sync",
+        "Mobile app for field teams"
+      ],
+      "pros": [
+        "Flat $199/mo base with no contract or setup fees ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the most predictable pricing in the batch",
+        "Free implementation, training, and support included",
+        "5.0/5 on G2 across 96 reviews ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â best-rated in the batch",
+        "Absorbing CoConstruct customers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â migration path and real momentum",
+        "30-day money-back guarantee"
+      ],
+      "cons": [
+        "$20/mo per internal user adds up for larger teams",
+        "No free tier ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â $199/mo is the floor",
+        "Residential-first; commercial features are newer",
+        "The 20% annual discount requires upfront commitment"
+      ],
+      "bestFor": "Custom home builders and remodelers who want everything in one tool with white-glove onboarding.",
+      "verdict": "JobTread is the strongest all-rounder here: best rating, most transparent pricing, free onboarding, and a CoConstruct migration path that gives it momentum. The per-user fee is the trade-off, but for a 5-10 person builder it still lands under Buildxact Master.",
+      "affiliate": {
+        "program": "In-house referral program",
+        "commission": "10% of referred customer revenue, first 12 months",
+        "cookie": "none published",
+        "url": "jobtread.com/referrals"
+      },
+      "tradeNotes": {
+        "residential-builder": "Home Builders is the flagship segment; selections, client portal, and budget tracking are built for custom homes.",
+        "remodeling": "Remodelers are an explicit segment; job costing and change-order tracking handle remodel scope creep.",
+        "roofing": "Roofers are an explicit segment on the about page.",
+        "specialty-contractor": "Outdoor Living is an explicit segment ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â decks, patios, outdoor kitchens. Pool Builders and Outdoor Living segments cover pool and hardscape contractors. Specialty Contractors is an explicit segment.",
+        "commercial-gc": "Commercial Contractors and Specialty Contractors are explicit segments; the platform covers full GC workflow. Commercial Contractors is an explicit segment."
+      },
+      "website": "https://www.jobtread.com"
+    },
+    {
+      "slug": "buildern",
+      "name": "Buildern",
+      "tagline": "AI-first construction management with takeoff, scheduling, and a client portal ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â free for unlimited field users, priced for office teams.",
+      "description": "Buildern is the most ambitious product in the batch ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â AI takeoff, MCP connector, free field users ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â but also the most expensive entry and the least validated by third-party reviews. If you want AI and move fast, trial it; if you want proven stability, JobTread or Buildxact.",
+      "rating": 4.7,
+      "founded": 2021,
+      "hq": "Glendale, CA",
+      "trades": [
+        "residential-builder",
+        "remodeling",
+        "commercial-gc",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 260,
+        "range": "$260-$800/mo (annual billing)",
+        "note": "Starter $260/mo ($3,120/yr, 2 users, 5 AI credits); Pro $440/mo ($5,280/yr, 4 users, 10 AI credits); Advanced $800/mo ($9,600/yr, 4 users, 250 AI credits); Enterprise custom. Extra office users +$100/mo. Field workers, subs, vendors, and clients free. 20% savings with annual billing. 7-day trial, no credit card. Paid onboarding: Essential $2,000 / Growth $3,500 / Premium from $5,000."
+      },
+      "features": [
+        "AI-powered estimating and takeoff",
+        "Gantt scheduling and to-dos",
+        "Budgeting and job costing",
+        "POs, daily logs, and change orders",
+        "Client portal with selections and allowances",
+        "QuickBooks/Xero two-way sync",
+        "MCP connector for Claude/ChatGPT",
+        "Mobile app (iOS/Android)"
+      ],
+      "pros": [
+        "Free unlimited field workers, subs, vendors, and clients ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â only office users cost money",
+        "AI takeoff plus an MCP connector for Claude/ChatGPT is genuinely novel",
+        "Weekly release cadence ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â fastest-moving product in the batch",
+        "7-day trial, no credit card",
+        "Four Software Finder 2026 awards (Best Features, Support, Value, Easiest to Use)"
+      ],
+      "cons": [
+        "Most expensive entry ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â $260/mo Starter includes only 2 users",
+        "AI credits are metered; 5 on Starter is tight",
+        "Onboarding fees $2,000-$5,000+ on top of subscription",
+        "Founded 2021, 11-50 employees ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â youngest and smallest in the batch",
+        "No retrievable numeric G2/Capterra rating ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â award badges only"
+      ],
+      "bestFor": "Tech-forward builders and GCs who want AI estimating and don't mind paying for the newest platform.",
+      "verdict": "Buildern is the most ambitious product in the batch ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â AI takeoff, MCP connector, free field users ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â but also the most expensive entry and the least validated by third-party reviews. If you want AI and move fast, trial it; if you want proven stability, JobTread or Buildxact.",
+      "affiliate": null,
+      "tradeNotes": {
+        "residential-builder": "Home Builders is the primary segment; selections/allowances and the client portal support custom builds.",
+        "remodeling": "Remodelers are an explicit segment.",
+        "commercial-gc": "Dedicated GC solutions page; notes the product is 'mostly focused on residential project management.' Commercial Contractors is an explicit segment on the site.",
+        "specialty-contractor": "Specialty Contractors is an explicit segment."
+      },
+      "website": "https://www.buildern.com"
+    },
+    {
+      "slug": "projul",
+      "name": "Projul",
+      "tagline": "Flat-rate project management for residential GCs and remodelers ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no per-user fees, ever.",
+      "description": "Projul is the flat-rate answer to per-seat construction software: honest published pricing, a client portal built for residential design/build, and a user base to match. Solo operators will find it pricey; 5-20 person residential shops will find it the best value in the category.",
+      "rating": 4.9,
+      "founded": 2019,
+      "hq": "Saint George, UT",
+      "trades": [
+        "commercial-gc",
+        "residential-builder",
+        "remodeling",
+        "electrical",
+        "plumbing",
+        "roofing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published flat-rate tiers",
+        "starting": 199,
+        "range": "$199-$1,199/mo",
+        "note": "Annual billing basis. Starter: $199/mo annual ($2,388/yr) or $249/mo monthly, up to 3 users. Core: $399/mo annual or $529/mo monthly, up to 10 users. Core+ (Most Popular): $599/mo annual or $799/mo monthly, up to 20 users. Pro: $1,199/mo annual or $1,599/mo monthly, unlimited users + AI Connect. Flat-rate pricing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no per-user fees at any tier."
+      },
+      "features": [
+        "Client portal with selections, approvals, and payments",
+        "Project scheduling and task management",
+        "Change order and allowance tracking",
+        "Invoicing and payment processing",
+        "Document and photo management per project",
+        "CRM/lead-to-project pipeline",
+        "AI Connect (Pro tier) for AI-assisted workflows",
+        "QuickBooks integration"
+      ],
+      "pros": [
+        "Flat-rate pricing is the headline win ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a 15-person GC pays the same as a 3-person one, which changes the math vs per-seat tools",
+        "Published pricing on the site; no demo-gated quote required",
+        "Client portal and selections are built for residential design/build workflows",
+        "5,000+ contractors and strong review scores (4.9 G2 / 4.7 Capterra as claimed on site)"
+      ],
+      "cons": [
+        "$199/mo entry price is steep for a solo operator or 1-2 person shop",
+        "Starter caps at 3 users ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â most growing GCs land on Core+ ($599/mo) quickly",
+        "Founded 2019, so younger and smaller than Buildertrend/JobTread; fewer integrations",
+        "Commercial features are thinner than Procore-class tools despite the commercial-GC positioning"
+      ],
+      "bestFor": "Residential GCs, custom builders, and remodelers with 3-20 staff who want flat-rate pricing and a strong client portal.",
+      "verdict": "Projul is the flat-rate answer to per-seat construction software: honest published pricing, a client portal built for residential design/build, and a user base to match. Solo operators will find it pricey; 5-20 person residential shops will find it the best value in the category.",
+      "affiliate": {
+        "program": "In-house affiliate program (Projul-run, not network-based)",
+        "commission": "Commission on every referral, uncapped; exact percentage not published",
+        "cookie": "none published",
+        "url": "https://projul.com/affiliate-program/"
+      },
+      "tradeNotes": {
+        "commercial-gc": "Core audience ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â flat-rate pricing and client portal aimed at residential GCs of 3-20+ staff. Commercial GC industry pages exist and Pro tier targets larger firms, but commercial features are lighter than Procore-class tools.",
+        "residential-builder": "Selections, allowances, and client approvals map to custom build workflows; 30+ industry pages include custom builders.",
+        "remodeling": "Dedicated remodeler positioning; change orders and client communication suit remodel-heavy businesses.",
+        "electrical": "Industry page for electrical contractors among the 30+ trade verticals.",
+        "plumbing": "Industry page for plumbing contractors.",
+        "roofing": "Industry page for roofing contractors.",
+        "specialty-contractor": "Industry page for painting contractors. Industry page for hardscape/landscape contractors. Broad trade coverage via 30+ industry pages; flat-rate pricing suits trade crews of any size."
+      },
+      "website": "https://projul.com"
+    },
+    {
+      "slug": "proline",
+      "name": "ProLine",
+      "tagline": "Roofing-native CRM and sales platform with AI voice agents that answer calls and book inspections around the clock.",
+      "description": "A promising roofing-native CRM with genuinely useful AI features and transparent pricing, but almost no independent reviews to verify the claims ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â treat the first 90 days as a paid pilot.",
+      "rating": 0,
+      "founded": 2021,
+      "hq": "Atlanta, GA",
+      "trades": [
+        "roofing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published tiers",
+        "starting": 497,
+        "range": "$497-$1,697/mo",
+        "note": "Three published tiers: GOOD $497/mo, BETTER $797/mo, BEST $1,697/mo. Each tier includes 3 seats and PRO Credits (3k/15k/30k respectively). BETTER adds AI voice agents, call summaries, call scoring, insurance estimate manager, and roleplay trainer. BEST adds audience segmentation, marketing broadcasts, social planner, and landing pages (coming soon). Done-for-you setup included. A free 'Base Account' plan exists for basic use."
+      },
+      "features": [
+        "Roofing-specific CRM with local tracking numbers and speed-to-lead workflows",
+        "AI voice agents that answer inbound calls and book inspections 24/7",
+        "Instant quotes and proposals with material and labor pricing",
+        "Material orders and invoicing built into the sales flow",
+        "Integrations with QuickBooks, suppliers, and measurement providers",
+        "Call summaries, call scoring, and insurance estimate manager (BETTER tier+)",
+        "Marketing broadcasts, audience segmentation, and social planner (BEST tier)",
+        "Super Admin role for franchises and multi-location operations"
+      ],
+      "pros": [
+        "Roofing-native workflow ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â lead to quote to order to invoice without forcing a generic CRM into shape",
+        "AI voice agents genuinely answer and book, not just a chatbot widget",
+        "Done-for-you setup lowers the adoption barrier",
+        "3 seats included even on the entry tier, which is generous for the price point"
+      ],
+      "cons": [
+        "$497/mo entry price is steep for a small roofing crew",
+        "Effectively zero third-party review base (0 G2 reviews, absent from Capterra) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you're buying on vendor claims",
+        "Seat and PRO Credit limits can get expensive as a team scales",
+        "Young company with a small team (~46 employees) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â support depth is unproven"
+      ],
+      "bestFor": "Roofing companies that want lead-to-close automation with AI handling inbound calls and inspection booking.",
+      "verdict": "A promising roofing-native CRM with genuinely useful AI features and transparent pricing, but almost no independent reviews to verify the claims ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â treat the first 90 days as a paid pilot.",
+      "affiliate": null,
+      "tradeNotes": {
+        "roofing": "Core product: built around roofing sales workflows ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â inspections, insurance estimates, material orders, and storm/marketing outreach.",
+        "specialty-contractor": "Used by exterior contractors (siding/gutters) whose sales process mirrors roofing; same quote-to-order flow applies."
+      },
+      "website": "https://useproline.com"
+    },
+    {
+      "slug": "roofr",
+      "name": "Roofr",
+      "tagline": "Roofing-native CRM, estimating, and instant satellite measurements ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â measure a roof without climbing on it, then quote, sell, and get paid.",
+      "description": "Roofr is the roofing specialist's pick when measurements drive the sale: instant satellite reports, unlimited users, and a free tier to start make it the lowest-friction way to run a roofing sales pipeline. Watch the per-report measurement fees and add-on stacking as you scale, and get the Measure+ pricing quirk explained before you commit.",
+      "rating": 4.7,
+      "founded": 2016,
+      "hq": "Toronto, ON, Canada",
+      "trades": [
+        "roofing",
+        "specialty-contractor"
+      ],
+      "pricing": {
+        "model": "published",
+        "starting": 109,
+        "range": "$109ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$349/mo",
+        "note": "Vendor pricing page (roofr.com/pricing, checked 2026-12-31): Starter $0/mo free (unlimited users, measurement reports $19 each, ESX reports $12 each); Measure+ $109/mo; Essentials $249/mo; Scale $349/mo (most popular ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â adds crew management, QuickBooks sync, role-based permissions). Unlimited users on every plan including free ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no per-seat pricing anywhere. Measurement reports are pay-per-report on top of any plan ($19 on Starter, $13 on paid plans). Add-ons: Instant Estimator $125ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$149/mo, Roofr Sites (beta) $85ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$99/mo, AI Receptionist (beta) $85ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“$99/mo. Month-to-month or annual (~15% cheaper); credit card only; data export on cancellation. Oddity flagged: the page shows Measure+ at $109/mo monthly but $209/mo on the annual toggle ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â likely a measurement-delivery-time switch rather than a true price, unverified. Promo through Dec 31: 12 free measurements on Essentials/Scale."
+      },
+      "features": [
+        "Instant satellite roof measurements with pitch, ridge, and hip detection ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no ladder needed",
+        "CRM pipeline built for roofing sales (lead ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ estimate ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ production ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ paid)",
+        "Estimates and proposals with material costs, e-signing, and financing options",
+        "Measurement reports pay-per-report (instant or ESX-grade) on every plan",
+        "Crew management and job scheduling (Scale plan)",
+        "QuickBooks sync, CompanyCam integration, Gmail/Google Calendar, limited Zapier",
+        "Mobile app for field crews and sales reps",
+        "AI Receptionist (beta) and Roofr Sites (beta) add-ons"
+      ],
+      "pros": [
+        "Measurements are the killer feature ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â instant satellite reports mean reps can quote a roof from the office, which is why roofers pick Roofr over generic CRMs",
+        "Unlimited users on every plan including the free Starter tier ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no per-seat math as the crew grows",
+        "Roofing-native workflow end to end: measure, estimate, propose, e-sign, invoice, and get paid in one tool",
+        "Free Starter tier is genuinely usable for solo operators ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â you only pay when you need CRM depth or crew management",
+        "Practical integration set: CompanyCam for job photos, QuickBooks for books, Gmail/Calendar for the sales side"
+      ],
+      "cons": [
+        "Measurement reports cost extra per report ($19 Starter, $13 paid) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a high-volume shop's measurement bill stacks on top of the subscription",
+        "Add-ons pile up: Instant Estimator, Roofr Sites, and AI Receptionist are all separate monthly charges",
+        "Pricing page has an unexplained Measure+ inversion ($109/mo monthly vs $209/mo annual toggle) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â worth clarifying with sales before signing",
+        "Review ratings are hard to verify independently ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the 4.7/5 headline is vendor-claimed (G2 and Capterra pages were bot-blocked at check time)",
+        "Credit card only, no phone-sales buying motion ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â fine for small shops, but enterprise-style procurement support is thin"
+      ],
+      "bestFor": "Roofers and exterior contractors who want to measure, quote, and close jobs without climbing roofs or hiring a dedicated admin.",
+      "verdict": "Roofr is the roofing specialist's pick when measurements drive the sale: instant satellite reports, unlimited users, and a free tier to start make it the lowest-friction way to run a roofing sales pipeline. Watch the per-report measurement fees and add-on stacking as you scale, and get the Measure+ pricing quirk explained before you commit.",
+      "affiliate": {
+        "program": "In-house referral program (advertised in the site footer; no public terms, commission schedule, or signup URL found)",
+        "commission": "unknown ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no public terms found",
+        "cookie": "unknown ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â no public terms found",
+        "url": null
+      },
+      "tradeNotes": {
+        "roofing": "Core market ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Roofr was founded by a third-generation roofer (Richard Nelson, CEO) and YC-backed specifically for roofing: satellite measurements, ESX-grade reports, and storm/insurance-friendly proposals are the whole product thesis.",
+        "specialty-contractor": "Siding, gutter, and fence contractors use the same measurement-driven sales motion ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â measure from satellite, quote by the square, close with a branded proposal ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â so the workflow carries over almost unchanged."
+      },
+      "website": "https://roofr.com"
+    }
+  ],
+  "trades": [
+    {
+      "slug": "residential-builder",
+      "name": "Residential Builders",
+      "description": "Custom home builders and production builders managing builds, selections, and homeowner communication.",
+      "best": [
+        "buildertrend",
+        "coconstruct",
+        "jobnimbus"
+      ],
+      "note": "Buildertrend dominates; CoConstruct is migrating into it. JobNimbus covers exterior-heavy builders."
+    },
+    {
+      "slug": "commercial-gc",
+      "name": "Commercial General Contractors",
+      "description": "Commercial GCs and construction managers running multi-trade projects from bid to closeout.",
+      "best": [
+        "procore",
+        "buildertrend",
+        "contractor-foreman"
+      ],
+      "note": "Procore is the enterprise standard; Autodesk Build wins in Revit-native ecosystems; Contractor Foreman is the budget option."
+    },
+    {
+      "slug": "specialty-contractor",
+      "name": "Specialty Contractors",
+      "description": "Subcontractors and specialty trades managing bids, submittals, change orders, and job costing.",
+      "best": [
+        "buildxact",
+        "stack",
+        "contractor-foreman"
+      ],
+      "note": "eSUB and Fieldwire serve commercial subs; Buildxact and STACK handle estimating-first workflows."
+    },
+    {
+      "slug": "remodeling",
+      "name": "Remodelers",
+      "description": "Remodeling companies managing renovations, selections, and homeowner communication.",
+      "best": [
+        "buildertrend",
+        "coconstruct",
+        "buildbook"
+      ],
+      "note": "BuildBook is the right-sized option for remodelers who don't need Buildertrend's weight."
+    },
+    {
+      "slug": "roofing",
+      "name": "Roofing Contractors",
+      "description": "Roofing contractors managing sales pipeline, measurements, materials ordering, and production.",
+      "best": [
+        "jobnimbus",
+        "acculynx",
+        "buildertrend"
+      ],
+      "note": "JobNimbus is the #1 rated roofing platform on G2; AccuLynx adds integrated materials ordering."
+    },
+    {
+      "slug": "electrical",
+      "name": "Electrical Contractors",
+      "description": "Electrical contractors running service and project work with job costing and dispatch.",
+      "best": [
+        "esub",
+        "buildertrend",
+        "contractor-foreman"
+      ],
+      "note": "eSUB is the commercial-sub standard; Simpro and BuildOps serve larger MEP operations."
+    },
+    {
+      "slug": "plumbing",
+      "name": "Plumbing Contractors",
+      "description": "Plumbing contractors balancing service calls, installs, and job costing.",
+      "best": [
+        "buildertrend",
+        "contractor-foreman",
+        "knowify"
+      ],
+      "note": "Knowify's native QuickBooks integration is the plumbing-sub favorite; Service Fusion covers service-heavy shops."
+    },
+    {
+      "slug": "mechanical",
+      "name": "Mechanical Contractors",
+      "description": "Mechanical/HVAC contractors running service and construction projects with dispatch and job costing.",
+      "best": [
+        "buildops",
+        "contractor-foreman",
+        "buildertrend"
+      ],
+      "note": "BuildOps is the MEP specialist; Simpro is the deeper operations platform for larger shops."
+    },
+    {
+      "slug": "service-contractors",
+      "name": "Service Contractors",
+      "description": "Service-focused contractors — HVAC, plumbing, electrical — running dispatch, invoicing, and recurring maintenance.",
+      "best": [
+        "knowify",
+        "buildertrend",
+        "contractor-foreman"
+      ],
+      "note": "Service Fusion's unlimited-user pricing and Kickserv's budget pricing serve the smaller end."
+    }
+  ]
 }
