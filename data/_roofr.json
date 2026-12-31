@@ -1,0 +1,55 @@
+{
+    "slug": "roofr",
+    "name": "Roofr",
+    "tagline": "Roofing-native CRM, estimating, and instant satellite measurements — measure a roof without climbing on it, then quote, sell, and get paid.",
+    "rating": 4.7,
+    "founded": 2016,
+    "hq": "Toronto, ON, Canada",
+    "segments": [
+        "roofing",
+        "exterior"
+    ],
+    "pricing": {
+        "model": "published",
+        "starting": 109,
+        "range": "$109–$349/mo",
+        "note": "Vendor pricing page (roofr.com/pricing, checked 2026-12-31): Starter $0/mo free (unlimited users, measurement reports $19 each, ESX reports $12 each); Measure+ $109/mo; Essentials $249/mo; Scale $349/mo (most popular — adds crew management, QuickBooks sync, role-based permissions). Unlimited users on every plan including free — no per-seat pricing anywhere. Measurement reports are pay-per-report on top of any plan ($19 on Starter, $13 on paid plans). Add-ons: Instant Estimator $125–$149/mo, Roofr Sites (beta) $85–$99/mo, AI Receptionist (beta) $85–$99/mo. Month-to-month or annual (~15% cheaper); credit card only; data export on cancellation. Oddity flagged: the page shows Measure+ at $109/mo monthly but $209/mo on the annual toggle — likely a measurement-delivery-time switch rather than a true price, unverified. Promo through Dec 31: 12 free measurements on Essentials/Scale."
+    },
+    "features": [
+        "Instant satellite roof measurements with pitch, ridge, and hip detection — no ladder needed",
+        "CRM pipeline built for roofing sales (lead → estimate → production → paid)",
+        "Estimates and proposals with material costs, e-signing, and financing options",
+        "Measurement reports pay-per-report (instant or ESX-grade) on every plan",
+        "Crew management and job scheduling (Scale plan)",
+        "QuickBooks sync, CompanyCam integration, Gmail/Google Calendar, limited Zapier",
+        "Mobile app for field crews and sales reps",
+        "AI Receptionist (beta) and Roofr Sites (beta) add-ons"
+    ],
+    "pros": [
+        "Measurements are the killer feature — instant satellite reports mean reps can quote a roof from the office, which is why roofers pick Roofr over generic CRMs",
+        "Unlimited users on every plan including the free Starter tier — no per-seat math as the crew grows",
+        "Roofing-native workflow end to end: measure, estimate, propose, e-sign, invoice, and get paid in one tool",
+        "Free Starter tier is genuinely usable for solo operators — you only pay when you need CRM depth or crew management",
+        "Practical integration set: CompanyCam for job photos, QuickBooks for books, Gmail/Calendar for the sales side"
+    ],
+    "cons": [
+        "Measurement reports cost extra per report ($19 Starter, $13 paid) — a high-volume shop's measurement bill stacks on top of the subscription",
+        "Add-ons pile up: Instant Estimator, Roofr Sites, and AI Receptionist are all separate monthly charges",
+        "Pricing page has an unexplained Measure+ inversion ($109/mo monthly vs $209/mo annual toggle) — worth clarifying with sales before signing",
+        "Review ratings are hard to verify independently — the 4.7/5 headline is vendor-claimed (G2 and Capterra pages were bot-blocked at check time)",
+        "Credit card only, no phone-sales buying motion — fine for small shops, but enterprise-style procurement support is thin"
+    ],
+    "bestFor": "Roofers and exterior contractors who want to measure, quote, and close jobs without climbing roofs or hiring a dedicated admin.",
+    "verdict": "Roofr is the roofing specialist's pick when measurements drive the sale: instant satellite reports, unlimited users, and a free tier to start make it the lowest-friction way to run a roofing sales pipeline. Watch the per-report measurement fees and add-on stacking as you scale, and get the Measure+ pricing quirk explained before you commit.",
+    "affiliate": {
+        "program": "In-house referral program (advertised in the site footer; no public terms, commission schedule, or signup URL found)",
+        "commission": "unknown — no public terms found",
+        "cookie": "unknown — no public terms found",
+        "url": null
+    },
+    "segmentNotes": {
+        "roofing": "Core market — Roofr was founded by a third-generation roofer (Richard Nelson, CEO) and YC-backed specifically for roofing: satellite measurements, ESX-grade reports, and storm/insurance-friendly proposals are the whole product thesis.",
+        "exterior": "Siding, gutter, and fence contractors use the same measurement-driven sales motion — measure from satellite, quote by the square, close with a branded proposal — so the workflow carries over almost unchanged."
+    },
+    "website": "https://roofr.com"
+}

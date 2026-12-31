@@ -1,0 +1,383 @@
+{
+  "guides": [
+    {
+      "slug": "construction-software-cost",
+      "title": "Construction Software Cost: What You'll Actually Pay in 2026",
+      "navTitle": "Cost guide",
+      "kicker": "Cost guide",
+      "desc": "Verified 2026 pricing for Procore, Buildertrend, Contractor Foreman, Buildxact and 14 more construction PM platforms — real plan costs, quote-only traps, and the hidden charges nobody puts on the pricing page.",
+      "date": "December 31, 2026",
+      "read": "7 min read",
+      "vendors": ["contractor-foreman", "buildxact", "procore", "buildertrend"],
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Every contractor asks the same question: <em>how much does construction project management software actually cost?</em> The honest answer is anywhere from <strong>$0 to $50,000+ per year</strong> — and the spread has nothing to do with which vendor is \"better.\" It comes down to three things: how many users you license, how deep the features go, and whether you're on a price list or a quote. This guide breaks down verified 2026 pricing (checked December 2026 against vendor pricing pages), the fees that show up after you sign, and what contractors on review sites complain about once the invoice arrives."
+        },
+        {
+          "t": "h2",
+          "x": "Four pricing models (and why the model matters more than the price)"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Per-user seats.</strong> You pay for every person who logs in — <a href=\"/vendors/raken.html\">Raken</a> ($23–$59/user/mo), <a href=\"/vendors/fieldwire.html\">Fieldwire</a> ($39–$89/user/mo), and the commercial heavyweights BuildOps, Simpro, eSUB, and Autodesk Build. Great when your crew is stable; brutal when you add seasonal help.</li>",
+            "<li><strong>Flat plans with user caps.</strong> <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> ($49–$332/mo), <a href=\"/vendors/buildxact.html\">Buildxact</a> ($199–$599/mo), <a href=\"/vendors/buildbook.html\">BuildBook</a> ($149–$399/mo), and <a href=\"/vendors/kickserv.html\">Kickserv</a> ($60–$199/mo) charge by plan tier with a user count baked in. Cheap to start, but the tier jump is where the money happens.</li>",
+            "<li><strong>Unlimited users.</strong> <a href=\"/vendors/service-fusion.html\">Service Fusion</a> ($220–$552/mo), BuildBook, and Buildertrend let you add crews without touching your bill. The tradeoff: the entry price is higher, so unlimited users only pays off if you actually grow the team.</li>",
+            "<li><strong>Quote-only.</strong> <a href=\"/vendors/procore.html\">Procore</a>, Buildertrend, CoConstruct, JobNimbus, and AccuLynx hide their prices behind a sales call. That's not automatically bad — it usually means negotiated pricing — but it means you can't budget without talking to sales, and the first number you hear is rarely the best one.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What you'll actually pay, by company size"
+        },
+        {
+          "t": "table",
+          "head": ["Company size", "Typical monthly spend", "Real examples (checked Dec 2026)"],
+          "rows": [
+            ["Solo (1 user)", "$0–$105", "<a href=\"/vendors/fieldwire.html\">Fieldwire</a> Free, <a href=\"/vendors/buildxact.html\">Buildxact</a> Go (free, 1 project), <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> Basic $49/mo"],
+            ["2–10 users", "$60–$400", "Contractor Foreman Standard $105 / Plus $166, Buildxact Foundation $199, <a href=\"/vendors/buildbook.html\">BuildBook</a> $149–$249, Kickserv $60–$119"],
+            ["10–30 users", "$220–$1,500", "Contractor Foreman Pro $221 / Unlimited $332, Buildxact Master $599, <a href=\"/vendors/knowify.html\">Knowify</a> up to $449, Service Fusion $220–$552"],
+            ["30+ users / commercial GC", "$1,000–$10,000+", "<a href=\"/vendors/procore.html\">Procore</a> (scaled to company revenue), Buildertrend (quote), BuildOps and Simpro (per-user, quote)"]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Notice the cliff between the 10–30 and 30+ rows. That's where the quote-only vendors enter the conversation, and it's the single most important line in this guide: <strong>the day you cross roughly 30 users or move into commercial work is the day your software bill stops being a price list and starts being a negotiation.</strong> If you're shopping in that range, get at least two quotes and ask what happens to the price when you add or lose seasonal staff."
+        },
+        {
+          "t": "h2",
+          "x": "The hidden costs nobody quotes you"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Implementation and onboarding.</strong> Procore-class platforms typically charge <strong>$1,500–$10,000+</strong> for implementation (data migration, template setup, training). Mid-market platforms can run $500–$2,000. Ask what's included and what happens when you need a second round of training.</li>",
+            "<li><strong>Feature gating between tiers.</strong> Contractor Foreman gates QuickBooks sync behind the $166/mo Plus plan; Buildxact gates the client portal behind Pro at $399/mo. A \"cheap\" plan that forces you to re-key invoices isn't cheap.</li>",
+            "<li><strong>Annual vs monthly.</strong> Buildxact's annual billing saves roughly 15% ($199 → $169/mo on Foundation). Contractor Foreman's published prices are annual-billing prices — the monthly rate is higher. Do the math before you commit.</li>",
+            "<li><strong>Renewal escalators.</strong> Quote-only contracts that renew 3–8% higher than year one are common, especially on revenue-scaled pricing. Negotiate a cap in writing.</li>",
+            "<li><strong>Per-user minimums.</strong> Raken bills a minimum of 3 users even if you have fewer. Small shops should check the minimum before comparing headline prices.</li>",
+            "<li><strong>Migration cleanup.</strong> Moving off spreadsheets means cleaning your customer list and price book first. Consultants charge $500–$3,000 for what vendors assume you'll do yourself.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What contractors actually complain about"
+        },
+        {
+          "t": "p",
+          "x": "We read the one- and two-star reviews on G2 and Capterra for the vendors above. The cost-related complaints cluster into four patterns:"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Procore:</strong> revenue-scaled pricing feels like a tax on growth — the bill rises when your revenue rises, not when your usage does. Add implementation fees and the first-year cost surprises people who compared it to flat-rate tools.</li>",
+            "<li><strong>Buildertrend:</strong> no public price means no way to budget without a sales call, and reviewers report wide variation between quotes. Unlimited users is genuinely good — but you can't verify the total without talking to sales.</li>",
+            "<li><strong>Contractor Foreman:</strong> the five-tier ladder means the feature you actually need (QuickBooks sync, advanced reporting) can sit one or two tiers above the plan you priced. Reviewers call out the upgrade pressure.</li>",
+            "<li><strong>Quote-only vendors generally:</strong> no public price means no way to budget without a sales call, and first quotes vary widely between shops. Always get a second quote.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "When it pays for itself"
+        },
+        {
+          "t": "p",
+          "x": "A $199/mo plan is about two and a half months of software per year if it helps you win <strong>one extra job a month</strong> at a $5,000 average ticket with 30% margin. That's the whole math. Software pays for itself when it speeds up estimating enough to bid more, invoices fast enough to collect sooner, or keeps one PM productive instead of two doing paperwork. Run your own numbers in the <a href=\"/calculator.html\">cost calculator</a>, and if you're a small shop, start with our <a href=\"/guides/small-contractor-software.html\">small contractor software guide</a> before you pay for anything."
+        },
+        {
+          "t": "verdict",
+          "x": "Bottom line: a solo operator can run on Fieldwire's free tier or Buildxact Go at $0, and a serious one-person shop can run Contractor Foreman Basic at $49/mo. A 2–10 person contractor should budget $105–$400/mo and watch the user caps and feature gates. Past 30 users or into commercial GC work, stop reading price lists and start negotiating — Procore, Buildertrend, and the per-user platforms all price by quote, and the difference between a good and bad negotiation is thousands per year. Whatever you pick, get the implementation fee and the renewal escalator in writing. Prices checked December 2026; see the full <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a>, <a href=\"/vendors/buildxact.html\">Buildxact</a>, and <a href=\"/vendors/procore.html\">Procore</a> breakdowns for feature-level detail."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "How much does Procore cost per month?",
+              "a": "Procore is quote-only: the annual contract scales with your company revenue, not your user count. Small general contractors commonly report five figures per year once implementation is included. Ask what happens to pricing when revenue dips, and get a second quote — the variation between shops is real."
+            },
+            {
+              "q": "What's the cheapest construction PM software?",
+              "a": "Fieldwire has a genuinely free tier (basic plans, tasks, checklists), Buildxact Go is free for one active project, and STACK has a free takeoff-and-estimating tier. For a full-featured paid plan, Contractor Foreman Basic starts at $49/mo on annual billing."
+            },
+            {
+              "q": "Is per-user pricing or flat pricing better?",
+              "a": "Per-user (Raken, Fieldwire, BuildOps) wins when your headcount is stable and everyone needs access. Flat plans (Contractor Foreman, Buildxact, BuildBook) win when you add seasonal or subcontractor logins — but check which features each tier unlocks, because the gate is usually QuickBooks sync or the client portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "small-contractor-software",
+      "title": "Best Construction Software for Small Contractors (2026)",
+      "navTitle": "Small contractors",
+      "kicker": "Buying guide",
+      "desc": "The best construction management software for 1–10 person contractors: Contractor Foreman, Buildxact, BuildBook, Kickserv and more — with real starting prices and the enterprise tools to avoid.",
+      "date": "December 31, 2026",
+      "read": "6 min read",
+      "vendors": ["contractor-foreman", "buildxact", "buildbook", "kickserv", "stack"],
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Small contractors get sold the same software as commercial GCs, and pay for the wrong half of it. You don't need RFI workflows across 40 subs or a dispatch board for 20 crews. You need <strong>estimates that go out the same day, invoices that get paid, a client portal that kills the \"what did we agree to?\" texts, and QuickBooks sync</strong> so bookkeeping doesn't eat your weekends. This guide covers what actually fits a 1–10 person shop, with verified December 2026 pricing."
+        },
+        {
+          "t": "h2",
+          "x": "Quick picks"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Best overall value:</strong> <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> — $49/mo for one user, scales to unlimited users at $332/mo, covers estimating, PM, invoicing, and QuickBooks sync.</li>",
+            "<li><strong>Best for estimating-first shops:</strong> <a href=\"/vendors/buildxact.html\">Buildxact</a> — free Go tier, then $199/mo for takeoffs and estimating with invoicing.</li>",
+            "<li><strong>Best client experience:</strong> <a href=\"/vendors/buildbook.html\">BuildBook</a> — $149/mo, unlimited users, the client portal is the product.</li>",
+            "<li><strong>Best CRM-first option:</strong> <a href=\"/vendors/kickserv.html\">Kickserv</a> — $60/mo for 5 users when your pipeline, not the job site, is the bottleneck.</li>",
+            "<li><strong>Best free starting point:</strong> <a href=\"/vendors/fieldwire.html\">Fieldwire</a> Free or <a href=\"/vendors/stack.html\">STACK</a>'s free takeoff tier — real tools, no card, upgrade when you outgrow them.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Side by side"
+        },
+        {
+          "t": "table",
+          "head": ["Tool", "Starting price", "Users", "Best for"],
+          "rows": [
+            ["<a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a>", "$49/mo", "1 → unlimited", "All-in-one PM on a budget"],
+            ["<a href=\"/vendors/buildxact.html\">Buildxact</a>", "Free (Go) / $199/mo", "1 → unlimited", "Takeoffs and estimating"],
+            ["<a href=\"/vendors/buildbook.html\">BuildBook</a>", "$149/mo", "Unlimited", "Client portal and scheduling"],
+            ["<a href=\"/vendors/kickserv.html\">Kickserv</a>", "$60/mo", "5 → 20", "CRM and pipeline"],
+            ["<a href=\"/vendors/stack.html\">STACK</a>", "Free tier", "Varies", "Takeoff and estimating only"],
+            ["<a href=\"/vendors/fieldwire.html\">Fieldwire</a>", "Free / $39/user/mo", "Unlimited", "Field plans and task tracking"],
+            ["<a href=\"/vendors/raken.html\">Raken</a>", "$23/user/mo", "3 minimum", "Daily logs and photos"]
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What to avoid at small size"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Revenue-scaled contracts.</strong> <a href=\"/vendors/procore.html\">Procore</a> prices against your company revenue. Brilliant for a $50M GC; a tax on a $2M contractor. Same logic applies to anything quote-only that scales with revenue rather than usage.</li>",
+            "<li><strong>Commercial per-user platforms.</strong> BuildOps, Simpro, and eSUB are built for mechanical/electrical/plumbing contractors with field crews and service contracts. If you're residential or light commercial, you'll pay for dispatch boards you never open.</li>",
+            "<li><strong>Five-tier feature ladders.</strong> Any vendor where QuickBooks sync or the client portal sits two tiers up deserves a hard look at the total cost before you sign — sometimes the tier above is cheaper than the workaround.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "When to upgrade"
+        },
+        {
+          "t": "p",
+          "x": "The upgrade trigger isn't headcount — it's the first time a spreadsheet mistake costs you money. A missed change order, a double-ordered material list, or a client who didn't see the approved scope. That's the point where $49/mo stops being \"expensive software\" and starts being insurance. Most small contractors land on a paid plan between <strong>$105 and $249/mo</strong> and stay there for years; the jump to quote-only territory usually doesn't happen until 30+ users or serious commercial work."
+        },
+        {
+          "t": "verdict",
+          "x": "Bottom line: start free (Fieldwire or Buildxact Go), pay for Contractor Foreman Basic at $49/mo the day you need invoicing and QuickBooks sync, and move up the ladder only when a specific feature forces you. Avoid anything that prices against your revenue until you're a real GC. See the full <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> and <a href=\"/vendors/buildxact.html\">Buildxact</a> reviews, or run your numbers in the <a href=\"/calculator.html\">cost calculator</a>."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "What is the best construction software for a small contractor?",
+              "a": "Contractor Foreman is the best all-in-one for 1–10 person shops: $49/mo for one user, $105/mo for five, with estimating, PM, invoicing, and QuickBooks sync. Buildxact is better if estimating and takeoffs are the bottleneck; BuildBook is better if the client portal is."
+            },
+            {
+              "q": "Is there free construction management software?",
+              "a": "Yes — Fieldwire Free (plans, tasks, checklists), Buildxact Go (one active project with basic takeoff and estimating), and STACK's free takeoff-and-estimating tier. All three are real products, not trials; the caps are what push you upward."
+            },
+            {
+              "q": "Do small contractors need QuickBooks sync?",
+              "a": "Almost certainly, if anyone does your books. Check which tier includes it before you buy: Contractor Foreman gates it behind Plus ($166/mo), BuildBook behind Pro ($249/mo), Kickserv behind the 10-user plan ($119/mo). A plan without sync can cost more in bookkeeping hours than the tier upgrade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "procore-pricing-explained",
+      "title": "Procore Pricing Explained: What the Quote Actually Means",
+      "navTitle": "Procore pricing",
+      "kicker": "Pricing guide",
+      "desc": "Procore doesn't publish prices — here's how its revenue-scaled pricing works, what small and mid-size GCs actually report paying, and how to negotiate the quote.",
+      "date": "December 31, 2026",
+      "read": "6 min read",
+      "vendors": ["procore", "autodesk-build", "buildertrend"],
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Search \"Procore pricing\" and you'll find a pricing page with no prices. That's deliberate: <strong>Procore sells an annual contract scaled to your company revenue</strong>, not a per-seat subscription. This guide explains how the model works, what contractors actually report paying, and how to negotiate the quote so year two doesn't ambush you."
+        },
+        {
+          "t": "h2",
+          "x": "How Procore pricing works"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Revenue-scaled, not user-scaled.</strong> Your annual fee is a percentage band of your company revenue. Every user gets access — the bill doesn't care how many PMs log in. That's great for adoption (no per-seat fights) and brutal when revenue grows but margins don't.</li>",
+            "<li><strong>Module bundling.</strong> Core construction management (RFIs, submittals, schedule, budget) is the base; advanced tools and industry-specific modules are add-ons priced into the quote.</li>",
+            "<li><strong>Implementation is separate.</strong> Data migration, template setup, and training typically run <strong>$1,500–$10,000+</strong> depending on scope. It's a one-time fee, but it belongs in year-one math.</li>",
+            "<li><strong>Annual contract with escalators.</strong> Renewals commonly step up 3–8% even in flat years. Negotiate a cap in writing before you sign.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What contractors actually report paying"
+        },
+        {
+          "t": "p",
+          "x": "Procore's own numbers are private, so treat these as reviewer-reported ranges from G2 and Capterra, not published rates: small general contractors (under $10M revenue) commonly report <strong>five figures per year</strong> for the contract plus implementation; mid-size GCs report ranges that scale with revenue. The pattern in the reviews is consistent — the product delivers, the <em>first invoice</em> surprises people who anchored on flat-rate tools like <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> or <a href=\"/vendors/buildxact.html\">Buildxact</a>."
+        },
+        {
+          "t": "h2",
+          "x": "Procore vs the alternatives on price"
+        },
+        {
+          "t": "table",
+          "head": ["Platform", "Pricing model", "Who it fits"],
+          "rows": [
+            ["<a href=\"/vendors/procore.html\">Procore</a>", "Quote, scaled to company revenue", "Commercial GCs that need deep document control"],
+            ["<a href=\"/vendors/buildertrend.html\">Buildertrend</a>", "Quote, unlimited users on all plans", "Residential and custom-home builders"],
+            ["<a href=\"/vendors/autodesk-build.html\">Autodesk Build</a>", "Quote, per-user subscription", "Shops already on Autodesk/Revit workflows"],
+            ["<a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a>", "$49–$332/mo flat", "Small GCs and specialty contractors"],
+            ["<a href=\"/vendors/buildxact.html\">Buildxact</a>", "$199–$599/mo flat", "Estimating-first residential builders"]
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Negotiation tips"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Get a second quote.</strong> Procore's sales team knows revenue-scaled pricing varies between shops. A competing quote from Buildertrend or Autodesk Build is the fastest lever you have.</li>",
+            "<li><strong>Cap the escalator.</strong> Ask for a written cap on renewal increases (3% is a common ask).</li>",
+            "<li><strong>Ask what happens when revenue dips.</strong> In a down year, does the contract re-scale or hold? Get the answer in writing.</li>",
+            "<li><strong>Bundle implementation.</strong> Implementation waivers and discounted onboarding are more common than list price suggests, especially at year-end.</li>",
+            "<li><strong>Price the modules you'll actually use.</strong> Reviewers report paying for advanced modules their PMs never open.</li>"
+          ]
+        },
+        {
+          "t": "verdict",
+          "x": "Bottom line: Procore is priced for companies that have outgrown flat-rate tools and need enterprise document control — and it prices against your revenue, so the quote is the product. If you're under roughly $10M revenue with a straightforward pipeline, price <a href=\"/vendors/buildertrend.html\">Buildertrend</a>, <a href=\"/vendors/autodesk-build.html\">Autodesk Build</a>, and even <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> first, and treat a Procore quote as the ceiling, not the starting point. See the full <a href=\"/vendors/procore.html\">Procore review</a> for features and the <a href=\"/alternatives/procore.html\">Procore alternatives</a> comparison."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "Why doesn't Procore publish its pricing?",
+              "a": "Because the contract scales with your company revenue and module mix, so a published price list wouldn't be accurate. The tradeoff: you can't budget without a sales call, and quotes vary between shops — which is why a second quote matters."
+            },
+            {
+              "q": "Is Procore worth it for a small general contractor?",
+              "a": "Usually only past roughly $10M revenue or on projects where clients and GCs demand Procore-level document control. Smaller shops typically get 80% of the value from Contractor Foreman or Buildxact at a fraction of the cost — unless a client contract requires Procore."
+            },
+            {
+              "q": "What's cheaper than Procore?",
+              "a": "Buildertrend (quote-based but unlimited users, popular with residential builders), Autodesk Build (per-user, good if you're already on Revit), and flat-rate tools like Contractor Foreman ($49–$332/mo) or Buildxact ($199–$599/mo) for smaller shops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spreadsheets-to-software",
+      "title": "Moving Off Spreadsheets: A Contractor's Guide",
+      "navTitle": "Off spreadsheets",
+      "kicker": "Migration guide",
+      "desc": "When spreadsheets stop working, what to move first, and how to pick construction software that fits — without a six-figure implementation project.",
+      "date": "December 31, 2026",
+      "read": "5 min read",
+      "vendors": ["contractor-foreman", "buildxact", "buildbook", "fieldwire"],
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Spreadsheets are the best construction software in the world — right up until the week a missed change order costs you $8,000, or two versions of the same scope sheet circulate and the client approves the wrong one. The move off spreadsheets isn't hard, but most contractors do it backwards: they buy the biggest tool they can afford and migrate everything at once. This guide is the shorter path."
+        },
+        {
+          "t": "h2",
+          "x": "Signs you've outgrown spreadsheets"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Invoicing lag.</strong> More than two weeks between job completion and invoice means you're financing jobs with your own cash flow.</li>",
+            "<li><strong>Version chaos.</strong> Someone edits the master sheet, someone else has it open offline, and nobody agrees which numbers are real.</li>",
+            "<li><strong>Change orders live in texts.</strong> Scope changes agreed on-site never make it to the paperwork, so they never get billed.</li>",
+            "<li><strong>One person is the system.</strong> If only the owner understands the spreadsheet, it's not a system — it's a bottleneck with cell formatting.</li>",
+            "<li><strong>QuickBooks re-keying.</strong> Every estimate and invoice gets typed twice: once in the sheet, once in the books.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What to keep, what to move"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Keep in spreadsheets:</strong> your estimating templates and cost databases. They're yours, they work, and most tools' built-in estimators are weaker than a tuned spreadsheet on day one. <a href=\"/vendors/buildxact.html\">Buildxact</a> and <a href=\"/vendors/stack.html\">STACK</a> are the exceptions — their takeoff and estimating is strong enough to replace the sheet.</li>",
+            "<li><strong>Move first:</strong> customers, invoices, and the client portal. This is where QuickBooks sync pays for itself and where the client experience improves immediately.</li>",
+            "<li><strong>Move second:</strong> schedules, daily logs, and photos. <a href=\"/vendors/fieldwire.html\">Fieldwire</a> or <a href=\"/vendors/raken.html\">Raken</a> handle field documentation without touching your estimating workflow.</li>",
+            "<li><strong>Move last (or never):</strong> complex multi-source cost models. If a spreadsheet does something no tool replicates, keep it and integrate around it.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The migration path"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<li><strong>Step 1 — pick one tool, not three.</strong> <a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a> ($49/mo) covers estimating, PM, and invoicing in one place; <a href=\"/vendors/buildbook.html\">BuildBook</a> ($149/mo) if the client portal is the pain. One tool beats three subscriptions you don't log into.</li>",
+            "<li><strong>Step 2 — import, don't re-key.</strong> Customers and vendors import from CSV in every tool on this list. Clean the list first: dedupe, fix phone formats, decide which address is real. Two hours of cleanup saves a week of support tickets.</li>",
+            "<li><strong>Step 3 — run one project in parallel.</strong> Don't flip everything on Monday. Run the next project in the software while the spreadsheet stays the source of truth. When the software wins a disagreement, you've found your answer.</li>",
+            "<li><strong>Step 4 — connect QuickBooks before you stop invoicing from the sheet.</strong> Sync first, then cut over. Double invoicing is the classic migration failure.</li>"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Tool picks by situation"
+        },
+        {
+          "t": "table",
+          "head": ["Situation", "Pick", "Cost"],
+          "rows": [
+            ["All-in-one, budget-first", "<a href=\"/vendors/contractor-foreman.html\">Contractor Foreman</a>", "$49–$332/mo"],
+            ["Estimating is the bottleneck", "<a href=\"/vendors/buildxact.html\">Buildxact</a>", "Free (Go) / $199/mo"],
+            ["Clients keep asking \"what's happening?\"", "<a href=\"/vendors/buildbook.html\">BuildBook</a>", "$149–$399/mo"],
+            ["Field docs and plans only", "<a href=\"/vendors/fieldwire.html\">Fieldwire</a>", "Free / $39/user/mo"],
+            ["Daily logs and photos", "<a href=\"/vendors/raken.html\">Raken</a>", "$23/user/mo"]
+          ]
+        },
+        {
+          "t": "verdict",
+          "x": "Bottom line: spreadsheets fail at communication, not calculation — so move the customer-facing work first (portal, invoices, change orders) and keep your estimating templates until a tool earns them. Pick one tool, import your customer list, run one project in parallel, and connect QuickBooks before you cut over. A $49–$199/mo plan that ends double-entry and missed change orders pays for itself in a single job. See the <a href=\"/guides/construction-software-cost.html\">cost guide</a> for what each tool really charges."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "What's the easiest construction software to move off spreadsheets?",
+              "a": "Contractor Foreman and BuildBook both import customers from CSV and have guided onboarding at the low end ($49/mo and $149/mo respectively). Fieldwire is the easiest first step if you only want to move field docs and plans — it has a free tier, so you can test the migration before paying."
+            },
+            {
+              "q": "Should I keep using spreadsheets for estimating?",
+              "a": "Yes, unless you move to Buildxact or STACK, whose takeoff and estimating tools are strong enough to replace a tuned spreadsheet. For everyone else, keep the sheet as your cost database and let the software handle invoicing, scheduling, and the client portal."
+            },
+            {
+              "q": "How long does a spreadsheet-to-software migration take?",
+              "a": "Two hours of list cleanup, an afternoon of import and QuickBooks connection, then one project run in parallel. Most small contractors are fully over in two to four weeks — the calendar, not the software, sets the pace."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
