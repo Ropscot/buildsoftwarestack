@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<title>Construction Software Cost Calculator — What You'll Actually Pay</title>
+<meta name="description" content="Enter team size, segment, and must-have features. Get ranked software picks and a monthly cost estimate for Contractor Foreman, BuildOps, JobNimbus, and 15 more platforms.">
+<link rel="canonical" href="https://buildsoftwarestack.com/calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildsoftwarestack.com/calculator.html">
+<meta property="og:title" content="Construction Software Cost Calculator — What You'll Actually Pay">
+<meta property="og:description" content="Enter team size, segment, and must-have features. Get ranked software picks and a monthly cost estimate for Contractor Foreman, BuildOps, JobNimbus, and 15 more platforms.">
+<meta property="og:image" content="https://buildsoftwarestack.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Construction Software Cost Calculator — What You'll Actually Pay">
+<meta name="twitter:description" content="Enter team size, segment, and must-have features. Get ranked software picks and a monthly cost estimate for Contractor Foreman, BuildOps, JobNimbus, and 15 more platforms.">
+<meta name="twitter:image" content="https://buildsoftwarestack.com/og-image.png">
+
+<style>
+:root{--ink:#16202e;--mut:#5b6b7f;--line:#e2e8f0;--bg:#fff;--soft:#f4f7fb;--acc:#0d5aa7;--acc2:#0a4577;--gold:#f0a32b;--ok:#178a4c;--navy:#0f1b2a;--navy2:#1c3550}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:-.02em}.logo span{color:var(--acc)}
+nav.main a{margin-left:18px;color:var(--mut);font-size:.92rem;font-weight:500}
+nav.main a:hover{color:var(--acc);text-decoration:none}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:60px 0 46px}
+.hero h1{font-size:2.35rem;line-height:1.15;letter-spacing:-.02em;color:#fff}
+.hero p.sub{margin-top:14px;font-size:1.1rem;color:#c3d2e2;max-width:720px}
+.hero .note{color:#8fa3b8}
+.crumbs{font-size:.85rem;color:#8fa3b8;margin-bottom:14px}.crumbs a{color:#8fa3b8;text-decoration:none}.crumbs a:hover{color:#fff;text-decoration:underline}
+.badge{display:inline-block;background:rgba(255,255,255,.1);color:#dce8f5;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:14px}
+section{padding:44px 0}
+section h2{font-size:1.5rem;margin-bottom:6px;letter-spacing:-.01em}
+section p.lede{color:var(--mut);margin-bottom:22px;max-width:760px}
+.grid{display:grid;gap:16px}
+.grid.c2{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.grid.c3{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 8px 24px rgba(15,27,42,.1);transform:translateY(-2px);border-color:#c9d8e8}
+.card h3{font-size:1.08rem;margin-bottom:4px}
+.card .meta{font-size:.85rem;color:var(--mut);margin-bottom:10px}
+.card p{font-size:.93rem}
+.card .price{font-weight:700;color:var(--ok);font-size:.95rem}
+.stars{color:var(--gold);letter-spacing:1px}
+table.cmp{width:100%;border-collapse:collapse;font-size:.93rem;margin:18px 0;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(15,27,42,.06)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+table.cmp th{background:var(--navy);color:#fff;font-weight:600;border-color:var(--navy)}
+table.cmp tr:nth-child(even) td{background:#f8fafc}
+.pill{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:1px 10px;font-size:.78rem;margin:2px 3px 2px 0;color:var(--mut)}
+.pill.on{background:#e8f1fa;color:var(--acc2);border-color:#c9dff2}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:8px;padding:10px 20px;font-weight:600;font-size:.95rem;box-shadow:0 2px 6px rgba(13,90,167,.25)}
+.btn:hover{background:var(--acc2);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc);box-shadow:none}
+.verdict{background:#fdf8ee;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;font-size:.98rem}
+.proscons{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.proscons ul{list-style:none}
+.proscons li{padding:5px 0 5px 24px;position:relative;font-size:.93rem}
+.proscons .pros li:before{content:"✓";position:absolute;left:2px;color:var(--ok);font-weight:700}
+.proscons .cons li:before{content:"✕";position:absolute;left:2px;color:#c0392b;font-weight:700}
+.proscons h4{font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-bottom:6px}
+.breadcrumb{font-size:.85rem;color:var(--mut);padding:14px 0 0}
+.breadcrumb a{color:var(--mut)}
+footer.site{background:var(--navy);color:#93a7bc;padding:40px 0;margin-top:40px;font-size:.9rem}
+footer.site a{color:#c3d2e2}footer.site a:hover{color:#fff}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px}
+footer.site h4{color:#fff;margin-bottom:8px;font-size:.95rem}
+footer.site li{list-style:none;padding:2px 0}
+.calc{max-width:640px;margin:0 auto}
+.calc .field{margin-bottom:18px}
+.calc label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.calc select,.calc input[type=number]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.calc .checks{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.calc .checks label{font-weight:400;display:flex;gap:8px;align-items:center;font-size:.93rem}
+.calc .result{border:2px solid var(--acc);border-radius:12px;padding:22px;margin-top:24px;background:var(--soft);display:none}
+.calc .result h3{margin-bottom:6px}
+.calc .result .cost{font-size:1.6rem;font-weight:800;color:var(--ok)}
+.note{font-size:.82rem;color:var(--mut);margin-top:10px}
+@media(max-width:720px){.hero h1{font-size:1.7rem}.proscons{grid-template-columns:1fr}nav.main a{margin-left:12px;font-size:.85rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://buildsoftwarestack.com/">BuildSoftware<span>Stack</span></a>
+<nav class="main"><a href="https://buildsoftwarestack.com/">Home</a><a href="https://buildsoftwarestack.com/best/">Best by Segment</a><a href="https://buildsoftwarestack.com/guides/">Guides</a><a href="https://buildsoftwarestack.com/calculator.html">Cost Calculator</a><a href="https://buildsoftwarestack.com/vendors/">All Software</a></nav>
+</div></header>
+<div class="wrap breadcrumb"><a href="https://buildsoftwarestack.com/">Home</a> › <span>Cost Calculator</span></div>
+
+<div class="hero"><div class="wrap">
+<h1>Construction Software Cost Calculator</h1>
+<p class="sub">Tell us your team size, segment, and must-haves. We'll rank every platform against your needs and estimate your monthly spend.</p>
+</div></div>
+<section><div class="wrap calc">
+<div class="field"><label for="c-team">How many people will use it?</label>
+<input type="number" id="c-team" min="1" max="200" value="5"></div>
+<div class="field"><label for="c-trade">Your segment</label>
+<select id="c-trade"><option value="residential-builder">Residential Builders</option><option value="commercial-gc">Commercial General Contractors</option><option value="specialty-contractor">Specialty Contractors</option><option value="remodeling">Remodelers</option><option value="roofing">Roofing Contractors</option><option value="electrical">Electrical Contractors</option><option value="plumbing">Plumbing Contractors</option><option value="mechanical">Mechanical Contractors</option><option value="service-contractors">Service Contractors</option></select></div>
+<div class="field"><label>Must-haves</label>
+<div class="checks">
+<label><input type="checkbox" id="f-schedule" value="scheduling"> Scheduling</label>
+<label><input type="checkbox" id="f-sub" value="subcontractors"> Subcontractor management</label>
+<label><input type="checkbox" id="f-materials" value="materials"> Materials / procurement</label>
+<label><input type="checkbox" id="f-docs" value="documents"> Document management</label>
+<label><input type="checkbox" id="f-punch" value="punchlist"> Punch list</label>
+<label><input type="checkbox" id="f-drawings" value="drawings"> Drawings / RFIs</label>
+<label><input type="checkbox" id="f-estimate" value="estimate"> Estimating / job costing</label>
+<label><input type="checkbox" id="f-report" value="report"> Deep reporting</label>
+</div></div>
+<div class="field"><label for="c-budget">Monthly budget</label>
+<select id="c-budget"><option value="100">Under $100</option><option value="300" selected>Under $300</option><option value="600">Under $600</option><option value="99999">No limit</option></select></div>
+<p style="text-align:center"><button class="btn" id="c-go" style="border:0;cursor:pointer;font-size:1rem">Rank My Options</button></p>
+<div class="result" id="c-result"></div>
+<p class="note">Estimates use published pricing where available; quote-based platforms show typical ranges. Affiliate disclosure: some review links earn a commission — it never changes your price.</p>
+</div></section>
+<script>
+const V = [{"slug":"procore","name":"Procore","rating":4.5,"trades":["commercial-gc","specialty-contractor","residential-builder"],"start":"Quote-based","range":"Quote-based, annual contract scaled to company revenue","model":"quote","bestFor":"Commercial general contractors and construction managers","features":["project management","financial management","buildings & assets","quality & safety","resource management","integrations marketplace","mobile app","analytics"],"pros":"industry standard — owners, gcs, and subs all expect it deepest feature set: financials, quality/safety, and pm in one huge integration marketplace (600+ apps)"},{"slug":"buildertrend","name":"Buildertrend","rating":4.5,"trades":["residential-builder","remodeling","specialty-contractor","commercial-gc"],"start":"Quote-based","range":"Quote-based, unlimited users on all plans","model":"quote","bestFor":"Custom home builders and remodelers","features":["client portal & selections","scheduling","daily logs & photos","estimating & invoicing","change orders","quickbooks sync","mobile app","task management"],"pros":"best client-facing portal in residential construction unlimited users — pricing doesn't punish growth deep feature set: selections, scheduling, financials, marketing"},{"slug":"coconstruct","name":"CoConstruct","rating":4.4,"trades":["residential-builder","remodeling"],"start":"Quote-based","range":"Quote-based (migrating to Buildertrend pricing)","model":"quote","bestFor":"Custom home builders already in the CoConstruct ecosystem","features":["selections management","homeowner portal","scheduling","change orders","daily logs","quickbooks sync","mobile app","financials"],"pros":"strong selections and homeowner communication tooling loyal user base — builders have run projects on it for years now backed by buildertrend's resources"},{"slug":"contractor-foreman","name":"Contractor Foreman","rating":4.6,"trades":["specialty-contractor","commercial-gc","residential-builder","remodeling","electrical","plumbing","mechanical"],"start":49,"range":"$49–$332/mo (annual billing)","model":"tiered","bestFor":"Small to mid-size contractors who want Procore-like features on a small-contractor budget","features":["estimating","scheduling","daily logs","invoicing","quickbooks sync","time tracking","document management","mobile app"],"pros":"best price-to-feature ratio in construction pm transparent published pricing with a money-back guarantee quickbooks sync on paid plans"},{"slug":"buildops","name":"BuildOps","rating":4.6,"trades":["mechanical","electrical","plumbing"],"start":"Quote-based","range":"Quote-based, per-user pricing","model":"quote","bestFor":"Commercial MEP contractors running service and project work","features":["service & project management","dispatch board","quickbooks/erp sync","time & materials","proposals","mobile app","reporting","integrations (vista, spectrum, netsuite)"],"pros":"mep-specific: service + projects + dispatch in one modern interface with strong mobile app deep accounting integrations beyond quickbooks"},{"slug":"simpro","name":"Simpro","rating":4.4,"trades":["electrical","plumbing","mechanical","specialty-contractor"],"start":"Quote-based","range":"Quote-based, per-user pricing","model":"quote","bestFor":"Mechanical, electrical, and plumbing contractors with 10–200 employees","features":["quoting & invoicing","job costing","scheduling & dispatch","purchasing & receiving","service management","quickbooks/xero sync","mobile app","custom workflows"],"pros":"deepest job-costing and purchasing stack in the trade-contractor niche scales from a 5-person shop to multi-branch operations strong quickbooks/xero integration for an operations platform"},{"slug":"service-fusion","name":"Service Fusion","rating":4.3,"trades":["plumbing","electrical","mechanical","service-contractors"],"start":220,"range":"$220–$552/mo (annual) — unlimited users on all plans","model":"tiered","bestFor":"Plumbing, HVAC, and electrical service companies with growing crews","features":["dispatch board","invoicing & payments","inventory management","voip calling","quickbooks sync","customer crm","mobile app","route planning"],"pros":"unlimited users on every plan — cheap as the team grows built-in voip calling and dispatch in one tool native quickbooks sync on all plans"},{"slug":"jobnimbus","name":"JobNimbus","rating":4.6,"trades":["roofing","specialty-contractor","residential-builder"],"start":"Quote-based","range":"Quote-based, 4 tiers by user count","model":"quote","bestFor":"Roofers and exterior contractors","features":["crm & pipeline","job costing","mobile app","proposals & e-sign","quickbooks sync","task automation","photo management","reporting"],"pros":"best-rated roofing software on g2 mobile app is genuinely field-friendly automation (tasks, follow-ups) saves office hours"},{"slug":"acculynx","name":"AccuLynx","rating":4.5,"trades":["roofing"],"start":"Quote-based","range":"Quote-based, scales with company size","model":"quote","bestFor":"Roofing contractors who want CRM, production, and materials ordering in one system","features":["roofing crm","job & production management","materials ordering (abc supply)","measurements & job sites","customer portal","quickbooks integration","mobile app","reporting"],"pros":"materials ordering built into the job record — rare and valuable roofing-only focus shows in every workflow strong review scores (4.5+ across g2/capterra)"},{"slug":"buildxact","name":"Buildxact","rating":4.5,"trades":["residential-builder","remodeling","specialty-contractor"],"start":199,"range":"$199–$599/mo (Go plan free)","model":"tiered","bestFor":"Custom home builders and remodelers who estimate first","features":["takeoff & estimating","supplier catalog pricing","project management","invoicing","client portal","quickbooks sync","mobile app","job costing"],"pros":"takeoffs tied to real supplier catalog prices free go tier to trial seriously clean, modern interface"},{"slug":"stack","name":"STACK","rating":4.4,"trades":["commercial-gc","specialty-contractor","residential-builder"],"start":348,"range":"$348/user/mo (full platform); free Takeoff & Estimate tier","model":"tiered","bestFor":"Estimators and GCs who want browser-based takeoff without desktop software","features":["browser-based takeoff","estimating & assemblies","plan holder & markup","bid comparison","takeoff collaboration","quickbooks integration","mobile app","reporting"],"pros":"no install — takeoffs run in the browser assemblies and bid comparison speed up repeat work free tier to evaluate"},{"slug":"raken","name":"Raken","rating":4.6,"trades":["commercial-gc","specialty-contractor","residential-builder","mechanical","electrical"],"start":23,"range":"$23–$59/user/mo (annual, min 3 users)","model":"tiered","bestFor":"GCs and subs who need daily logs without adopting a full PM platform","features":["daily reports","photo & video logs","manpower tracking","weather tracking","time tracking","offline mode","quickbooks time export","custom templates"],"pros":"foremen actually fill it out — lowest adoption friction clean daily log records with photos cheap per user with a 3-user minimum"},{"slug":"fieldwire","name":"Fieldwire","rating":4.6,"trades":["commercial-gc","specialty-contractor","mechanical","electrical"],"start":"Quote-based","range":"Free / $39 / $64 / $89 per user/mo (annual)","model":"tiered","bestFor":"Field crews and subs who need plans, tasks, and markups without Procore overhead","features":["cloud plans & markups","task management","rfis & submittals","photo documentation","offline mode","checklists & inspections","hilti integration","reporting"],"pros":"fastest field adoption of any pm tool — crews learn it in a day free tier is genuinely useful hilti backing means continued investment"},{"slug":"esub","name":"eSUB","rating":4.3,"trades":["electrical","mechanical","plumbing","specialty-contractor"],"start":"Quote-based","range":"Quote-based, per-user pricing","model":"quote","bestFor":"Commercial subcontractors (electrical, mechanical, plumbing, fire)","features":["bidding","submittals","change orders","daily logs","ap/ar management","quickbooks integration","mobile app","document management"],"pros":"sub-specific: bidding through ap/ar in one flow deep native quickbooks integration change order management built for subs"},{"slug":"autodesk-build","name":"Autodesk Build","rating":4.3,"trades":["commercial-gc","specialty-contractor"],"start":"Quote-based","range":"Quote-based (per-user subscription)","model":"quote","bestFor":"Commercial GCs and specialty contractors already deep in Autodesk design tools","features":["document management","field issues & markup","model coordination (revit/navisworks)","forms & checklists","scheduling (revit-linked)","budget & cost","plangrid heritage drawings","autodesk construction cloud integration"],"pros":"unmatched when design files are already in revit/autocad plangrid's drawing markup heritage built in scales from specialty sub to enterprise gc"},{"slug":"kickserv","name":"Kickserv","rating":4.2,"trades":["plumbing","electrical","service-contractors"],"start":60,"range":"$60–$199/mo","model":"tiered","bestFor":"1–20 person service contractors and small GCs","features":["crm & lead tracking","estimates & proposals","scheduling & dispatch","invoicing & payments","quickbooks sync","mobile app","time tracking","email marketing"],"pros":"cheapest credible option on this list quickbooks desktop and online integrations genuinely easy to learn for field crews"},{"slug":"buildbook","name":"BuildBook","rating":4.5,"trades":["remodeling","residential-builder"],"start":149,"range":"$149–$399/mo","model":"tiered","bestFor":"Remodelers and small custom builders who want a client portal without the weight","features":["client portal","selections","scheduling","photo management","estimates & invoicing","quickbooks sync","mobile app","task management"],"pros":"clean client portal at a lower price than buildertrend fast setup — remodelers are live in days unlimited users on all plans"},{"slug":"knowify","name":"Knowify","rating":4.4,"trades":["plumbing","electrical","mechanical","service-contractors","specialty-contractor"],"start":149,"range":"$149–$449/mo (by user count)","model":"tiered","bestFor":"QuickBooks-native specialty contractors who need real job costing","features":["job costing","quickbooks integration (native)","estimating","scheduling","client portal","time & materials","purchase orders","mobile app"],"pros":"deepest quickbooks integration on this list — writes into it, not just syncs job costing built for subs straightforward pricing by user count"}];
+const FEATURE_MAP = {
+  "scheduling": ["scheduling", "schedule"],
+  "subcontractors": ["subcontractor", "submittal", "sub management"],
+  "materials": ["materials", "procurement", "purchase orders", "inventory"],
+  "documents": ["document", "plans", "file sharing"],
+  "punchlist": ["punch list", "punchlist"],
+  "drawings": ["drawings", "rfi", "blueprint"],
+  "estimate": ["estimating", "job costing", "takeoff", "bidding"],
+  "report": ["reporting", "report"]
+};
+function score(v, team, trade, wants, budget) {
+  let s = v.rating * 10;
+  if (v.trades.includes(trade)) s += 25;
+  for (const w of wants) {
+    const keys = FEATURE_MAP[w] || [w];
+    if (v.features.some(f => keys.some(k => f.includes(k))) || v.pros.includes(w)) s += 12; else s -= 6;
+  }
+  const cost = v.start == null ? 350 : v.start;
+  if (cost <= budget) s += 10; else if (cost <= budget * 2) s += 2; else s -= 15;
+  if (team <= 3 && v.start != null && v.start <= 60) s += 8;
+  if (team >= 20 && v.model === "quote only") s += 5;
+  return s;
+}
+document.getElementById("c-go").onclick = () => {
+  const team = +document.getElementById("c-team").value || 1;
+  const trade = document.getElementById("c-trade").value;
+  const budget = +document.getElementById("c-budget").value;
+  const wants = [...document.querySelectorAll(".checks input:checked")].map(i => i.value);
+  const ranked = V.map(v => ({ v, s: score(v, team, trade, wants, budget) })).sort((a, b) => b.s - a.s);
+  const top = ranked[0];
+  const el = document.getElementById("c-result");
+  el.style.display = "block";
+  el.innerHTML = '<h3>🏆 Top match: ' + top.v.name + '</h3>' +
+    '<div class="cost">' + top.v.range + '</div>' +
+    '<p style="margin:8px 0">' + top.v.bestFor + '</p>' +
+    '<p style="font-size:.9rem;color:#5a6a7e">Runners-up: ' + ranked.slice(1, 4).map(r => r.v.name).join(" · ") + '</p>' +
+    '<p style="margin-top:12px"><a class="btn" href="' + location.origin + location.pathname.replace(/calculator\.html.*$/, '') + 'vendors/' + top.v.slug + '.html">Read the ' + top.v.name + ' review</a></p>';
+  el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+};
+</script>
+<div class="wrap"></div>
+<footer class="site"><div class="wrap">
+<div class="cols">
+<div><h4>BuildSoftwareStack</h4><p>Independent comparisons of construction management software for builders and trades. Pricing verified against vendor sites; some links are affiliate links (<a href="https://buildsoftwarestack.com/disclosure.html">disclosure</a>).</p></div>
+<div><h4>Best by Trade</h4><ul><li><a href="https://buildsoftwarestack.com/best/residential-builder.html">Best Residential Builders Software</a></li><li><a href="https://buildsoftwarestack.com/best/commercial-gc.html">Best Commercial General Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/specialty-contractor.html">Best Specialty Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/remodeling.html">Best Remodelers Software</a></li><li><a href="https://buildsoftwarestack.com/best/roofing.html">Best Roofing Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/electrical.html">Best Electrical Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/plumbing.html">Best Plumbing Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/mechanical.html">Best Mechanical Contractors Software</a></li><li><a href="https://buildsoftwarestack.com/best/service-contractors.html">Best Service Contractors Software</a></li></ul></div>
+<div><h4>Guides</h4><ul></ul></div>
+<div><h4>Tools</h4><ul><li><a href="https://buildsoftwarestack.com/calculator.html">Cost Calculator</a></li><li><a href="https://buildsoftwarestack.com/vendors/">All Software</a></li><li><a href="https://buildsoftwarestack.com/alternatives/">Alternatives</a></li><li><a href="https://buildsoftwarestack.com/pricing/">Pricing Guides</a></li><li><a href="https://buildsoftwarestack.com/integrations/">Integrations</a></li><li><a href="https://buildsoftwarestack.com/about.html">About</a></li></ul></div>
+</div>
+<p style="margin-top:24px">© 2026 BuildSoftwareStack. Prices approximate — confirm on vendor sites.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+    "name": "BuildSoftwareStack",
+    "domain": "buildsoftwarestack.com",
+    "tagline": "Construction project management software, compared - the PM platforms for builders, GCs, and specialty contractors, side by side.",
+    "description": "BuildSoftwareStack compares construction project management software for builders, general contractors, and specialty trades. Honest reviews of 18 platforms — Procore, Buildertrend, Contractor Foreman, and more — with verified pricing, QuickBooks sync, and affiliate program details.",
+    "email": {
+        "provider": "kit",
+        "formId": "",
+        "_note": "provider: kit or buttondown. formId: Kit form ID (app.kit.com/forms) or Buttondown username. Empty = box hidden."
+    }
+}

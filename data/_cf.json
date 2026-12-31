@@ -1,0 +1,62 @@
+{
+  "slug": "contractor-foreman",
+  "name": "Contractor Foreman",
+  "tagline": "Procore-style construction management at a price small contractors can actually afford.",
+  "rating": 4.5,
+  "founded": 2017,
+  "hq": "Forest City, North Carolina",
+  "segments": [
+    "general-contractors",
+    "remodelers",
+    "roofing",
+    "electrical",
+    "specialty-trades",
+    "commercial-gc"
+  ],
+  "pricing": {
+    "model": "published",
+    "starting": 49,
+    "range": "$49–$399/mo",
+    "note": "Annual billing: Basic $49/mo (1 user, $588/yr), Standard $105/mo (up to 3 users), Plus $166/mo (up to 8 users, most popular), Pro $221/mo (up to 15 users), Unlimited $332/mo (unlimited users, free setup). Monthly billing (Standard and up only): $139/$199/$279/$399. 30-day free trial and 100-day money-back guarantee. Verified on vendor pricing page 2026-12-31."
+  },
+  "features": [
+    "AI Estimator with takeoffs and a real-time cost database",
+    "Estimates, invoices, change orders, and online payments via Stripe (2.9% + $0.30)",
+    "Sub-contracts and bid management for comparing subs side-by-side",
+    "Gantt scheduling, daily logs, and GPS-enabled time cards",
+    "Client portal plus built-in CRM/leads (Angi Leads integration)",
+    "Document management: submittals, drawing/PDF markup, forms and checklists",
+    "QuickBooks integration (two-way) with Gusto payroll sync; Xero coming Dec 2026",
+    "Safety toolkit: incidents, safety meetings, permits, and inspections"
+  ],
+  "pros": [
+    "Best price-to-feature ratio in the category — estimating, job costing, scheduling, and client portals at a fraction of Procore or Buildertrend",
+    "Unlimited users on the top tier, so big crews don't multiply the bill the way per-seat tools do",
+    "Genuinely easy to learn; consistently rated for quick adoption, and support answers the phone",
+    "30-day free trial plus a 100-day money-back guarantee makes the switch nearly risk-free",
+    "Ships monthly updates and listens to customers — feature requests actually make it in"
+  ],
+  "cons": [
+    "User caps on the lower tiers sting: $49/mo is a single user and $105/mo caps at 3, so a growing team jumps tiers fast",
+    "Accounting is QuickBooks-centric — Xero users have to wait until December 2026",
+    "Scheduling and job costing are solid but shallower than Procore or MS Project for large commercial work",
+    "No monthly billing option below Standard, and monthly plans cost roughly 2.7x the annual rate"
+  ],
+  "bestFor": "Small-to-mid residential GCs, remodelers, and trade contractors who want most of Procore's toolkit without enterprise pricing or an implementation project.",
+  "verdict": "Contractor Foreman is the all-around value pick in construction PM: you get 80% of what Procore does for roughly 20% of the cost, with a 4.5-star consensus rating to back it up. If your team is under ~15 people and you live in QuickBooks, it's the easiest recommendation on the board — just budget for the tier jump as headcount grows.",
+  "affiliate": {
+    "program": "Contractor Foreman Affiliate Program (PartnerStack)",
+    "commission": "Tier 1: $150 per qualified demo + 20% commission; Tier 2: $150 per demo + 15%; Tier 3 (review/comparison/coupon sites): 10%. Annual plans pay once on first payment; monthly plans pay per payment up to 12 months; no commission on renewals",
+    "cookie": "90 days from last click (restarted by each new click)",
+    "url": "https://contractorforeman.partnerstack.com/"
+  },
+  "segmentNotes": {
+    "general-contractors": "The core target — the site's Who We Serve pages lead with GCs, and the tier structure (1 user up to unlimited) is built for small GC teams growing from one person to fifteen.",
+    "remodelers": "Estimating, change orders, and a client portal cover the remodel workflow, and the QuickBooks-centric accounting fits most remodelers' books.",
+    "roofing": "Roofing is a served segment, but JobNimbus and Roofr are more roofing-specific; CF covers the basics (estimates, invoices, photos) without roofing workflows like material orders or production tracking.",
+    "electrical": "Dedicated electrical contractor page; time cards and sub-contract management fit electrical subs running crews and subcontractors.",
+    "specialty-trades": "Sub-contracts and side-by-side bid management are the pitch for trade contractors comparing subs and tracking their own work.",
+    "commercial-gc": "Marketed as 'Procore-style' for small commercial teams, but job costing and scheduling are shallower than Procore — best for small commercial GCs under ~15 people."
+  },
+  "website": "https://contractorforeman.com"
+}
