@@ -128,6 +128,186 @@ Sibling site: tradesoftwarestack.com (same pipeline, JSON-driven static pages).
 
 ---
 
-## 7–16. Second research batch (Buildxact, JobTread, BuildBook, Buildern, Knowify, Simpro, Projul, BuildOps, ProLine, Roofr)
+## 7. Buildxact
 
-_(notes to be completed from the recovery workflow results)_
+- **Slug:** buildxact · **Segments:** custom-home-builders, remodelers, general-contractors, specialty-trades
+- **Pricing:** published. Confidence: **high** — vendor pricing page blocks bots; retrieved via Jina reader proxy 2026-12-31. Go $0/mo; Foundation $199/mo ($169/mo annual, $2,030/yr); Pro $399/mo ($339/mo annual, $4,070/yr); Master $599/mo ($509/mo annual, $6,110/yr); add-ons $99–$149/mo; 15% annual discount. Unlimited users on all paid plans.
+- **Rating:** G2 4.4/5 from 41 reviews, via Wayback snapshot of g2.com/products/buildxact/reviews captured 2025-03-19 (65% 5-star, 29% 4-star, 4% 1-star); live G2 403-blocked.
+- **Founded/HQ:** 2011 per vendor About page (LinkedIn says 2007 — conflict; vendor figure used); Melbourne VIC, Australia, with US office in Austin TX (careers page).
+- **Affiliate:** **in-house partner program, no published commission.** `/affiliate-program` 404s; `/partners` redirects to `/us/partners` (a partner directory, not commission signup). No PartnerStack/FirstPromoter/ShareASale listing. → recorded as in-house program with unknown terms.
+- **Sources (checked 2026-12-31):**
+  - https://www.buildxact.com/us/pricing/ — full grid via Jina reader proxy (page blocks bots)
+  - https://www.g2.com/products/buildxact/reviews — Wayback snapshot 2025-03-19: 4.4/41
+  - https://www.buildxact.com/us/company/about/ — founded 2011, Australia
+  - https://www.linkedin.com/company/buildxact/ — via Jina: Melbourne HQ; founded 2007 (conflict noted)
+  - https://www.buildxact.com/us/ — homepage: segments, Blu AI, Home Depot integration
+  - https://www.buildxact.com/us/company/careers/career-opportunities/ — Austin TX US office
+  - https://www.buildxact.com/affiliate-program — 404
+  - https://www.buildxact.com/partners — 404 → /us/partners directory
+
+## 8. JobTread
+
+- **Slug:** jobtread · **Segments:** custom-home-builders, remodelers, roofing, exterior, hardscape, general-contractors, commercial-gc, specialty-trades
+- **Pricing:** published. Confidence: **high** — vendor pricing page. $199/mo + $20/mo per internal user; no contract or setup fees; free implementation, training, and support; 20% annual discount; 30-day money-back guarantee; tiered breaks after 10 users. USD.
+- **Rating:** G2 5.0/5 from 96 reviews, via Wayback snapshot captured 2026-07-29 (97% 5-star). Note: G2's own pricing section shows a stale "$159.00 per user per year" — ignored in favor of the vendor page.
+- **Founded/HQ:** 2019; 12750 Merit Dr #950, Dallas TX 75251 (About page).
+- **Affiliate:** **yes — in-house referral program.** 10% commission on referred customer revenue for the first 12 months, paid quarterly. https://www.jobtread.com/referrals
+- **Sources (checked 2026-12-31):**
+  - https://www.jobtread.com/pricing — full pricing
+  - https://www.g2.com/products/jobtread/reviews — Wayback snapshot 2026-07-29: 5.0/96
+  - https://www.jobtread.com/about-us — segments, Dallas HQ address
+  - https://www.linkedin.com/company/jobtread/ — via Jina: founded 2019
+  - https://www.jobtread.com/referrals — referral program terms
+
+## 9. BuildBook
+
+- **Slug:** buildbook · **Segments:** custom-home-builders, remodelers
+- **Pricing:** published. Confidence: **high** — vendor pricing page via Jina. Solo $79/mo annual ($99 monthly, 1 user); Team $149/mo annual ($179–$186 monthly, 2–9 users); Business from $249–$279/mo annual ($299–$349 monthly); $20/mo per user for 8+ users; 10-day trial, no credit card. Caveat: the page shows two slightly different Business-tier tables — the higher figure is used as the range top.
+- **Rating:** **4.5 ESTIMATE** — no numeric G2/Capterra consensus retrievable: G2 listing has 0 reviews (Wayback 2026-08-07), Capterra/GetApp/Trustpilot all bot-blocked. Based on 2022 GetApp category leader + Capterra shortlist badges and consistent 5-star site testimonials. Conservative estimate, flagged in the data.
+- **Founded/HQ:** 2018, New York NY (215 Park Ave S; LinkedIn, ~5 employees). Founders Carson Miller (CEO) + Ryan Miller. Legal entity Codefied Inc.; BuildBook LLC is a subsidiary of Housecall Pro (privacy policy). Terms governed by Colorado law.
+- **Affiliate:** **none found.** No affiliate/partner page; no network listing. → `affiliate: null`.
+- **Sources (checked 2026-12-31):**
+  - https://www.buildbook.com/pricing — via Jina: full grid
+  - https://www.g2.com/products/buildbook/reviews — Wayback snapshot 2026-08-07: 0 reviews
+  - https://www.buildbook.com/ — homepage: segments, 2022 GetApp/Capterra badges (images only)
+  - https://www.buildbook.com/about-us — via Jina: founders, origin story
+  - https://www.buildbook.com/buildbook-vs-coconstruct — via Jina: comparison page
+  - https://www.buildbook.com/terms-of-use — via Jina: Codefied Inc., Colorado law
+  - https://www.buildbook.com/privacy-policy — via Jina: Housecall Pro policy, subsidiary
+  - https://www.linkedin.com/company/buildbookhq/ — via Jina: founded 2018, NYC
+  - https://www.capterra.com/p/buildbook/ — Cloudflare 403
+  - https://www.trustpilot.com/ — 403 bot verification
+  - https://www.softwarefinder.com/software/buildbook — 404
+
+## 10. Buildern
+
+- **Slug:** buildern · **Segments:** custom-home-builders, remodelers, general-contractors, commercial-gc, specialty-trades
+- **Pricing:** published. Confidence: **high** — vendor pricing page. Starter $260/mo ($3,120/yr, 2 users, 5 AI credits); Pro $440/mo ($5,280/yr, 4 users, 10 AI credits); Advanced $800/mo ($9,600/yr, 4 users, 250 AI credits); Enterprise custom. +$100/mo per extra office user; field/sub/vendor/client users free. 20% annual savings; 7-day trial. Onboarding fees: Essential $2,000 / Growth $3,500 / Premium from $5,000.
+- **Rating:** **4.7 ESTIMATE** — no numeric G2/Capterra consensus retrievable (no Wayback snapshots of the reviews page; Capterra bot-blocked). Based on the site's "highly rated in G2 & Capterra" claim plus four Software Finder 2026 award badges (Best Features / Best Support / Best Value / Easiest to Use). Flagged in the data.
+- **Founded/HQ:** 2021; 450 North Brand Blvd., Suite 600, Glendale CA 91203 (terms page); 11–50 employees (LinkedIn).
+- **Affiliate:** **none found.** No affiliate/partner page; no network listing. → `affiliate: null`.
+- **Sources (checked 2026-12-31):**
+  - https://www.buildern.com/ — homepage: pricing, features, rating claim
+  - https://www.buildern.com/pricing — full grid + onboarding fees
+  - https://www.buildern.com/about-us — company facts
+  - https://www.buildern.com/solutions/home-builder-software — via Jina: feature list
+  - https://www.buildern.com/solutions/general-contractor-software — via Jina: "mostly residential" focus
+  - https://www.linkedin.com/company/buildern/ — via Jina: founded 2021, Glendale CA
+  - https://www.buildern.com/terms-and-conditions — HQ address, California law
+  - https://www.buildern.com/icons/bagdes/Bagde01.svg — Software Finder 2026 award badges (no numeric scores)
+  - https://www.capterra.com/p/buildern/ — Cloudflare 403
+  - https://www.softwarefinder.com/software/buildern — 404 (title tag renders slug, body 404)
+  - https://www.ploy.ai/software/buildern — 404
+
+## 11. Knowify
+
+- **Slug:** knowify · **Segments:** electrical, plumbing, painting, remodelers, roofing, commercial-gc, specialty-trades
+- **Pricing:** published. Confidence: **high** — live vendor pricing page. Core $99/mo (1 user, +$29/mo per additional user); Advanced $329/mo (up to 10 users); Enterprise custom. Service Pro add-on $99/mo. Flat-rate tiers, annual billing basis.
+- **Rating:** G2 4.5/5 from 107 reviews, via Wayback snapshot timestamp 20261128194236 (Nov 2026).
+- **Founded/HQ:** 2012, New York City (founders Daniel de Roulet Jr. and Marc Visent; NYC phone +1 212 on About page).
+- **Affiliate:** **none found.** Four searches ("Knowify affiliate program", "Knowify partner program commission", "knowify partnerstack OR knowify partners referral", "site:partnerstack.com knowify") returned only knowify.com properties. The "Certified Advisor" track is a services/implementation certification, not a referral commission. → `affiliate: null`.
+- **Sources (checked 2026-12-31):**
+  - https://knowify.com/pricing/ — live pricing page
+  - https://knowify.com/about/ — founders, NYC, trades pages
+  - https://web.archive.org/web/20261128194236/https://www.g2.com/products/knowify/reviews — 4.5/107
+  - Bing searches ×4 — affiliate/partner program discovery (all negative)
+
+## 12. Simpro
+
+- **Slug:** simpro · **Segments:** electrical, plumbing, specialty-trades
+- **Pricing:** quote-based, `starting: null`. Confidence: **low** — no published dollar figures anywhere; Wayback snapshot of the pricing page confirms "Request Pricing" only. Third-party estimate of ~$100–$200/user/mo is **unverified** (flagged in the data). ~3-month average implementation; 45 integrations.
+- **Rating:** G2 4.1/5 from 528 reviews, via Wayback snapshot of g2.com/products/simpro/reviews (Nov 2026).
+- **Founded/HQ:** 2002, Brisbane, Australia. Acquired by BigChange (UK field-service platform) in October 2024 — product continues under the Simpro brand.
+- **Affiliate:** **yes — Simpro Partner Program.** 10% referral commission (20% at the top tier), paid as referral fees or subscription discounts; managed through the Allbound partner portal. https://www.simprogroup.com/partners
+- **Sources (checked 2026-12-31):**
+  - https://web.archive.org/web/2026/https://www.simpro.com/pricing/ — quote-based, no figures
+  - https://web.archive.org/web/2026/https://www.g2.com/products/simpro/reviews — 4.1/528, implementation/integration stats
+  - https://www.simprogroup.com/partners — partner program: 10%/20%, Allbound portal
+  - Bing search — "simpro partner program referral commission"
+
+## 13. Projul
+
+- **Slug:** projul · **Segments:** general-contractors, custom-home-builders, remodelers, commercial-gc, electrical, plumbing, roofing, painting, hardscape, specialty-trades
+- **Pricing:** published. Confidence: **high** — live vendor pricing page. Flat-rate annual tiers: Starter $199/mo (3 users), Core $399/mo (10 users), Core+ $599/mo (20 users), Pro $1,199/mo (unlimited users + AI features).
+- **Rating:** **4.9 site-claimed** — displayed on projul.com's own pricing page (G2 Winter 2027 badges); Capterra 4.7 also site-claimed. A Wayback availability check for g2.com/products/projul/reviews returned no snapshots, so no independent verification exists. Flagged in the data.
+- **Founded/HQ:** born Oct 2019 by Kurt Clayson (ex-general contractor); v1.0 July 2020; HQ moved to St. George UT March 2021; 5,000+ customers claimed.
+- **Affiliate:** **yes — in-house program.** Uncapped commission per referral, free to join, apply via form + meeting. No commission % or cookie window published. https://projul.com/affiliate-program/
+- **Sources (checked 2026-12-31):**
+  - https://projul.com/pricing/ — live pricing page, rating badges, St. George UT address
+  - https://projul.com/affiliate-program/ — affiliate program page
+  - https://projul.com/about/our-story/ — founder story, HQ history
+  - http://archive.org/wayback/available?url=g2.com/products/projul/reviews&timestamp=2026 — no snapshots exist
+
+## 14. BuildOps
+
+- **Slug:** buildops · **Segments:** commercial-gc, electrical, plumbing, specialty-trades
+- **Pricing:** quote-based, `starting: null`. Confidence: **medium** — no public dollar figures; product/plan structure verified from the vendor site and third-party coverage, but actual price unverified until quoted. Commercial MEP-focused platform.
+- **Rating:** G2 4.1/5 from 177 reviews, via Wayback snapshot 20261117050707 (90×5★, 67×4★, 13×3★, 3×2★, 4×1★).
+- **Founded/HQ:** 2018, Los Angeles CA (Alok Chanani + Steve Chew); $127M Series C led by Meritech; 500+ employees; 1,500+ commercial contractors claimed on homepage.
+- **Affiliate:** **none found.** Homepage, About, Community, and Support pages checked — no affiliate program. The "Certified Partner" program is a channel/services track, not commission-based. → `affiliate: null`.
+- **Sources (checked 2026-12-31):**
+  - https://www.buildops.com/ — product overview, no pricing
+  - https://www.buildops.com/about — founders, funding, LA HQ
+  - https://www.buildops.com/community — checked for affiliate program (none)
+  - https://www.buildops.com/support — no affiliate references
+  - http://web.archive.org/web/20261117050707/https://www.g2.com/products/buildops/reviews — 4.1/177
+
+## 15. ProLine
+
+- **Slug:** proline · **Segments:** roofing, exterior
+- **Pricing:** published. Confidence: **high** — vendor pricing page. GOOD $497/mo, BETTER $797/mo, BEST $1,697/mo — each tier includes 3 seats; PRO Credits included; feature breakdown by tier. Website is useproline.com (proline.app is the app domain).
+- **Rating:** **0 — no reviews yet.** G2 listing exists (g2.com/products/proline/reviews, last updated Nov 27, 2026) but has 0 reviews; not listed on Capterra. Rating recorded as 0 to signal "no reviews," not "bad."
+- **Founded/HQ:** 2021, Atlanta GA (LinkedIn company page, 46 employees).
+- **Affiliate:** **none found.** No affiliate program on the marketing homepage or pricing page. → `affiliate: null`.
+- **Sources (checked 2026-12-31):**
+  - https://useproline.com/ — homepage: product claims, no review badges, no affiliate
+  - https://useproline.com/pricing — full tier grid
+  - https://www.linkedin.com/company/proline — Atlanta GA, founded 2021, 46 employees
+  - https://www.g2.com/products/proline/reviews — listing exists, 0 reviews
+  - https://new.proline.app/terms-of-service — app terms
+
+## 16. Roofr
+
+- **Slug:** roofr · **Segments:** roofing, exterior
+- **Pricing:** published. Confidence: **high** — vendor pricing page. Starter $0/mo free (unlimited users; measurement reports $19 each, ESX reports $12 each); Measure+ $109/mo; Essentials $249/mo; Scale $349/mo (most popular — adds crew management, QuickBooks sync, role-based permissions). Unlimited users on every plan including free. Measurement reports are pay-per-report on top of any plan ($19 on Starter, $13 on paid plans). Add-ons: Instant Estimator $125–$149/mo, Roofr Sites (beta) $85–$99/mo, AI Receptionist (beta) $85–$99/mo. Month-to-month or annual (~15% cheaper); credit card only; data export on cancellation. **Oddity flagged:** the page shows Measure+ at $109/mo monthly but $209/mo on the annual toggle — likely a measurement-delivery-time switch rather than a true price, unverified.
+- **Rating:** **4.7 vendor-claimed** — displayed on roofr.com; no independent G2/Capterra consensus retrievable during this window. Flagged in the data.
+- **Founded/HQ:** 2016, YC S17; founded by Richard Nelson (3rd-generation roofer, CEO) + Kevin Redman. HQ listed as Toronto, ON, Canada — **flagged** (US-heavy marketing; not independently confirmed).
+- **Affiliate:** **advertised, terms unknown.** A referral/affiliate link appears in the site footer but points to a `href="#"` placeholder; no public terms, commission schedule, or signup URL found anywhere. → recorded as an advertised program with unknown terms (not null, but not a real signup either).
+- **Sources (checked 2026-12-31):**
+  - https://roofr.com/pricing — full grid, add-ons, annual toggle oddity
+  - https://roofr.com/ — footer affiliate link (placeholder href), rating claim
+  - Web searches — affiliate program terms (none found), HQ confirmation (unconfirmed)
+
+---
+
+## Dropped / added vendors
+
+- **None dropped, none added.** All 16 researched vendors are alive with active products. Total: **16**.
+- **CoConstruct** — acquired by Buildertrend (2022) but the product is alive; currently in the "final phase" of migration into Buildertrend. Kept, with the migration context in the verdict/notes.
+- **BuildBook** — subsidiary of Housecall Pro (legal entity Codefied Inc.); product alive and shipping.
+- **Simpro** — acquired by BigChange (Oct 2024); product continues under the Simpro brand.
+
+## Affiliate program summary (7 of 16)
+
+| Vendor | Program | Commission | Cookie |
+|---|---|---|---|
+| JobNimbus | PartnerStack referral | $300 flat per referral | 45-day payout window |
+| Contractor Foreman | PartnerStack (tiers) | $150/demo + 20%/15%/10% | 90 days |
+| Buildxact | In-house partner program | unknown (no published terms) | unknown |
+| JobTread | In-house referral | 10% of revenue, first 12 months, paid quarterly | n/a |
+| Simpro | Simpro Partner Program (Allbound) | 10% (20% top tier) | n/a |
+| Projul | In-house | uncapped per referral, % unpublished | unpublished |
+| Roofr | Advertised in footer only | unknown (placeholder link) | unknown |
+
+Null (9): Buildertrend (dead program, historical only), Houzz Pro, CoConstruct, Procore, BuildBook, Buildern, Knowify, BuildOps, ProLine.
+
+## Flags & open questions
+
+1. **Estimated ratings:** BuildBook 4.5 and Buildern 4.7 are estimates (no numeric review consensus retrievable). Projul 4.9 and Roofr 4.7 are site-claimed. ProLine 0 = no reviews yet, not a bad score.
+2. **Simpro pricing** is the weakest data point: quote-based with zero public figures; the ~$100–$200/user/mo third-party estimate is unverified.
+3. **BuildOps** quote-based with no public numbers — structure verified, price unverified until quoted.
+4. **Roofr:** Toronto HQ flag (US-heavy marketing); Measure+ $109 monthly vs $209 annual-toggle oddity; footer affiliate link is a placeholder.
+5. **Buildxact founding year:** vendor About says 2011, LinkedIn says 2007 — vendor figure used.
+6. **CoConstruct** is mid-migration into Buildertrend — buyers should ask both vendors about the transition timeline.
+7. **JobTread's G2 pricing section** shows a stale "$159.00 per user per year" — vendor pricing page ($199/mo + $20/user/mo) used instead.
+8. **Search environment:** Bing-backed web search was degraded for much of the session; Jina reader proxy and Wayback snapshots were the reliable fallbacks for bot-blocked pages (G2/Capterra/GetApp/Buildxact/BuildBook).
